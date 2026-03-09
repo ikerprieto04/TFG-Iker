@@ -1,25 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-Editor de Spyder
+Prueba
 
 """
 
-"""
-La ecuación de Schrödinger en una dimensión se estudia ampliamente
-en la asignatura troncal Física Cuántica, fundamentalmente desde
-un punto de vista analítico.
-En este trabajo se propone complementar este estudio, implementando y
-analizando numéricamente la ecuación de Schrödinger dependiente del tiempo
-en una dimensión, aplicando el método Crank-Nicholson u otros. 
-Se estudiará la evolución de un paquete gaussiano, su propagación libre,
-la dispersión e interacción con distintos potenciales unidimensionales.
-Se calcularán los coeficientes de transmisión y reflexión y su relación
-con posibles picos de resonancia en barreras múltiples.
-En función de los intereses del estudiante, se podrá profundizar en el estudio
-de los efectos de condiciones de frontera absorbentes o máscaras complejas
-en la estabilidad de la simulación, en la generación de animaciones
-(mediante Python u otros lenguajes) de interés pedagógico u otros aspectos.
-"""
 
 import numpy as np
 import matplotlib.pyplot as plt
