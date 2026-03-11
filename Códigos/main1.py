@@ -9,6 +9,8 @@ from scipy.sparse.linalg import spsolve
 import matplotlib.pyplot as plt
 import matplotlib.animation as animation
 
+from potenciales import seleccion_potencial
+
 #Constantes
 hbar=1
 m=1
@@ -29,14 +31,17 @@ dframe=5
 #Función de onda
 #Parámetros del paquete gaussiano
 x0=-10 #Posición inicial
-k0=5 #Frecuencia y velocidad de grupo
+k0=1.25 #Frecuencia y velocidad de grupo
 sigma=0.8 #Ancho del paquete
 psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k0*x)
 norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
 psi=psi/norma #Normalización
+E=(hbar*k0)**2/(2*m) #Energía
 
-#Potencial (partícula libre, luego cambiaremos...)
-V=np.zeros(nx)
+#Potencial
+potencial='barrera'
+V_0=1.5
+V=seleccion_potencial(x,potencial,V_0)
 
 #Parámetros
 alpha=1j*hbar*dt/(4*m*dx**2)
@@ -69,7 +74,7 @@ line_imag, = ax1.plot(x, np.imag(psi), color='green', lw=2, label='Im')
 ax1.set_xlim(x_min, x_max)
 ax1.set_ylim(-1, 1)
 ax1.set_xlabel('$x$', fontsize=12)
-ax1.set_ylabel(r'$|psi|^2, Re(psi), Im(psi)$', fontsize=12)
+ax1.set_ylabel('$|psi|^2$, Re($psi$), Im($psi$)', fontsize=12)
 ax1.set_title('Evolución de la ESDT', fontsize=14)
 ax1.legend()
 
@@ -102,7 +107,7 @@ def actualizar(frame):
     texto_tiempo.set_text(f'Tiempo: {t:.2f}')
 
     norma=simpson(np.abs(psi)**2,x)
-    print(f"Norma:  {norma}") #Imprimimos la norma por pantalla para asegurarnos de que es aprox. 1
+    print(f"Norma: {norma}") #Imprimimos la norma por pantalla para asegurarnos de que es aprox. 1
 
     return line_prob,line_real,line_imag,texto_tiempo
 
