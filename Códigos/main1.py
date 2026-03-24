@@ -30,8 +30,8 @@ dframe=20
 
 #Función de onda
 #Parámetros del paquete gaussiano
-x0=-15 #Posición inicial
-k0=1 #Frecuencia y velocidad de grupo
+x0=-30 #Posición inicial
+k0=1.25 #Frecuencia y velocidad de grupo
 sigma=0.8 #Ancho del paquete
 psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k0*x)
 norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
@@ -39,8 +39,8 @@ psi=psi/norma #Normalización
 E=(hbar*k0)**2/(2*m) #Energía
 
 #Potencial
-potencial='escalón'
-V_0=1.5
+potencial='barrera'
+V_0=1
 V=seleccion_potencial(x,potencial,V_0)
 
 #Parámetros

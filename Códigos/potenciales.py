@@ -27,9 +27,6 @@ def seleccion_potencial(x,tipo,V_0):
         m=1
         g=1
         V=m*g*x
-    if tipo=='yukawa':
-        k=1
-        mu=1
-        V=-(k/x)*np.exp(-mu*x)
+        
     return V
 
