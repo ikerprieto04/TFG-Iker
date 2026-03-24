@@ -24,14 +24,14 @@ dx=x[1]-x[0] #interespaciado de puntos espaciales
 
 
 #Dominio temporal
-nt=500 #Número de puntos temporales
+nt=2000 #Número de puntos temporales
 dt=0.01 #Interespaciado de puntos temporales
-dframe=5
+dframe=20
 
 #Función de onda
 #Parámetros del paquete gaussiano
-x0=-10 #Posición inicial
-k0=1.25 #Frecuencia y velocidad de grupo
+x0=-15 #Posición inicial
+k0=1 #Frecuencia y velocidad de grupo
 sigma=0.8 #Ancho del paquete
 psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k0*x)
 norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
@@ -39,7 +39,7 @@ psi=psi/norma #Normalización
 E=(hbar*k0)**2/(2*m) #Energía
 
 #Potencial
-potencial='barrera'
+potencial='escalón'
 V_0=1.5
 V=seleccion_potencial(x,potencial,V_0)
 
@@ -71,10 +71,14 @@ line_prob, = ax1.plot(x, np.abs(psi)**2, color='blue', lw=2, label='Prob')
 line_real, = ax1.plot(x, np.real(psi), color='red', lw=2, label='Re')
 line_imag, = ax1.plot(x, np.imag(psi), color='green', lw=2, label='Im')
 
+plt.axhline(E,color='red', linestyle='--', label=f'$E$')
+plt.axhline(V_0,color='orange', linestyle=':', linewidth=1, label=f'$V_0$')
+ax1.fill_between(x,0,V,color='gray',alpha=0.4,label=f'$V(x)$')
+
 ax1.set_xlim(x_min, x_max)
 ax1.set_ylim(-1, 1)
 ax1.set_xlabel('$x$', fontsize=12)
-ax1.set_ylabel('$|psi|^2$, Re($psi$), Im($psi$)', fontsize=12)
+ax1.set_ylabel('$|\psi|^2$, Re($\psi$), Im($\psi$)', fontsize=12)
 ax1.set_title('Evolución de la ESDT', fontsize=14)
 ax1.legend()
 
@@ -99,6 +103,9 @@ def actualizar(frame):
 
         psi=spsolve(A,b) #Resolvemos el sistema
 
+        psi[0]=0.0 #Imponemos condiciones de frontera
+        psi[-1]=0.0
+
     line_prob.set_ydata(np.abs(psi)**2) #Actualizamos los datos
     line_real.set_ydata(np.real(psi))
     line_imag.set_ydata(np.imag(psi))
@@ -106,8 +113,8 @@ def actualizar(frame):
     t=frame*dframe*dt
     texto_tiempo.set_text(f'Tiempo: {t:.2f}')
 
-    norma=simpson(np.abs(psi)**2,x)
-    print(f"Norma: {norma}") #Imprimimos la norma por pantalla para asegurarnos de que es aprox. 1
+    #norma=simpson(np.abs(psi)**2,x)
+    #print(f"Norma: {norma}") #Imprimimos la norma por pantalla para asegurarnos de que es aprox. 1
 
     return line_prob,line_real,line_imag,texto_tiempo
 
@@ -117,4 +124,4 @@ ani=animation.FuncAnimation(fig,actualizar,frames=nt//dframe,init_func=inicializ
 #Guardar el gif
 ani.save('prueba.gif',writer='pillow')
 
-plt.show
+plt.show()
