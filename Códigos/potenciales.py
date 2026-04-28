@@ -17,14 +17,14 @@ def seleccion_potencial(x,tipo_potencial,V_0):
         V[(x>-10)&(x<10)]=-V_0
     if tipo_potencial=='delta_repulsiva':
         x0=0
-        alpha=10
+        alphadelta=10
         idx=np.argmin(np.abs(x-x0))
-        V[idx]=alpha/dx
+        V[idx]=alphadelta/dx
     if tipo_potencial=='delta_atractiva':
         x0=0
-        alpha=-10
+        alphadelta=-10
         idx=np.argmin(np.abs(x-x0))
-        V[idx]=alpha/dx
+        V[idx]=alphadelta/dx
     if tipo_potencial=='doble_barrera':
         V[((x>-20)&(x<-10))|((x>10)&(x<20))]=V_0
     #if tipo_potencial=='doble_delta':

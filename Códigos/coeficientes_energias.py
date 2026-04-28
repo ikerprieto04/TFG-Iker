@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 
 from potenciales import seleccion_potencial
 
-from coeficientes import calcular_coeficientes
+from coeficientes import calcular_coeficientes,RT_teorica
 
 #Constantes
 hbar=1
@@ -31,7 +31,7 @@ nt=5000 #Número de puntos temporales
 dt=0.01 #Interespaciado de puntos temporales
 
 #Potencial
-potencial='barrera'
+potencial='delta_repulsiva'
 V_0=1
 V=seleccion_potencial(x,potencial,V_0)
 
@@ -66,8 +66,9 @@ E_valores=(hbar*k_valores)**2/(2*m)
 R_sim=[]
 T_sim=[]
 
-x_R_potencial=-10
-x_T_potencial=10
+#Zona de "integración"
+x_R_potencial=-2
+x_T_potencial=2
 
 #Bucle principal
 for i in range(len(k_valores)):
@@ -80,7 +81,9 @@ for i in range(len(k_valores)):
     norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
     psi=psi/norma #Normalización
 
-    nt=int(2.5*abs(x0)/(k*dt))
+    nt=int(2.5*abs(x0)/(k*dt)) #Número de pasos temporales
+    #el paquete de ondas debe tener tiempo suficiente para chocar contra el potencial y alejarse
+    #2.5 es un factor que hace que la simulación ni se estanque ni que dure mucho
 
     for step in range(nt):
 
@@ -106,5 +109,22 @@ ax1.legend()
 ax1.grid(True, linestyle='--')
 fig1.tight_layout()
 fig1.savefig('RT_simulacion.png')
+
+V_0=1
+a=4
+alphadelta=3
+
+R_teo,T_teo=RT_teorica(E_valores,potencial,V_0,m,hbar,a,alphadelta)
+
+fig2, ax2 = plt.subplots(figsize=(8, 4))
+ax2.plot(E_valores,T_sim, color='red', lw=1.5, label='T Simulación')
+ax2.plot(E_valores,T_teo, color='blue',linestyle=':', lw=1.5, label='T Teórico')
+ax2.set_title('T vs E')
+ax2.set_xlabel('E')
+ax2.set_ylabel('T')
+ax2.legend()
+ax2.grid(True, linestyle='--')
+fig2.tight_layout()
+fig2.savefig('T.png')
 
 plt.show()
