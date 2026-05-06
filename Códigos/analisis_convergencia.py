@@ -74,7 +74,7 @@ ax1.set_ylabel(r'$|E_{\mathrm{num}}-E_n|$')
 ax1.legend()
 ax1.grid(True)
 fig1.tight_layout()
-fig1.savefig('analisis_error.png')
+fig1.savefig('analisis_convergencia.png')
 
 print(f"Coeficientes: {coef_ajuste}")
 print(f"R²: {r2:.6f}")
