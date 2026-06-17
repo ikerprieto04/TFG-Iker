@@ -1,0 +1,51 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{\numberline {1}Introducción}{1}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Fundamento teórico}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introducción}{3}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Ecuación de continuidad y corriente de probabilidad}{3}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Coeficientes de reflexión y transmisión en problemas de dispersión}{4}{subsection.2.2.1}%
+\contentsline {section}{\numberline {2.3}Ecuación de Schrödinger independiente del tiempo}{5}{section.2.3}%
+\contentsline {subsubsection}{Comportamiento local de la función de onda}{5}{section*.6}%
+\contentsline {subsubsection}{Estados ligados y de dispersión}{5}{section*.7}%
+\contentsline {subsection}{\numberline {2.3.1}Partícula libre}{6}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Potencial escalón}{6}{subsection.2.3.2}%
+\contentsline {subsubsection}{Caso $\bm {0<E<V_0}$}{7}{section*.8}%
+\contentsline {subsubsection}{Caso \bm {$E>V_0$}}{8}{section*.9}%
+\contentsline {subsection}{\numberline {2.3.3}Escalón de bajada}{9}{subsection.2.3.3}%
+\contentsline {subsubsection}{Caso \bm {$0>E>-V_0$}}{9}{section*.10}%
+\contentsline {subsubsection}{Caso \bm {$E>0$}}{10}{section*.11}%
+\contentsline {subsection}{\numberline {2.3.4}Barrera de potencial}{11}{subsection.2.3.4}%
+\contentsline {subsubsection}{Caso \bm {$E>V_0$}}{11}{section*.12}%
+\contentsline {subsubsection}{Caso \bm {$E<V_0$}}{12}{section*.13}%
+\contentsline {subsection}{\numberline {2.3.5}Pozo finito}{13}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {2.3.6}Delta}{14}{subsection.2.3.6}%
+\contentsline {subsubsection}{Caso Delta repulsiva (\bm {$\alpha >0,\ E>0$})}{14}{section*.14}%
+\contentsline {subsubsection}{Caso Delta atractiva (\bm {$\alpha <0,\ E>0$})}{15}{section*.15}%
+\contentsline {subsection}{\numberline {2.3.7}Otros}{15}{subsection.2.3.7}%
+\contentsline {subsubsection}{Doble barrera}{15}{section*.16}%
+\contentsline {subsubsection}{Doble delta}{15}{section*.17}%
+\contentsline {subsubsection}{$N$ deltas}{16}{section*.18}%
+\contentsline {section}{\numberline {2.4}Paquetes de onda}{16}{section.2.4}%
+\contentsline {subsubsection}{Conservación de la norma / Unitaridad}{16}{section*.19}%
+\contentsline {subsubsection}{Anchura}{16}{section*.20}%
+\contentsline {subsubsection}{Altura}{17}{section*.21}%
+\contentsline {subsubsection}{Posición y Teorema de Ehrenfest}{17}{section*.22}%
+\contentsline {subsubsection}{Principio de incertidumbre de Heisenberg}{17}{section*.23}%
+\contentsline {subsection}{\numberline {2.4.1}Representación en el espacio de momentos}{17}{subsection.2.4.1}%
+\contentsline {chapter}{\numberline {3}Metodología computacional}{20}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Crank Nicolson}{20}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Discretización de $H$ y de $\Psi $}{21}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Conservación de la norma}{24}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Análisis de estabilidad}{24}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {3.1.4}Selección de $\Delta x$ y $\Delta t$}{25}{subsection.3.1.4}%
+\contentsline {section}{\numberline {3.2}Verificación del algoritmo}{26}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Hermiticidad de $H$}{26}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Análisis de convergencia}{26}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Comparación de autovalores}{27}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Coste computacional}{29}{subsection.3.2.4}%
+\contentsline {subsection}{\numberline {3.2.5}Análisis del residuo}{30}{subsection.3.2.5}%
+\contentsline {chapter}{\numberline {4}Resultados}{32}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Crank Nicholson}{32}{section.4.1}%
+\contentsline {chapter}{Bibliografía}{33}{chapter*.24}%
+\contentsline {chapter}{Anexos}{34}{section*.25}%
+\contentsline {chapter}{\numberline {A}Anexo I}{37}{appendix.Alph1}%

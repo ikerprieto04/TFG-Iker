@@ -1,0 +1,133 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{bransden2000quantum}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=6f8c0c95c51fa06465c7eafd7053d100}{%
+           family={Bransden},
+           familyi={B\bibinitperiod},
+           given={B.\bibnamedelimi H.},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=b573826dd20a011501cdaa423ab001a4}{%
+           family={Joachain},
+           familyi={J\bibinitperiod},
+           given={C.\bibnamedelimi J.},
+           giveni={C\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Upper Saddle River, NJ}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Prentice Hall}%
+      }
+      \strng{namehash}{32b7d32b224ff85fd25f96de33145a9a}
+      \strng{fullhash}{32b7d32b224ff85fd25f96de33145a9a}
+      \strng{fullhashraw}{32b7d32b224ff85fd25f96de33145a9a}
+      \strng{bibnamehash}{32b7d32b224ff85fd25f96de33145a9a}
+      \strng{authorbibnamehash}{32b7d32b224ff85fd25f96de33145a9a}
+      \strng{authornamehash}{32b7d32b224ff85fd25f96de33145a9a}
+      \strng{authorfullhash}{32b7d32b224ff85fd25f96de33145a9a}
+      \strng{authorfullhashraw}{32b7d32b224ff85fd25f96de33145a9a}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2nd}
+      \field{isbn}{9780582356917}
+      \field{title}{Quantum Mechanics}
+      \field{year}{2000}
+    \endentry
+    \entry{griffiths2018introduction}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=a00328547222c4a2a201442ee59dccfd}{%
+           family={Griffiths},
+           familyi={G\bibinitperiod},
+           given={David\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=7a89e36dbf4f2fc28b7fa782d433b9e9}{%
+           family={Schroeter},
+           familyi={S\bibinitperiod},
+           given={Darrell\bibnamedelima F.},
+           giveni={D\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, United Kingdom}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{53401a5b91631c47aa1d458117bf3f6f}
+      \strng{fullhash}{53401a5b91631c47aa1d458117bf3f6f}
+      \strng{fullhashraw}{53401a5b91631c47aa1d458117bf3f6f}
+      \strng{bibnamehash}{53401a5b91631c47aa1d458117bf3f6f}
+      \strng{authorbibnamehash}{53401a5b91631c47aa1d458117bf3f6f}
+      \strng{authornamehash}{53401a5b91631c47aa1d458117bf3f6f}
+      \strng{authorfullhash}{53401a5b91631c47aa1d458117bf3f6f}
+      \strng{authorfullhashraw}{53401a5b91631c47aa1d458117bf3f6f}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3rd}
+      \field{isbn}{9781107189638}
+      \field{title}{Introduction to Quantum Mechanics}
+      \field{year}{2018}
+    \endentry
+    \entry{landau2024computational}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=3edeebf7f1eb1d1193bde49cc9f07554}{%
+           family={Landau},
+           familyi={L\bibinitperiod},
+           given={Rubin\bibnamedelima H},
+           giveni={R\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=31190889023325b36ac54c9aba9f748a}{%
+           family={Páez},
+           familyi={P\bibinitperiod},
+           given={Manuel\bibnamedelima J},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=a3df2e88aca7261a9608da39f638274f}{%
+           family={Bordeianu},
+           familyi={B\bibinitperiod},
+           given={Cristian\bibnamedelima C},
+           giveni={C\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{2712ec27094f34974b9a5305b0d7b441}
+      \strng{fullhash}{2712ec27094f34974b9a5305b0d7b441}
+      \strng{fullhashraw}{2712ec27094f34974b9a5305b0d7b441}
+      \strng{bibnamehash}{2712ec27094f34974b9a5305b0d7b441}
+      \strng{authorbibnamehash}{2712ec27094f34974b9a5305b0d7b441}
+      \strng{authornamehash}{2712ec27094f34974b9a5305b0d7b441}
+      \strng{authorfullhash}{2712ec27094f34974b9a5305b0d7b441}
+      \strng{authorfullhashraw}{2712ec27094f34974b9a5305b0d7b441}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Computational physics: Problem solving with Python}
+      \field{year}{2024}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,71 @@
+\documentclass[12pt, a4paper]{report}
+
+% Paquetes LaTeX y estilos globales
+\input{configuracion/paquetes} 
+\input{configuracion/estilos}
+
+% Cargar biblatex para \printbibliography (si ya se carga en paquetes, esta línea no hace daño)
+%\usepackage{biblatex}
+% \addbibresource{bibliografia.bib} % Descomentar y ajustar si se usa un archivo .bib
+
+\singlespacing %interlineado
+
+% Con \hypersetup podremos introducir los metadatos para la descripción del documento PDF. Recuerda modificarlo cuando transformes el documento.
+\hypersetup{ 
+    pdfauthor={Autor del trabajo}
+    pdftitle={Título del trabajo}
+    pdfsubject={Plantilla de la Universidad de Cádiz}
+    pdfkeywords{Palabras clave del documento}
+    pdflang={Idioma del documento}
+    pdfcreator={Creador del documento}
+}
+
+% Comienzo del documento
+\begin{document}
+
+    % Secciones preliminares (Sin número visible, pero con lógica romana)
+    \pagenumbering{roman} % El PDF contará internamente i, ii, iii...
+    \pagestyle{empty}    % Esto hace que NO se vea el número en el pie de página
+    
+    \input{secciones/01_cubierta}
+    \input{secciones/02_portada}
+    \input{secciones/03_firmatutor}
+    \input{secciones/04_resumen}
+    \input{secciones/05_palabrasclave}
+    
+    % Índice del documento y de figuras
+    % Índice
+    \begingroup
+        \hypersetup{linkcolor=black}
+        \newpage
+        % Seguimos en pagestyle empty, el índice tampoco llevará número visible
+        \tableofcontents
+        \thispagestyle{empty}
+    \endgroup
+    
+   % --- CUERPO DEL TRABAJO  ---
+    \newpage
+    \pagestyle{empty} 
+    \pagestyle{plain}  
+    
+
+% Capítulos del trabajo
+    % IMPORTANTE: POR % delante de la siguiente linea para que no aparezca en el trabajo final
+    \input{secciones/11_introduccion}
+    \input{secciones/12_fundamentoteorico}
+    \input{secciones/13_metodologia}
+    \input{secciones/14_resultados}
+    
+
+    % Bibliografía
+    \printbibliography[
+    heading=bibintoc,      % Añade al índice sin numerar
+    title=Bibliografía      % Título personalizado
+    ]
+    
+    %Anexos
+    \input{secciones/31_anexos}
+
+
+
+\end{document}

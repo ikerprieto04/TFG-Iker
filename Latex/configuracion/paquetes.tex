@@ -1,0 +1,59 @@
+\usepackage{graphicx} % Required for inserting images
+\graphicspath{{Graficas/}}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{bm}
+\usepackage{ragged2e}
+\usepackage{xcolor}
+\usepackage{multirow}
+\usepackage{amssymb}
+\usepackage{fancyhdr}
+\usepackage{subfigure}
+\usepackage{graphics}
+\usepackage{setspace}
+\usepackage{extarrows}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{gensymb}
+\usepackage{geometry}
+\usepackage{csquotes}
+
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}  % o la versión que tengas (1.18 es estable)
+
+
+\pagenumbering{arabic}
+
+\providecommand{\abs}[1]{\lvert#1\rvert}
+\providecommand{\norm}[1]{\lVert#1\rVert}
+\renewcommand{\figurename}{Figura}
+\usepackage[spanish,es-tabla]{babel}
+\renewcommand{\tablename}{Tabla}
+
+\definecolor{azulTFG}{RGB}{0,0,200}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=blue,
+    pdftitle={Overleaf Example},
+    pdfpagemode=FullScreen,
+    citecolor=azulTFG
+    }
+\urlstyle{same}
+
+
+
+
+%Gestión de anexos
+\usepackage{appendix}
+\renewcommand{\appendixname}{Anexos}
+\renewcommand{\appendixtocname}{Anexos}
+\renewcommand{\appendixpagename}{Anexos}
+
+\usepackage[backend=biber]{biblatex}
+\addbibresource{bibliografia.bib} % tu archivo .bib
+
+\usepackage{tikz} %Para los dibujos en Latex
+\usepackage{pgfplots}
