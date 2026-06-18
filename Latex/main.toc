@@ -43,7 +43,6 @@
 \contentsline {subsection}{\numberline {3.2.2}Análisis de convergencia}{26}{subsection.3.2.2}%
 \contentsline {subsection}{\numberline {3.2.3}Comparación de autovalores}{27}{subsection.3.2.3}%
 \contentsline {subsection}{\numberline {3.2.4}Coste computacional}{29}{subsection.3.2.4}%
-\contentsline {subsection}{\numberline {3.2.5}Análisis del residuo}{30}{subsection.3.2.5}%
 \contentsline {chapter}{\numberline {4}Resultados}{32}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Crank Nicholson}{32}{section.4.1}%
 \contentsline {chapter}{Bibliografía}{33}{chapter*.24}%
