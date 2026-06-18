@@ -52,11 +52,11 @@ De forma que, discretizando las variables:
     t &\rightarrow t_n=n\ \cdot\Delta t
 \end{align*}
 
-En los extremos del dominio espacial se imponen estrictamente condiciones de contorno de Dirichlet. Estas restricciones exigen que la función de onda se anule por completo en las fronteras físicas de la malla para cualquier instante de tiempo $t$:
+En los extremos del dominio espacial imponemos condiciones de contorno de Dirichlet. Estas restricciones exigen que la función de onda se anule por completo en las fronteras físicas de la malla para cualquier instante de tiempo $t$:
 \begin{equation}
 \Psi(L, t) = \Psi(-L, t) = 0
 \end{equation}
-Físicamente, la aplicación de estas condiciones de contorno equivale a introducir un pozo de potencial infinito en los bordes del entorno de simulación
+Estas condiciones de contorno equivale a introducir un pozo de potencial infinito en los bordes del entorno de simulación
 
 Usamos diferencias finitas de segundo orden para la segunda derivada espacial. Usamos las series de Taylor hacia adelante y hacia atrás alrededor de un punto $x$.$$ \psi(x + \Delta x) = \psi(x) + \psi'(x)\Delta x + \frac{\psi''(x)}{2!}\Delta x^2 + \frac{\psi'''(x)}{3!}\Delta x^3 + \frac{\psi^{(4)}(x)}{4!}\Delta x^4 + \dots $$
 $$ \psi(x - \Delta x) = \psi(x) - \psi'(x)\Delta x + \frac{\psi''(x)}{2!}\Delta x^2 - \frac{\psi'''(x)}{3!}\Delta x^3 + \frac{\psi^{(4)}(x)}{4!}\Delta x^4 - \dots $$
@@ -194,7 +194,7 @@ El método de Crank Nicolson destaca por ser incondicionalmente estable.
 
 Para demostrar dicha afirmación, se emplea el análisis de estabilidad de von Neumann. Este método evalúa si los errores crecen a medida que se avanza en los pasos de la simulación.
 
-Se asume que las soluciones son de tipo onda plana para los errores, es decir, una forma oscilatoria en el dominio espacial (donde $j$ es el índice espacial y $\Delta x$ el interespaciado de los puntos espaciales) multiplicada por un factor de amplificación $\xi(k)$ para los pasos temporales $n$:
+Las soluciones son de tipo onda plana (donde $j$ es el índice espacial y $\Delta x$ el interespaciado de los puntos espaciales) multiplicada por un factor de amplificación $\xi(k)$ para los pasos temporales $n$:
 \begin{equation*}
     \Psi_j^n=\xi^ne^{ikj\Delta x}
 \end{equation*}
@@ -324,7 +324,7 @@ Asimismo, se puede hallar el número $n$ a partir del cual existe un error entre
 Hemos visto que el método Crank Nicolson implica resolver un sistema de ecuaciones lineales para cada paso temporal:
 $$A\Psi^{n+1}=B\Psi^{n}$$
 Los métodos directos de resolución para matrices densas generales como la eliminación gaussiana o la descomposición LU implementados en paquetes como \textit{numpy.linalg.solve} provocan que la complejidad algorítmica sea de orden cúbico, $\mathcal{O}(N_x^3)$.\\
-Pero debido a la discretización por diferencias finitas la matriz $A$ posee una estructura tridiagonal. Almacenar esta matriz en un formato disperso (\textit{CSC} si es por columnas o \textit{CSR} si es por filas) reduce el coste de almacenamiento de $N_x^2$ (matriz $N_x \times N_x$) a un orden lineal de aproximadamente $3N_x$ elementos. Computacionalmente, resolver un sistema tridiagonal disperso mediante algoritmos especializados (como el algoritmo de de Thomas o factorizaciones dispersas en \textit{scipy.sparse.linalg.spsolve}) reduce la complejidad algorítmica a un orden estrictamente lineal, $\mathcal{O}(N_x)$.
+Pero debido a la discretización por diferencias finitas la matriz $A$ posee una estructura tridiagonal. Almacenar esta matriz en un formato disperso (\textit{CSC} si es por columnas o \textit{CSR} si es por filas) reduce el coste de almacenamiento de $N_x^2$ (matriz $N_x \times N_x$) a un orden lineal de $3N_x$ elementos. Computacionalmente, resolver un sistema tridiagonal disperso mediante algoritmos especializados (como el algoritmo de de Thomas o factorizaciones dispersas en \textit{scipy.sparse.linalg.spsolve}) reduce la complejidad algorítmica a un orden lineal, $\mathcal{O}(N_x)$.
 
 \begin{figure}[H]
     \centering

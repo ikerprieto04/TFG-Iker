@@ -14,20 +14,19 @@ Dichas EDPs se denominan parabólicas (la más conocida de este tipo es la ecuac
 
 \section{Ecuación de continuidad y corriente de probabilidad}
 
-Para garantizar la interpretación estadística de la mecánica cuántica, la norma de la función de onda debe conservarse en el tiempo, lo que implica que la probabilidad total de encontrar la partícula en todo el espacio es constante ($d/dt \int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx = 0$). A nivel local, esta conservación se expresa mediante una ecuación de continuidad análoga a la de la hidrodinámica o el electromagnetismo:
-
+Para garantizar la interpretación estadística de la mecánica cuántica, la norma de la función de onda debe conservarse en el tiempo, lo que implica que la probabilidad total de encontrar la partícula en todo el espacio es constante ($d/dt \int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx = 0$). Esta conservación se expresa mediante la ecuación de continuidad:
 \begin{equation}
 \frac{\partial \rho(x,t)}{\partial t} + \frac{\partial j(x,t)}{\partial x} = 0
 \end{equation}
 
 donde $\rho(x,t) = |\Psi(x,t)|^2 = \Psi^*(x,t)\Psi(x,t)$ es la densidad de probabilidad espacial, y $j(x,t)$ representa la \textbf{densidad de corriente de probabilidad}, que mide el flujo de probabilidad por unidad de tiempo.
 
-Para deducir la expresión analítica de $j(x,t)$, multiplicamos la ecuación de Schrödinger dependiente del tiempo por $\Psi^*(x,t)$ por la izquierda:
+Para deducir la expresión analítica de $j(x,t)$ multiplicamos la ecuación de Schrödinger dependiente del tiempo por $\Psi^*(x,t)$:
 \begin{equation}
 i\hbar \Psi^* \frac{\partial \Psi}{\partial t} = -\frac{\hbar^2}{2m} \Psi^* \frac{\partial^2 \Psi}{\partial x^2} + V(x)\Psi^*\Psi
 \end{equation}
 
-Tomando el complejo conjugado de la ecuación de Schrödinger y multiplicando por $\Psi(x,t)$ por la derecha, obtenemos:
+Tomando el complejo conjugado de la ecuación de Schrödinger y multiplicando por $\Psi(x,t)$, obtenemos:
 \begin{equation}
 -i\hbar \Psi \frac{\partial \Psi^*}{\partial t} = -\frac{\hbar^2}{2m} \Psi \frac{\partial^2 \Psi^*}{\partial x^2} + V(x)\Psi\Psi^*
 \end{equation}
@@ -37,7 +36,7 @@ Restando ambas ecuaciones y aislando la derivada temporal, el término del poten
 \frac{\partial}{\partial t}(\Psi^*\Psi) = \frac{i\hbar}{2m} \left( \Psi^* \frac{\partial^2 \Psi}{\partial x^2} - \Psi \frac{\partial^2 \Psi^*}{\partial x^2} \right) = -\frac{\partial}{\partial x} \left[ \frac{\hbar}{2m i} \left( \Psi^* \frac{\partial \Psi}{\partial x} - \Psi \frac{\partial \Psi^*}{\partial x} \right) \right]
 \end{equation}
 
-Comparando directamente con la ecuación de continuidad, identificamos la densidad de corriente de probabilidad en una dimensión como:
+Comparando directamente con la ecuación de continuidad, identificamos la densidad de corriente de probabilidad en 1D como:
 \begin{equation}
 j(x,t) = \frac{\hbar}{2mi} \left( \Psi^* \frac{\partial \Psi}{\partial x} - \Psi \frac{\partial \Psi^*}{\partial x} \right) = \frac{\hbar}{m} \text{Im} \left( \Psi^* \frac{\partial \Psi}{\partial x} \right)
 \end{equation}
@@ -52,7 +51,7 @@ Los coeficientes de reflexión ($R$) y transmisión ($T$) se definen como la raz
 R = \left| \frac{j_{\text{r}}}{j_{\text{i}}} \right|, \quad T = \left| \frac{j_{\text{t}}}{j_{\text{i}}} \right|
 \end{equation}
 
-Debido a la conservación global de la probabilidad (derivada de la hermiticidad del hamiltoniano), se debe cumplir estrictamente que:
+Debido a la conservación global de la probabilidad  se debe cumplir que:
 \begin{equation}
 R + T = 1
 \end{equation}
@@ -449,7 +448,7 @@ Las soluciones generales para cada intervalo son ondas oscilatorias:
 \[
 \psi_{III}(x)=Fe^{ikx}+Ge^{-ikx}\quad\text{para }x>a
 \]
-La condición de contorno impone estrictamente que $G=0$.
+La condición de contorno impone que $G=0$.
 Imponemos continuidad:
 \begin{itemize}
     \item $\psi_{I}(0)=\psi_{II}(0)$:

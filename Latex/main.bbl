@@ -19,6 +19,48 @@
 
 \refsection{0}
   \datalist[entry]{nty/global//global/global/global}
+    \entry{boyce2017elementary}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=cd2f3f46a13671d5a3c84ea92508961b}{%
+           family={Boyce},
+           familyi={B\bibinitperiod},
+           given={William\bibnamedelima E.},
+           giveni={W\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=1e7ccc9b6cddf4e828a034954daaa860}{%
+           family={DiPrima},
+           familyi={D\bibinitperiod},
+           given={Richard\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=1e95eeb69006bce8937d0c2a5eb87296}{%
+           family={Meade},
+           familyi={M\bibinitperiod},
+           given={Douglas\bibnamedelima B.},
+           giveni={D\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Hoboken, NJ}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{b324e48f0c4c936ae245e0cb508bf6e0}
+      \strng{fullhash}{b324e48f0c4c936ae245e0cb508bf6e0}
+      \strng{fullhashraw}{b324e48f0c4c936ae245e0cb508bf6e0}
+      \strng{bibnamehash}{b324e48f0c4c936ae245e0cb508bf6e0}
+      \strng{authorbibnamehash}{b324e48f0c4c936ae245e0cb508bf6e0}
+      \strng{authornamehash}{b324e48f0c4c936ae245e0cb508bf6e0}
+      \strng{authorfullhash}{b324e48f0c4c936ae245e0cb508bf6e0}
+      \strng{authorfullhashraw}{b324e48f0c4c936ae245e0cb508bf6e0}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{11th}
+      \field{isbn}{978-1-119-38140-2}
+      \field{title}{Elementary Differential Equations and Boundary Value Problems}
+      \field{year}{2017}
+      \true{nocite}
+    \endentry
     \entry{bransden2000quantum}{book}{}{}
       \name{author}{2}{}{%
         {{hash=6f8c0c95c51fa06465c7eafd7053d100}{%
@@ -126,6 +168,70 @@
       \field{labeltitlesource}{title}
       \field{title}{Computational physics: Problem solving with Python}
       \field{year}{2024}
+    \endentry
+    \entry{press2007numerical}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=0eab1ccd4d6c57a2ff6794a4724ccafb}{%
+           family={Press},
+           familyi={P\bibinitperiod},
+           given={William\bibnamedelima H},
+           giveni={W\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge university press}%
+      }
+      \strng{namehash}{0eab1ccd4d6c57a2ff6794a4724ccafb}
+      \strng{fullhash}{0eab1ccd4d6c57a2ff6794a4724ccafb}
+      \strng{fullhashraw}{0eab1ccd4d6c57a2ff6794a4724ccafb}
+      \strng{bibnamehash}{0eab1ccd4d6c57a2ff6794a4724ccafb}
+      \strng{authorbibnamehash}{0eab1ccd4d6c57a2ff6794a4724ccafb}
+      \strng{authornamehash}{0eab1ccd4d6c57a2ff6794a4724ccafb}
+      \strng{authorfullhash}{0eab1ccd4d6c57a2ff6794a4724ccafb}
+      \strng{authorfullhashraw}{0eab1ccd4d6c57a2ff6794a4724ccafb}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Numerical recipes 3rd edition: The art of scientific computing}
+      \field{year}{2007}
+      \true{nocite}
+    \endentry
+    \entry{sakurai2020modern}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=f7fe4eaf1ee9c40c20b04441f82e92e6}{%
+           family={Sakurai},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=b87d786f54d3cf33fabdda13f1df174d}{%
+           family={Napolitano},
+           familyi={N\bibinitperiod},
+           given={Jim},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, United Kingdom}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{e581c5d3f07348069c1c428801961418}
+      \strng{fullhash}{e581c5d3f07348069c1c428801961418}
+      \strng{fullhashraw}{e581c5d3f07348069c1c428801961418}
+      \strng{bibnamehash}{e581c5d3f07348069c1c428801961418}
+      \strng{authorbibnamehash}{e581c5d3f07348069c1c428801961418}
+      \strng{authornamehash}{e581c5d3f07348069c1c428801961418}
+      \strng{authorfullhash}{e581c5d3f07348069c1c428801961418}
+      \strng{authorfullhashraw}{e581c5d3f07348069c1c428801961418}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3rd}
+      \field{isbn}{9781108473224}
+      \field{title}{Modern Quantum Mechanics}
+      \field{year}{2020}
+      \true{nocite}
     \endentry
   \enddatalist
 \endrefsection

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.24)  18 JUN 2026 13:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.24)  18 JUN 2026 17:00
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1024,7 +1024,7 @@ File: mt-ppl.cfg 2005/11/16 v1.6 microtype config. file: Palatino (RS)
 ) (secciones/01_cubierta.tex
 
 pdfTeX warning: pdflatex (file ./figuras/marca-UniversidadSalamanca-color.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/marca-UniversidadSalamanca-color.pdf, id=130, 2987.5413pt x 825.12967pt>
+<figuras/marca-UniversidadSalamanca-color.pdf, id=126, 2987.5413pt x 825.12967pt>
 File: figuras/marca-UniversidadSalamanca-color.pdf Graphic file (type pdf)
 <use figuras/marca-UniversidadSalamanca-color.pdf>
 Package pdftex.def Info: figuras/marca-UniversidadSalamanca-color.pdf  used on input line 8.
@@ -1233,30 +1233,30 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 240.
 
-<Graficas/analisis_convergencia.png, id=407, 578.16pt x 289.08pt>
+<Graficas/analisis_convergencia.png, id=402, 578.16pt x 289.08pt>
 File: Graficas/analisis_convergencia.png Graphic file (type png)
 <use Graficas/analisis_convergencia.png>
 Package pdftex.def Info: Graficas/analisis_convergencia.png  used on input line 257.
 (pdftex.def)             Requested size: 318.66948pt x 159.33412pt.
 [26] [27 <./Graficas/analisis_convergencia.png>]
-<Graficas/3_comparacion_autovalores.png, id=420, 578.16pt x 289.08pt>
+<Graficas/3_comparacion_autovalores.png, id=415, 578.16pt x 289.08pt>
 File: Graficas/3_comparacion_autovalores.png Graphic file (type png)
 <use Graficas/3_comparacion_autovalores.png>
 Package pdftex.def Info: Graficas/3_comparacion_autovalores.png  used on input line 306.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
-<Graficas/3_comparacion_autovalores_error.png, id=421, 578.16pt x 289.08pt>
+<Graficas/3_comparacion_autovalores_error.png, id=416, 578.16pt x 289.08pt>
 File: Graficas/3_comparacion_autovalores_error.png Graphic file (type png)
 <use Graficas/3_comparacion_autovalores_error.png>
 Package pdftex.def Info: Graficas/3_comparacion_autovalores_error.png  used on input line 318.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
  [28 <./Graficas/3_comparacion_autovalores.png>]
-<Graficas/3_coste_computacional_1.png, id=430, 578.16pt x 289.08pt>
+<Graficas/3_coste_computacional_1.png, id=425, 578.16pt x 289.08pt>
 File: Graficas/3_coste_computacional_1.png Graphic file (type png)
 <use Graficas/3_coste_computacional_1.png>
 Package pdftex.def Info: Graficas/3_coste_computacional_1.png  used on input line 331.
 (pdftex.def)             Requested size: 318.66948pt x 159.33412pt.
  [29 <./Graficas/3_comparacion_autovalores_error.png>]
-<Graficas/3_coste_computacional_2.png, id=437, 578.16pt x 289.08pt>
+<Graficas/3_coste_computacional_2.png, id=432, 578.16pt x 289.08pt>
 File: Graficas/3_coste_computacional_2.png Graphic file (type png)
 <use Graficas/3_coste_computacional_2.png>
 Package pdftex.def Info: Graficas/3_coste_computacional_2.png  used on input line 337.
@@ -1285,23 +1285,23 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 80B38B368600A9E8DB1B363A67813B43;5216.
+(rerunfilecheck)             Checksum: 990C2007D1F6B0BD2B3F90A1F5666FA1;5107.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 44240 strings out of 467871
- 981723 string characters out of 5418376
- 1920392 words of memory out of 5000000
- 71971 multiletter control sequences out of 15000+600000
- 688640 words of font info for 320 fonts, out of 8000000 for 9000
+ 44248 strings out of 467871
+ 982238 string characters out of 5418376
+ 1920498 words of memory out of 5000000
+ 71979 multiletter control sequences out of 15000+600000
+ 688497 words of font info for 318 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  108i,15n,111p,1029b,2404s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmr.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmri.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplb8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplr8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on main.pdf (49 pages, 634087 bytes).
+Output written on main.pdf (49 pages, 635313 bytes).
 PDF statistics:
  570 PDF objects out of 1000 (max. 8388607)
- 148 named destinations out of 1000 (max. 500000)
- 71971 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 151 named destinations out of 1000 (max. 500000)
+ 71963 words of extra memory for PDF output out of 74296 (max. 10000000)
 

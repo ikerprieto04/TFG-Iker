@@ -45,6 +45,5 @@
 \contentsline {subsection}{\numberline {3.2.4}Coste computacional}{29}{subsection.3.2.4}%
 \contentsline {chapter}{\numberline {4}Resultados}{32}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Crank Nicholson}{32}{section.4.1}%
-\contentsline {chapter}{Bibliografía}{33}{chapter*.24}%
 \contentsline {chapter}{Anexos}{34}{section*.25}%
 \contentsline {chapter}{\numberline {A}Anexo I}{37}{appendix.Alph1}%
