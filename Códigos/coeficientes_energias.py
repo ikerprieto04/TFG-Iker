@@ -20,9 +20,8 @@ m=1
 
 #Dominio espacial
 nx=2000 #número de puntos espaciales
-x_min=-200
-x_max=200
-x=np.linspace(x_min,x_max,nx)
+L=200
+x=np.linspace(-L,L,nx)
 dx=x[1]-x[0] #interespaciado de puntos espaciales
 
 

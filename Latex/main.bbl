@@ -169,6 +169,37 @@
       \field{title}{Computational physics: Problem solving with Python}
       \field{year}{2024}
     \endentry
+    \entry{Miller2008}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=220d9e3a284d73e68460d128d68694b1}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={David\bibnamedelimb A.\bibnamedelimi B.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, UK}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{220d9e3a284d73e68460d128d68694b1}
+      \strng{fullhash}{220d9e3a284d73e68460d128d68694b1}
+      \strng{fullhashraw}{220d9e3a284d73e68460d128d68694b1}
+      \strng{bibnamehash}{220d9e3a284d73e68460d128d68694b1}
+      \strng{authorbibnamehash}{220d9e3a284d73e68460d128d68694b1}
+      \strng{authornamehash}{220d9e3a284d73e68460d128d68694b1}
+      \strng{authorfullhash}{220d9e3a284d73e68460d128d68694b1}
+      \strng{authorfullhashraw}{220d9e3a284d73e68460d128d68694b1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780521897839}
+      \field{title}{Quantum Mechanics for Scientists and Engineers}
+      \field{year}{2008}
+      \true{nocite}
+    \endentry
     \entry{press2007numerical}{book}{}{}
       \name{author}{1}{}{%
         {{hash=0eab1ccd4d6c57a2ff6794a4724ccafb}{%
@@ -232,6 +263,46 @@
       \field{title}{Modern Quantum Mechanics}
       \field{year}{2020}
       \true{nocite}
+    \endentry
+    \entry{Trefethen:1982:GVF}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=e3376455eaec77b00950a1dc9ce095f5}{%
+           family={Trefethen},
+           familyi={T\bibinitperiod},
+           given={Lloyd\bibnamedelima N.},
+           giveni={L\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \strng{namehash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{fullhash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{fullhashraw}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{bibnamehash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{authorbibnamehash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{authornamehash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{authorfullhash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{authorfullhashraw}{e3376455eaec77b00950a1dc9ce095f5}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0036-1445}
+      \field{journaltitle}{SIAM Review}
+      \field{month}{4}
+      \field{number}{2}
+      \field{title}{Group Velocity in Finite Difference Schemes}
+      \field{volume}{24}
+      \field{year}{1982}
+      \true{nocite}
+      \field{pages}{113\bibrangedash 136}
+      \range{pages}{24}
+      \verb{doi}
+      \verb https://doi.org/10.1137/1024038
+      \endverb
+      \verb{urlraw}
+      \verb https://siam.org
+      \endverb
+      \verb{url}
+      \verb https://siam.org
+      \endverb
     \endentry
   \enddatalist
 \endrefsection

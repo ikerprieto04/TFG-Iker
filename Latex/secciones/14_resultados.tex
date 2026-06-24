@@ -1,6 +1,87 @@
-\newpage{\ }
-\cleardoublepage
-\chapter{Resultados}\label{cap:resultados}
 
-\section{Crank Nicholson}
-...
+
+\chapter{Resultados y aplicaciones}\label{cap:resultados}
+\section{Aplicación al paquete libre}
+En la sección 2.4. hemos estudiado distintas propiedades del paquete libre gaussiano que pueden ser simuladas para comprobar si nuestro algoritmo computacional es correcto y se ajusta a las expresiones teóricas de dicha sección.\\
+A lo largo de este capítulo de resultados es importante destacar que hay que tener cuidado con los límites del mallado. Esto es debido a que el paquete cuando llega a los límites de la malla de simulación el paquete choca con las paredes y provoca inestabilidades en la simulación. Estas inestabilidades se deben a las condiciones de Dirichlet, que anulan la función de onda en los límites $x=L$ y $x=-L$.
+\subsubsection{Conservación de la energía}
+Los valores de los parámetros de la simulación son: $N_x=1001$; $L=100$; $\Delta x=0,2$; $N_t=10000$; $\Delta t=0,01$; $dframe=20$.\\
+Los valores de los parámetros del paquete gaussiano son: $x_0=-30$; $k_0=1,5$; $\sigma_0=2$.\\
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_conservacion_energia_1.png}
+    \caption{Representación gráfica de la energía respecto al tiempo para $L=100$}
+\end{figure}
+En un principio la energía debería de mantenerse constante, pero vemos que no es así. Esto sugiere un factor que tendremos que tener en cuenta en las siguientes simulaciones. El paquete ha llegado al límite de la malla y al imponer condiciones de Dirichlet se destruye la energía, lo que provoca que la energía deje de ser constante a partir de $t\approx 55$ s.\\
+Este problema se soluciona de dos posibles maneras: incrementando $k_0$ o incrementando $L$.\\
+Ahora $L=200$ (entonces $\Delta x=0,4$) obteniendo la siguiente gráfica:
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_conservacion_energia_2.png}
+    \caption{Representación gráfica de la energía respecto al tiempo para $L=200$}
+\end{figure}
+Ahora la energía no varía con el tiempo. Podemos comprobar si el valor constante de la energía es el correcto. La expresión del valor esperado de la energía en el espectro continuo hemos visto que es: $\langle E \rangle_{\text{continuo}}= \frac{\hbar^2}{4ma^2} + \frac{\hbar^2 k_0^2}{2m}$, mientras que la expresión del valor esperado de la energía en el espectro discreto es: $\langle E \rangle_{\text{discreto}}= \frac{1}{\Delta x^2} \left[ 1 - \cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right]$
+Sustituyendo valores obtenemos: $\langle E \rangle_{\text{continuo}}=1,1875$, $\langle E \rangle_{\text{discreto}}=1,142978$. El valor promedio de $\langle E \rangle$ en la simulación es $\langle E \rangle_{\text{sim}}=1,142979$. Es decir, la formulación teórica de $\langle E \rangle_{\text{discreto}}$ coincide con el resultado de la simulación.
+
+\subsubsection{Conservación de la norma}
+Las siguientes simulaciones se realizarán con los siguientes parámetros al ser más precisas: $N_x=2001$; $L=400$; $\Delta x=0,4$; $N_t=10000$; $\Delta t=0,01$; $dframe=20$\\
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_conservacion_norma.png}
+    \caption{Representación gráfica de la norma respecto al tiempo.}
+\end{figure}
+Como vemos la norma es igual a 1, lo que indica que la simulación es estable.
+
+\subsubsection{Teorema de Ehrenfest}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_teorema_ehrenfest.png}
+    \caption{Representación gráfica de $ \langle x \rangle$  frente a $t$.}
+\end{figure}
+
+Tanto $ \langle x \rangle_{\text{teo}}$ como $ \langle x \rangle_{\text{sim}}$ exhiben un comportamiento lineal dependiente del tiempo. Podemos ver el error cometido al realizar la simulación:
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_error_ehrenfest.png}
+    \caption{Representación gráfica de $| \langle x \rangle_{\text{teo}}-\langle x \rangle_{\text{sim}}|$  frente a $t$.}
+\end{figure}
+
+El error absoluto de los valores esperados teóricos y simulado de la posición tiene una tendencia lineal.\\
+Sabemos que $v_{g,\text{teo}}=\hbar k=k$, mientras que $\langle v_g \rangle_{\text{sim}}$ viene dada por \ref{eq:velogrupovalesp}. Sustituyendo los valores: $v_{g,\text{teo}}=1,5$; $\langle v_g \rangle \approx 1,3975$.
+Esta diferencia provoca que el paquete viaje más lento que el teórico. La pendiente de la gráfica será:
+$$v_{g,\text{teo}} - \langle v_g \rangle_{\text{sim}}=0,1025$$
+
+\subsubsection{Anchura}
+
+Teniendo en cuenta que $\Delta x = \frac{\sigma_0}{\sqrt{2}}$, podemos representar $\sigma$ a partir de $\Delta x$:
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_anchura.png}
+    \caption{Representación gráfica de $ \sigma$  frente a $t$.}
+\end{figure}
+
+
+\subsubsection{Altura}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_altura.png}
+    \caption{Representación gráfica de $|\Psi|^2$  frente a $t$.}
+\end{figure}
+
+Vemos que tanto los valores teóricos como los experimentales siguen una curva 
+
+
+\subsubsection{Principio de incertidumbre}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_principio_incertidumbree.png}
+    \caption{Representación gráfica de $\Delta x \Delta p$ frente a $t$.}
+\end{figure}
+La gráfica muestra una dependencia lineal prácticamente perfecta del producto de incertidumbres respecto al tiempo. 
+
+
+
+\section{Aplicación a potenciales}
+

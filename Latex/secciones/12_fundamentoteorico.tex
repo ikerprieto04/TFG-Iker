@@ -1,5 +1,5 @@
-\newpage{\ }
-\cleardoublepage
+%\newpage{\ }
+%\cleardoublepage
 \chapter{Fundamento teórico}\label{cap:fundteorico}
 
 \section{Introducción}
@@ -56,7 +56,144 @@ Debido a la conservación global de la probabilidad  se debe cumplir que:
 R + T = 1
 \end{equation}
 
-En las simulaciones numéricas del Capítulo 4, estos coeficientes se calcularán integrando la densidad de probabilidad $|\Psi(x,t)|^2$ en las regiones correspondientes tras la colisión del paquete de ondas.
+En las simulaciones numéricas del Capítulo 4, estos coeficientes se calcularán integrando la densidad de probabilidad $|\Psi(x,t)|^2$ en las regiones correspondientes tras la colisión del paquete de ondas. Para cualquier potencial se puede definir una frontera izquierda y una frontera derecha en las que el potencial esté dentro de estas fronteras. De esta manera los coeficientes de refelxión y transmisión se pueden escribir como:
+\begin{equation}
+    R = \int_{-\infty}^{x_{izq}} |\psi(x, t_{final})|^2 dx
+\end{equation}
+\begin{equation}
+    T = \int_{x_{der}}^{\infty} |\psi(x, t_{final})|^2 dx
+\end{equation}
+
+
+\section{Paquetes de onda}
+Tal como hemos visto en el apartado 2.2.1., una onda plana $\psi(x,t) = A e^{i(kx-\omega t)}$ no es normalizable. Por lo que construimos un paquete de ondas mediante la superposición de ondas planas con distintos números de onda $k$.\newline
+El estado inicial de referencia será el \textbf{paquete de ondas gaussiano}, definido en $t=0$ como:
+\[
+\Psi(x,0) = \frac{1}{(2\pi \sigma_0^2)^{1/4}} \exp\left( -\frac{(x-x_0)^2}{2\sigma_0^2} \right) \exp(ik_0 x)
+\]
+donde $x_0$ es la posición inicial, $\sigma_0$ es la anchura inicial y $p_0 = \hbar k_0$ es el momento medio inicial. El estudio de su evolución nos permite establecer parámetros que serán analizados mediante simulación numérica posteriormente.
+\subsection{Conservación de la energía}
+El valor esperado de la energía es:
+\begin{equation}
+\begin{split}
+\langle E \rangle & =\frac{(-i\hbar)^2}{2m}\int_{-\infty}^{\infty} \Psi^*(x,0)\,\frac{d^2}{dx^2}\Psi(x,0)\ dx \\
+ & = -\frac{\hbar^2 |A|^2}{2m}\int_{-\infty}^{\infty}e^{-\frac{x^2}{\sigma_0^2}}\left(-k_0^2 + \frac{x^2}{\sigma_0^4}- \frac{1}{\sigma_0^2}+ \frac{2ik_0 x}{\sigma_0}\right) dx \\
+ & =-\frac{\hbar^2 |A|^2}{2m}\left\{\frac{\sqrt{\pi}}{2\sigma_0}\left( \frac{1}{\sigma_0^2} + k_0^2 \right)\sigma_0\sqrt{\pi}\right\}\\
+ & = \frac{\hbar^2}{4m\sigma_0^2} + \frac{\hbar^2 k_0^2}{2m}
+\end{split}
+\end{equation}
+donde el término $\frac{\hbar^2 k_0^2}{2m}$ representa la energía libre de una onda y el término $\frac{\hbar^2}{4ma^2}$ es el término asociado a la dispersión del paquete gaussiano.
+
+\subsection{Conservación de la norma / Unitaridad}
+La probabilidad de encontrar a la partícula en todo el espacio debe ser siempre igual a 1. Dado que el Hamiltoniano es un operador hermítico, la evolución temporal de la Ecuación de Schrödinger es unitaria, lo que provoca que:
+\[
+\int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx = 1 \quad \forall t
+\]
+
+
+\subsection{Posición y Teorema de Ehrenfest}
+El centro del paquete de ondas representa el valor esperado de la posición de la partícula $\langle \hat{x} \rangle$. Según el Teorema de Ehrenfest:
+\[
+\frac{d\langle \hat{x} \rangle}{dt} = \frac{\langle \hat{p} \rangle}{m}
+\]
+Para una partícula libre o bajo un potencial constante, el momento se conserva ($\langle \hat{p} \rangle = \hbar k_0$), por lo que el centro del paquete se desplaza con una velocidad constante, conocida como velocidad de grupo ($v_g$):
+\begin{equation} 
+    \langle x \rangle (t) = x_0 + v_g t = x_0 + \frac{\hbar k_0}{m} t \label{eq:ehrenfest}
+\end{equation}
+
+
+\subsection{Anchura}
+A diferencia de una partícula clásica, un paquete de ondas cuántico libre no mantiene su forma. Debido a que la relación de dispersión para una partícula libre es cuadrática ($E = \frac{\hbar^2 k^2}{2m}$) las componentes de onda con mayor $k$ viajan más rápido que las de menor $k$. Esto provoca un ensanchamiento del paquete.
+Para conocer como la anchura varía con el tiempo podemos aplicar el principio de incertidumbre y álgebra de conmutadores.
+$$\Delta x^2(t) = \langle x(t)^2 \rangle - \langle x(t) \rangle^2$$
+Elevando al cuadrado la ecuación \ref{eq:ehrenfest}:
+$$x(t)^2= \left( x_0 + \frac{p}{m}t \right)^2 = x_0^2 + \frac{p^2}{m^2}t^2 + \frac{t}{m} \big( x_0 p + p x_0 \big)$$
+$$\langle x(t)^2 \rangle= \langle \left( x_0 +  \frac{p}{m}t  \right)^2 \rangle= \langle x_0^2 \rangle + \langle \frac{p^2}{m^2} \rangle t^2 + \frac{t}{m} \langle x_0 p + p x_0 \rangle$$
+Pero $\langle x_0p + p x_0 \rangle = 0$. En $t=0$ asumimos que el paquete está en el origen ($\langle x_0 \rangle = 0$ ) y en el reposo ($\langle p_0 \rangle = 0$). Teniendo en cuenta que para cualquier operador $A$ la incertidumbre es:
+\begin{equation}
+    \Delta A^2= \langle A^2 \rangle - \langle A \rangle^2
+\end{equation}
+Aplicado a este caso:
+\begin{equation}
+    \Delta x^2(t) = \Delta x_0^2 + \frac{\Delta p_0^2}{m^2}t^2 \label{eq:anchura1}
+\end{equation}
+En el caso de mínima incertidumbre: $$\Delta x_0 \Delta p_0 = \frac{\hbar}{2} \implies \Delta p_0^2 = \frac{\hbar^2}{4\Delta x_0^2}$$
+Por lo que podemos rescribir la ecuación \ref{eq:anchura1} como:
+\begin{equation}
+    \Delta x^2(t) = \Delta x_0^2 +\frac{\hbar^2 t^2}{4m^2 \Delta x_0^2} = \Delta x_0^2 \left[1 +\left( \frac{\hbar t}{2m\Delta x_0^2}\right)^2\right] \label{eq:anchura2}
+\end{equation}
+En una distribucón gaussiana la probabilidad viene dada por: $$P(x) =\frac{1}{\sqrt{2\pi}\Delta x} e^{-\frac{1}{2}\left( \frac{x - x_0}{\Delta x} \right)^2 }$$
+siendo $\Delta x$ la incertidumbre que coincide con la desviación estándar. La densidad de probabilidad para nuestro paquete gaussiano toma la siguiente forma:
+\begin{equation}
+    |\Psi(x,0)|^2 =\frac{1}{\sqrt{2\pi}\sigma} e^{ -\left( \frac{x - x_0}{\sigma} \right)^2 }
+\end{equation}
+Entonces:
+\begin{equation}
+    \Delta x^2 = \frac{\sigma^2}{2} \implies \Delta x = \frac{\sigma}{\sqrt{2}} \label{eq:anchura3}
+\end{equation}
+Teniendo en cuenta \ref{eq:anchura3}:
+$$\frac{\sigma(t)^2}{2} = \frac{\sigma_0^2}{2} \left[ 1 + \left( \frac{\hbar t}{2m (\sigma_0^2 / 2)} \right)^2 \right]$$
+Entonces la anchura en función del tiempo dada por:
+\begin{equation}
+\sigma(t) = \sigma_0 \sqrt{1 + \left( \frac{\hbar t}{2m\sigma_0^2} \right)^2}
+\end{equation}
+Esta expresión muestra que el paquete se ensancha más rápido cuanto más estrecho sea inicialmente.
+\subsection{Altura}
+Como consecuencia de la conservación de la norma (el área bajo la curva de probabilidad $|\Psi|^2$ debe ser constante), si el paquete aumenta su anchura, su amplitud máxima debe disminuir. La altura máxima se encuentra exactamente en su centro ($x = \langle x \rangle$).\\
+La altura máxima en $t=0$ y por lo tanto en $x=x_0$ es directamente el factor de normalización, luego:
+\begin{equation}
+    |\Psi_{\text{max}}(t=0)|^2 = \frac{1}{\sqrt{2\pi}\sigma_0}
+\end{equation}
+Luego la altura máxima evolucionará como:
+\begin{equation}
+    |\Psi_{\text{max}}(t)|^2 = \frac{1}{\sqrt{2\pi}\sigma(t)}
+\end{equation}
+
+Por lo tanto, la amplitud de la función de onda decae como $1/\sqrt{\sigma(t)}$.
+
+\subsection{Principio de incertidumbre de Heisenberg}
+No podemos conocer simultáneamente el par de variables posición y momento. Matemáticamente:
+$$\Delta x\Delta p \geq \frac{\hbar}{2}$$
+
+En una partícula libre $p$ conmuta con $H=\frac{p^2}{2m}$ por lo que $p$ es una constante del movimiento y su valor es constante respecto al tiempo: $p(t)=p_0\implies \Delta p(t)=\Delta p_0$\\
+Entonces sustituyendo \ref{eq:anchura2} en el producto de incertidumbres:
+$$\Delta x(t)\Delta p(t)=\left[ \Delta x_0\sqrt{1+\left(\frac{\hbar t}{2m(\Delta x_0)^2}\right)^2} \right] \Delta p_0$$
+Si estamos en mínima incertidumbre: $\Delta x_0\Delta p_0 = \frac{\hbar}{2}$. Sustituyendo dicha relación:
+\begin{equation}
+\Delta x(t)\Delta p(t)=\frac{\hbar}{2}\sqrt{1+\left(\frac{\hbar t}{2m(\Delta x_0)^2}\right)^2}
+\end{equation}
+
+
+\subsection{Representación en el espacio de momentos}
+La función de onda en el espacio de momentos $\Phi(k,0)$ se obtiene mediante la transformada de Fourier de la función de onda en el espacio de posiciones $\Psi(x,0)$.
+\begin{equation}
+\Phi(p,0) = \frac{1}{\sqrt{2\pi\hbar}} \int_{-\infty}^{\infty} \Psi(x,0) e^{-\frac{ipx}{\hbar}} dx
+\end{equation}
+La expresión para el paquete gaussiano es:
+\begin{equation}
+\Phi(p,0) = \frac{1}{\sqrt{2\pi\hbar}} \frac{1}{(2\pi\sigma_0^2)^{1/4}} \int_{-\infty}^{\infty} e^{-\frac{(x-x_0)^2}{2\sigma_0^2}} e^{ik_0x} e^{-\frac{ipx}{\hbar}} dx
+\end{equation}
+Realizamos el cambio de variable $u = x - x_0$ y resolvemos, obteniendo finalmente:
+\begin{equation}
+\Phi(p,0) = \left( \frac{\sigma_0^2}{\pi\hbar^2} \right)^{1/4} e^{-\frac{\sigma_0^2(p-p_0)^2}{2\hbar^2}}
+\end{equation}
+Sabiendo que $p=\hbar k$:
+\begin{equation}
+    \Phi(k,0) = \left( \frac{\sigma_0^2}{\pi} \right)^{1/4} e^{-\frac{\sigma_0^2 (k-k_0)^2}{2}}
+\end{equation}
+la densidad de probabilidad en el espacio de momentos es:
+\begin{equation}
+|\Phi(p,0)|^2 = \sqrt{\frac{\sigma_0^2}{\pi\hbar^2}} e^{-\frac{\sigma_0^2(p-p_0)^2}{\hbar^2}}
+\end{equation}
+o equivalentemente:
+\begin{equation}
+|\Phi(k,0)|^2 = \sqrt{\frac{\sigma_0^2}{\pi}} e^{-{\sigma_0^2(k-k_0)^2}}
+\end{equation}
+
+Esta ecuación representa una distribución normalizada respecto a la variable $p$, centrada en el momento lineal medio $p_0$. Comparando con la forma estándar de una gaussiana estadística, la desviación estándar del paquete en el espacio de momentos ($\sigma_p$) es exactamente:
+\begin{equation}
+\sigma_p = \frac{\hbar}{2\sigma_0}
+\end{equation}
 
 \section{Ecuación de Schrödinger independiente del tiempo}
 Supongamos que el potencial de \ref{eq:21} es independiente del tiempo y únicamente de la posición, es decir, $V=V(x)$. En este caso podríamos recurrir a la resolución de dicha EDP mediante el método de separación de variables, de modo que la solución tendrá la siguiente forma:
@@ -132,7 +269,7 @@ donde si $k>0$ se trata de una onda viajando hacia la derecha y si $k<0$ está v
 El espectro es un continuo. \newline
 Al extenderse por todo el espacio, estas soluciones ideales no son normalizables, por lo que requiere integrarlas en \textit{paquetes de ondas} localizados.
 
-\subsection{Potencial escalón}
+\subsection{Potencial escalón} \label{sec:potencial_escalon}
 
 \begin{figure}[H]
 \centering
@@ -329,7 +466,7 @@ V(x) =
 \caption{Escalón de bajada}
 \end{minipage}
 \end{figure}
-\subsubsection{Caso \bm{$0>E>-V_0$}}
+\subsubsection{Caso \bm{$E>0$}}
 \begin{itemize}
     \item Región $x<0$:
     \[
@@ -373,7 +510,7 @@ Imponemos continuidad:
     k(A-B)=qC
     \]
 \end{itemize}
-Al igual que en el apartado anterior, expresamos las amplitudes reflejada y transmitida ($B$ y $C$) en función de la incidente ($A$):
+Al igual que en \ref{sec:potencial_escalon}, expresamos las amplitudes reflejada y transmitida ($B$ y $C$) en función de la incidente ($A$):
 \[
 \frac{B}{A}=\frac{k-q}{k+q}
 \]
@@ -386,7 +523,7 @@ R=\frac{|B|^2}{|A|^2}=\left(\frac{k-q}{k+q}\right)^2=\left[\frac{\sqrt{E}-\sqrt{
 \[
 T=\frac{q}{k}\frac{|C|^2}{|A|^2}=\frac{q}{k}\left(\frac{2k}{k+q}\right)^2=\frac{4kq}{(k+q)^2}=\frac{4\sqrt{E(E+V_0)}}{\left(\sqrt{E}+\sqrt{E+V_0}\right)^2}
 \]
-\subsubsection{Caso \bm{$E>0$}}
+\subsubsection{Caso \bm{$0>E>-V_0$}}
 En este caso, no tiene sentido definir coeficientes de reflexión y transmisión debido a que para $x<0$ no hay onda incidente ni flujo entrante y no existe el concepto de onda incidente, reflejada o transmitida.
 \subsection{Barrera de potencial}
 \begin{figure}[H]
@@ -704,9 +841,34 @@ Al igual que en el caso anterior, $E>0$ para que las soluciones sean de scatteri
 \subsection{Otros}
 
 \subsubsection{Doble barrera}
+Tendremos 5 regiones: I ($x<0$), II ($0<x<a$), III ($a<x<2a$), IV ($2a<x<3a$) y V ($x>3a$), donde las barreras se encuentran en las regiones II y IV con altura $V_0$. Resolviendo de la misma manera que los potenciales anteriores obtendremos un sistema de 8 ecuaciones con 8 incógnitas.\\
+La manera más eficiente de resolver la doble barrera es mediante el método de las matrices de transferencia.
+$$\begin{pmatrix} A_{\text{izq}} \\ B_{\text{izq}} \end{pmatrix} = M_{\text{barrera}} \begin{pmatrix} A_{\text{der}} \\ B_{\text{der}} \end{pmatrix}$$
+donde $T=|t|^2=\frac{1}{|\alpha|^2}$\\
+La matriz de transferencia de una barrera simple es:
+$$M_{\text{barrera}}=\begin{pmatrix}
+  \cosh(\kappa a) + i \frac{\kappa^2 - k^2}{2k\kappa} \sinh(\kappa a) & -i \frac{\kappa^2 + k^2}{2k\kappa} \sinh(\kappa a) \\
+  i \frac{\kappa^2 + k^2}{2k\kappa} \sinh(\kappa a) & \cosh(\kappa a) - i \frac{\kappa^2 - k^2}{2k\kappa} \sinh(\kappa a)
+\end{pmatrix}$$
+Luego los elementos de matriz son:
+$$M_{11} = M_{22}^* = \cosh(\kappa a) + i \frac{\kappa^2 - k^2}{2k\kappa} \sinh(\kappa a)$$
+$$M_{12} = M_{21}^* = -i \frac{\kappa^2 + k^2}{2k\kappa} \sinh(\kappa a)$$
+donde $k = \frac{\sqrt{2mE}}{\hbar}$ y $\kappa = \frac{\sqrt{2m(V_0 - E)}}{\hbar}$\\
+La matriz de transferencia de un pozo es:
+$$M_{\text{pozo}} = \begin{pmatrix} e^{-ika} & 0 \\ 0 & e^{ika} \end{pmatrix}$$
+La matriz de transferencia total será el producto de la matriz de la primera barrera, el pozo intermedio y la segunda barrera, respectivamente:
+$${M}_{\text{total}} = {M}_{\text{barrera}} \cdot {M}_{\text{pozo}} \cdot {M}_{\text{barrera}}$$
+cuyos elementos serán:
+$${M}_{\text{total}} = \begin{pmatrix} T_{11} & T_{12} \\ T_{21} & T_{22} \end{pmatrix}$$
+El coeficiente de transmisión será:
+$$t = \frac{1}{T_{11}}$$ $${T} = |t|^2 = \frac{1}{|T_{11}|^2}$$
+sustituyendo la expresión general para $|T_{11}|$:
+$$T = \frac{1}{1 + \frac{(\kappa^2+k^2)^2}{k^2\kappa^2} \sinh^2(\kappa a) \left[ \cosh(\kappa a)\cos(ka) + \left(\frac{\kappa^2-k^2}{2k\kappa}\right)\sinh(\kappa a)\sin(ka) \right]^2}$$
+Las resonancias ocurrirán cuando $T=1$, es decir:
+$$\cosh(\kappa a)\cos(ka) + \left(\frac{\kappa^2-k^2}{2k\kappa}\right)\sinh(\kappa a)\sin(ka) = 0 \implies \tan(ka) = -\frac{2k\kappa}{\kappa^2 - k^2} \coth(\kappa a)$$
 
 \subsubsection{Doble delta}
-$$V(x)=\alpha[\delta(x+a)+\delta(x-a)]$$
+$$V(x)=\alpha[\delta(x)+\delta(x-a)]$$
 Las soluciones son:
 \[
 \psi_{I}(x) = A e^{ikx} + B e^{-ikx}
@@ -721,74 +883,16 @@ Aplicando continuidad de la función y de su derivada:
 $$\psi_{I}(-a)=\psi_{I}(-a)\qquad \psi_{II}(a)=\psi_{III}(a)$$
 $$\psi'_{II}(-a)-\psi'_{I}(-a)=\frac{2m\alpha}{\hbar^2}\psi(-a)\qquad \psi'_{III}(a)-\psi'_{II}(a)=\frac{2m\alpha}{\hbar^2}\psi(a)$$
 El coeficiente de transmisión será:
-$$T=\frac{|F|^2}{|A|^2}=\frac{1}{1+4\beta^2[\cos{(2ka)}+\beta \sin{(2ka)}]^2}$$
-
+$$T=\frac{|F|^2}{|A|^2}=\frac{1}{1+4\beta^2[\cos{(ka)}+\beta \sin{(ka)}]^2}$$
+La transferencia total ocurre cuando:
+$$\cos(ka) + \beta\sin(ka) = 0 \implies \tan(ka) = -\frac{1}{\beta} = -\frac{\hbar^2 k}{m\alpha}$$
 \subsubsection{$N$ deltas}
+Para un 'peine' de $N$ deltas, las deltas estarán en $x = 0, a, 2a, \dots, (N-1)a$, luego el potencial tendrá la forma $V(x)=\alpha \sum_{n=0}^{N-1}\delta(x-na)$. \\
+Este problema se conoce como modelo de Kronig-Penney. Al ser un potencial periódico ($V(x)=V(x+a)$) podemos aplicar el teorema de Bloch. La solución será: $\psi(x+a)=e^{-iqa}\psi(x)$
+\\
+La matriz de transferencia de una de esas deltas es:
+$${M} = \begin{pmatrix} e^{-ika} & 0 \\ 0 & e^{ika} \end{pmatrix} \cdot {M}_\delta = \begin{pmatrix} (1+i\beta)e^{-ika} & i\beta e^{-ika} \\ -i\beta e^{ika} & (1-i\beta)e^{ika} \end{pmatrix}$$
+Entonces si hay $N$ deltas, la matriz total será $M_{\text{total}}=M^N$. La potencia será:
+$$T_N = \frac{1}{1 + \beta^2 \left( \frac{\sin(N qa)}{\sin(qa)} \right)^2}$$
 
 
-\section{Paquetes de onda}
-Tal como hemos visto en el apartado 2.2.1., una onda plana $\psi(x,t) = A e^{i(kx-\omega t)}$ no es normalizable. Por lo que construimos un paquete de ondas mediante la superposición de ondas planas con distintos números de onda $k$.\newline
-El estado inicial de referencia será el \textbf{paquete de ondas gaussiano}, definido en $t=0$ como:
-\[
-\Psi(x,0) = \frac{1}{(2\pi \sigma_0^2)^{1/4}} \exp\left( -\frac{(x-x_0)^2}{2\sigma_0^2} \right) \exp(ik_0 x)
-\]
-donde $x_0$ es la posición inicial, $\sigma_0$ es la anchura inicial y $p_0 = \hbar k_0$ es el momento medio inicial. El estudio de su evolución nos permite establecer parámetros que serán analizados mediante simulación numérica posteriormente.
-\subsubsection{Conservación de la norma / Unitaridad}
-La probabilidad de encontrar a la partícula en todo el espacio debe ser siempre igual a 1. Dado que el Hamiltoniano es un operador hermítico, la evolución temporal de la Ecuación de Schrödinger es unitaria, lo que provoca que:
-\[
-\int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx = 1 \quad \forall t
-\]
-
-\subsubsection{Anchura}
-A diferencia de una partícula clásica, un paquete de ondas cuántico libre no mantiene su forma. Debido a que la relación de dispersión para una partícula libre es cuadrática ($E = \frac{\hbar^2 k^2}{2m}$) las componentes de onda con mayor $k$ viajan más rápido que las de menor $k$. Esto provoca un ensanchamiento del paquete.
-
-La anchura en función del tiempo dada por:
-\[
-\sigma(t) = \sigma_0 \sqrt{1 + \left( \frac{\hbar t}{2m\sigma_0^2} \right)^2}
-\]
-El paquete se ensancha más rápido cuanto más estrecho sea inicialmente.
-\subsubsection{Altura}
-Como consecuencia de la conservación de la norma (el área bajo la curva de probabilidad $|\Psi|^2$ debe ser constante), si el paquete aumenta su anchura, su amplitud máxima debe disminuir.
-
-Analíticamente, la densidad de probabilidad en el centro del paquete evoluciona como:
-\[
-|\Psi(\langle x \rangle, t)|^2 \propto \frac{1}{\sigma(t)}
-\]
-Por lo tanto, la amplitud de la función de onda decae como $1/\sqrt{\sigma(t)}$.
-
-\subsubsection{Posición y Teorema de Ehrenfest}
-El centro del paquete de ondas representa el valor esperado de la posición de la partícula $\langle \hat{x} \rangle$. Según el Teorema de Ehrenfest:
-\[
-\frac{d\langle \hat{x} \rangle}{dt} = \frac{\langle \hat{p} \rangle}{m}
-\]
-Para una partícula libre o bajo un potencial constante, el momento se conserva ($\langle \hat{p} \rangle = \hbar k_0$), por lo que el centro del paquete se desplaza con una velocidad constante, conocida como velocidad de grupo ($v_g$):
-\[
-\langle x \rangle (t) = x_0 + v_g t = x_0 + \frac{\hbar k_0}{m} t
-\]
-
-\subsubsection{Principio de incertidumbre de Heisenberg}
-No podemos conocer simultáneamente el par de variables posición y momento. Matemáticamente:
-$$\Delta x\Delta p \geq \frac{\hbar}{2}$$
-
-\subsection{Representación en el espacio de momentos}
-La función de onda en el espacio de momentos $\Phi(k,0)$ se obtiene mediante la transformada de Fourier de la función de onda en el espacio de posiciones $\Psi(x,0)$.
-\begin{equation}
-\Phi(p,0) = \frac{1}{\sqrt{2\pi\hbar}} \int_{-\infty}^{\infty} \Psi(x,0) e^{-\frac{ipx}{\hbar}} dx
-\end{equation}
-La expresión para el paquete gaussiano es:
-\begin{equation}
-\Phi(p,0) = \frac{1}{\sqrt{2\pi\hbar}} \frac{1}{(2\pi\sigma_0^2)^{1/4}} \int_{-\infty}^{\infty} e^{-\frac{(x-x_0)^2}{2\sigma_0^2}} e^{ik_0x} e^{-\frac{ipx}{\hbar}} dx
-\end{equation}
-Realizamos el cambio de variable $u = x - x_0$ y resolvemos, obteniendo finalmente:
-\begin{equation}
-\Phi(p,0) = \left( \frac{\sigma_0^2}{\pi\hbar^2} \right)^{1/4} e^{-\frac{\sigma_0^2(p-p_0)^2}{2\hbar^2}} e^{-\frac{ipx_0}{\hbar}}
-\end{equation}
-la densidad de probabilidad en el espacio de momentos es:
-\begin{equation}
-|\Phi(p,0)|^2 = \sqrt{\frac{\sigma_0^2}{\pi\hbar^2}} e^{-\frac{\sigma_0^2(p-p_0)^2}{\hbar^2}}
-\end{equation}
-
-Esta ecuación representa una distribución normalizada respecto a la variable $p$, centrada en el momento lineal medio $p_0$. Comparando con la forma estándar de una gaussiana estadística, la desviación estándar del paquete en el espacio de momentos ($\sigma_p$) es exactamente:
-\begin{equation}
-\sigma_p = \frac{\hbar}{2\sigma_0}
-\end{equation}

@@ -1,5 +1,5 @@
-\newpage{\ }
-\cleardoublepage
+%\newpage{\ }
+%\cleardoublepage
 \chapter{Metodología computacional}\label{cap:metodologia}
 
 \section{Crank Nicolson}
@@ -189,7 +189,7 @@ Asimismo, vemos que $A=B^{\ast}$. Se tiene que:
 
 donde se han aplicado las propiedades de operadores: $A^{\dagger}=(A^*)^T=(A^T)^*$. Si es simétrica: $A^\dagger=A$. En nuestro caso: $A^\dagger=B$ y $A^\dagger=(A^*)^T=B$. Si la matriz es hermítica: $A^{\dagger}=A$. Si la matriz es real: $A^*=A\Rightarrow A^\dagger=A^T$.
 
-\subsection{Análisis de estabilidad}
+\subsection{Análisis de estabilidad} \label{sec:estabilidad}
 El método de Crank Nicolson destaca por ser incondicionalmente estable. 
 
 Para demostrar dicha afirmación, se emplea el análisis de estabilidad de von Neumann. Este método evalúa si los errores crecen a medida que se avanza en los pasos de la simulación.
@@ -231,11 +231,40 @@ Dado que $|\xi|\leq1$ los errores numéricos no pueden crecer de forma exponenci
 Esto confirma que el método es estable independientemente del tamaño de los pasos de espacio o de tiempo que se elijan.
 
 \subsection{Selección de $\Delta x$ y $\Delta t$}
-A pesar de que se ha demostrado en el apartado 3.1.3. que el método de Crank-Nicolson es incondicionalmente estable, no podemos elegir arbitrariamente los valores de $\Delta x$ y $\Delta t$. En método explícitos para ecuaciones de tipo parabólico (como la ESDT), el análisis de Von Neumann impone una restricción conocida como la condición de escala parabólica:
+A pesar de que se ha demostrado en el apartado \ref{sec:estabilidad} que el método de Crank-Nicolson es incondicionalmente estable, no podemos elegir arbitrariamente los valores de $\Delta x$ y $\Delta t$. En método explícitos para ecuaciones de tipo parabólico (como la ESDT), el análisis de Von Neumann impone una restricción conocida como la condición de escala parabólica:
 \begin{equation*}
     \Delta t \leq (\Delta x)^2
 \end{equation*}
 
+\subsection{Relación entre parámetros}
+Existen relaciones entre los distintos parámetros de la simulación que son útiles a la hora de elaborar el código de programación.\\
+Como se ha mencionado anteriormente, el mallado espacial es simétrico, siendo $L$ la distancia desde el centro en $x=0$ hasta el extremo derecho en $x=L$, luego el mallado será de dimensión $2L$. Al tener $N_x-1$ puntos espaciales (hay que tener en cuenta el punto en el centro), entonces la distancia entre dos puntos consecutivos es:
+\begin{equation}
+    \Delta x=\frac{2L}{N_x-1} \label{eq:parametro1}
+\end{equation}
+En la parte temporal podemos saber cuál será el dominio temporal con la siguiente relación:
+\begin{equation}
+    t=N_t\cdot \Delta t
+\end{equation}
+Si escogemos un $\Delta t$ pequeño el tiempo de simulación será enorme. Lo más eficiente es simular cada ciertos pasos temporales. En el código, se escogerá un cierto \textit{dframe} que indicará cada cuantos pasos temporales se calculan las distintas variables. Este \textit{dframe} también servirá para las posteriores animaciones del paquete.\\
+Al estar simulando en un pozo infinito las ondas serán estacionarias, por lo que la longitud de la caja debe ser un múltiplo entero de $\lambda/2$.
+$$2L=n \frac{\lambda_n}{2}$$
+Sabiendo que $k=2\pi/\lambda$:
+\begin{equation}
+    k_n =\frac{n\pi}{2L} \label{eq:parametro2}
+\end{equation}
+De \ref{eq:parametro1} y \ref{eq:parametro2} se obtiene:
+\begin{equation}
+    k\Delta x=\frac{n\pi}{N_x-1}
+\end{equation}
+\\
+Se puede hallar el tiempo que tardará el paquete en llegar a uno de los extremos de la caja. Suponiendo que el paquete parte de $x_0$ y que se desplaza hacia la derecha:
+$$L-x_0\approx t_{\text{choque}} v_g$$
+Despejando $t_{\text{choque}}$:
+\begin{equation}
+    t_{\text{choque}}\approx \frac{L - x_0}{v_g}
+\end{equation}
+A partir de este tiempo el paquete gaussiano se destruirá y ocurrirán inestabilidades.
 \section{Verificación del algoritmo}
 \subsection{Hermiticidad de $H$}
 Al ser un Hamiltoniano real y simétrico, también es hermítico ($H^{\dagger}=H$). Se puede hallar la norma de la diferencia relativa entre la matriz $H$ y su traspuesta $H^{T}$ y ver que es un número muy pequeño.
@@ -254,7 +283,7 @@ $$\ln{(E)}=2\ln{\Delta x}+\ln{K}=2\ln{\Delta x}+C$$
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.7\textwidth]{analisis_convergencia.png}
+    \includegraphics[width=0.7\textwidth]{3_analisis_convergencia.png}
     \caption{Análisis del error de los autovalores teóricos y numéricos}
 \end{figure}
 
@@ -318,6 +347,48 @@ Asimismo, se puede hallar el número $n$ a partir del cual existe un error entre
     \includegraphics[width=0.8\textwidth]{3_comparacion_autovalores_error.png}
     \caption{Error relativo frente a $n$. Para $n> 250$, el error es mayor al 5\%}
 \end{figure}
+
+El valor esperado de la energía discreta será:
+$$\langle E \rangle_{\text{discreto}} = \int |\Phi(k)|^2 E_{\text{discreto}}(k) \ dk$$
+Sustituyendo:
+\begin{equation*}
+    \begin{split}
+    \langle E \rangle_{\text{discreto}} &= \int_{-\infty}^{\infty} \frac{\sigma_0}{\sqrt{\pi}} e^{-\sigma_0^2 (k - k_0)^2}  \frac{1}{\Delta x^2} (1 - \cos(k \Delta x))  dk \\
+    &= \frac{1}{\Delta x^2} \left[\underbrace{ \int_{-\infty}^{\infty} |\Phi(k)|^2 dk }_{1}- \frac{\sigma_0}{\sqrt{\pi}} \int_{-\infty}^{\infty} e^{-\sigma_0^2 (k - k_0)^2} \cos(k \Delta x) \ dk \right]    
+    \end{split}
+\end{equation*}
+La resolución de la integral se detalla en el Anexo.\\
+Finalmente obtenemos:
+\begin{equation}
+    \langle E \rangle_{\text{discreto}} = \frac{1}{\Delta x^2} \left[ 1 - \cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right] \label{valesp_energia_discreta}
+\end{equation}
+
+\subsubsection{Velocidad de grupo y dispersión}
+
+También se puede hallar la expresión de la velocidad de grupo . Sabiendo que $v_g=\frac{1}{\hbar}\frac{\partial E}{\partial k}$, entonces:
+\begin{equation}
+    v_g = \frac{1}{\Delta x} \sin(k_0 \Delta x) \label{eq:velgrupo}
+\end{equation}
+Su valor esperado se puede hallar por Taylor centrado en $k_0$ truncando a segundo orden:
+$$\langle v_g \rangle \approx v_g(k_0) + \frac{1}{2} v_g''(k_0) \langle (k-k_0)^2 \rangle$$
+donde $\langle (k-k_0)^2 \rangle = \frac{1}{2\sigma^2}$ (demostración en el Anexo). Derivando dos veces y sustituyendo:
+\begin{equation}
+    \langle v_g \rangle \approx v_g(k_0) - \frac{\hbar \Delta x}{4 m \sigma_0^2} \sin(k_0 \Delta x) \label{eq:velogrupovalesp}
+\end{equation}
+
+También se puede definir la dispersión de la velocidad de grupo:
+\begin{equation}
+    C=\frac{\partial v_g}{\partial k} \label{eq:dispersion}
+\end{equation}
+entonces
+\begin{equation}
+    C_{\text{continuo}}=\frac{\hbar}{m}
+\end{equation}
+\begin{equation}
+    C_{\text{discreto}}=\frac{\hbar}{m}\cos(k\delta x)
+\end{equation}
+
+
 
 \subsection{Coste computacional}
 

@@ -19,10 +19,9 @@ hbar=1
 m=1
 
 #Dominio espacial
-nx=1000 #número de puntos espaciales
-x_min=-100
-x_max=100
-x=np.linspace(x_min,x_max,nx)
+nx=2001 #número de puntos espaciales
+L=400
+x=np.linspace(-L,L,nx)
 dx=x[1]-x[0] #interespaciado de puntos espaciales
 
 
@@ -39,10 +38,10 @@ sigma=2 #Ancho del paquete
 psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k0*x)
 norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
 psi=psi/norma #Normalización
-E_libre=(hbar*k0)**2/(2*m) #Energía
+E_libre=(hbar*k0)**2/(2*m)+(hbar**2)/(4*m*sigma**2) #Energía
 
 #Potencial
-potencial='barrera'
+potencial='libre'
 V_0=1
 V=seleccion_potencial(x,potencial,V_0)
 
@@ -97,7 +96,7 @@ plt.axhline(E_libre,color='red', linestyle='--', label=f'$E$')
 plt.axhline(V_0,color='orange', linestyle=':', linewidth=1, label=f'$V_0$')
 ax1.fill_between(x,0,V,color='gray',alpha=0.4,label=f'$V(x)$')
 
-ax1.set_xlim(x_min, x_max)
+ax1.set_xlim(-L, L)
 ax1.set_ylim(-1, 1)
 ax1.set_xlabel('$x$', fontsize=12)
 ax1.set_ylabel('$|\psi|^2$, Re($\psi$), Im($\psi$)', fontsize=12)
@@ -108,12 +107,28 @@ ax1.legend()
 texto_tiempo = ax1.text(0.05, 0.80, '', transform=ax1.transAxes, fontsize=12)
 texto_energia = ax1.text(0.05, 0.70, '', transform=ax1.transAxes, fontsize=12)
 
-#Lista vacías
-lista_energia=[]
-lista_x_esp=[]
-lista_delta_x=[]
-lista_incertidumbres=[]
-lista_altura=[]
+h_inicial=H @ psi
+E_inicial=np.real(np.vdot(psi,h_inicial))*dx
+
+x_esp_inicial=np.real(np.vdot(psi,x*psi))*dx
+x2_esp_inicial=np.real(np.vdot(psi,(x**2)*psi))*dx
+
+p_esp_inicial =np.real(np.vdot(psi, P @ psi))*dx
+p2_esp_inicial =2*m*np.real(np.vdot(psi, T @ psi))*dx
+
+delta_x_inicial=np.sqrt(x2_esp_inicial-x_esp_inicial**2)
+delta_p_inicial=np.sqrt(p2_esp_inicial-p_esp_inicial**2)
+xp_inicial=delta_x_inicial*delta_p_inicial
+
+norma_inicial=np.sqrt(simpson(np.abs(psi)**2,x))
+
+#Lista empezando con el valor inicial
+lista_norma=[norma_inicial]
+lista_energia=[E_inicial]
+lista_x_esp=[x_esp_inicial]
+lista_delta_x=[delta_x_inicial]
+lista_incertidumbres=[xp_inicial]
+lista_altura=[np.max(np.abs(psi)**2)]
 
 #Función que inicializa la animación
 def inicializar():
@@ -154,6 +169,9 @@ def actualizar(frame):
     delta_p=np.sqrt(p2_esp-p_esp**2)
     xp=np.dot(delta_x,delta_p)
 
+    norma=np.sqrt(simpson(np.abs(psi)**2,x))
+
+    lista_norma.append(norma)
     lista_energia.append(E)
     lista_x_esp.append(x_esp)
     lista_delta_x.append(delta_x)
@@ -164,7 +182,7 @@ def actualizar(frame):
     line_real.set_ydata(np.real(psi))
     line_imag.set_ydata(np.imag(psi))
 
-    t=frame*dframe*dt
+    t=(frame+1)*dframe*dt
 
     texto_tiempo.set_text(f'Tiempo: {t:.2f}')
 
@@ -185,24 +203,53 @@ tiempos=np.arange(len(lista_incertidumbres))*dframe*dt
 x_esp_teo=x0+(hbar*k0/m)*tiempos
 delta_x_teo=(sigma/np.sqrt(2))*(np.sqrt(1+((hbar*tiempos)/(m*sigma**2))**2))
 
+promedio_energia = sum(lista_energia) / len(lista_energia)
+print(f'<E>: {promedio_energia:.6f}')
 #Gráfica de energía
 fig2, ax2 = plt.subplots(figsize=(8, 4))
-ax2.plot(lista_energia, color='red', lw=1.5)
+ax2.plot(tiempos,lista_energia, color='red', lw=1.5)
 ax2.set_title('Conservación de la energía')
-ax2.set_xlabel('Frame')
+ax2.set_xlabel('Tiempo (s)')
 ax2.set_ylabel('Energía')
 ax2.grid(True, linestyle='--')
 fig2.tight_layout()
 fig2.savefig('conservacion_energia.png')
 
+#Gráfica de norma
+fig7, ax7 = plt.subplots(figsize=(8, 4))
+ax7.plot(tiempos,lista_norma, color='red', lw=1.5)
+ax7.set_ylim(1-1e-10,1+1e-10)
+ax7.set_title('Conservación de la norma')
+ax7.set_xlabel('Tiempo (s)')
+ax7.set_ylabel('Norma')
+ax7.grid(True, linestyle='--')
+fig7.tight_layout()
+fig7.savefig('conservacion_norma.png')
+
 if potencial=='libre':
     #Gráfica de incertidumbre
+    tiempos=np.array(tiempos)
+    incertidumbres=np.array(lista_incertidumbres)
+
+    #Ajuste lineal
+    coef_ajuste=np.polyfit(tiempos,incertidumbres,1)
+    a=coef_ajuste[0]  # Pendiente
+    b=coef_ajuste[1]  # Intersección
+
+    ajuste_lineal =np.polyval(coef_ajuste,tiempos)
+
+    ss_res=np.sum((incertidumbres-ajuste_lineal)**2)
+    ss_tot=np.sum((incertidumbres-np.mean(incertidumbres))**2)
+    r2=1-ss_res/ss_tot
+
     fig3, ax3 = plt.subplots(figsize=(8, 4))
-    ax3.plot(tiempos,lista_incertidumbres, color='purple', lw=1.5)
+    ax3.plot(tiempos, incertidumbres, 'o', markersize=1, color='purple', label='Datos experimentales')
+    ax3.plot(tiempos, ajuste_lineal, '-', color='red', label=f'Ajuste lineal: y = {a:.4f}x + {b:.4f}\nR² = {r2:.4f}')
     ax3.set_title('Principio de incertidumbre')
     ax3.set_xlabel('Tiempo (s)')
     ax3.set_ylabel('$\Delta x \Delta p$')
     ax3.grid(True, linestyle='--')
+    ax3.legend()
     fig3.tight_layout()
     fig3.savefig('principio_incertidumbre.png')
 
@@ -210,29 +257,42 @@ if potencial=='libre':
     fig4, ax4 = plt.subplots(figsize=(8, 4))
     ax4.plot(tiempos,x_esp_teo, color='purple', lw=1.5, label='Teórico')
     ax4.plot(tiempos,lista_x_esp, color='green', lw=1.5, linestyle='--', label='Simulación')
-    ax4.set_title('Teorema de Ehrenfest: Posición $\langle x \\rangle$')
+    ax4.set_title('Teorema de Ehrenfest')
     ax4.set_xlabel('Tiempo (s)')
-    ax4.set_ylabel('Posición $\langle x \\rangle$')
+    ax4.set_ylabel('$\langle x \\rangle$')
     ax4.legend()
     ax4.grid(True, linestyle='--')
     fig4.tight_layout()
     fig4.savefig('ehrenfest.png')
 
+    error_abs_ehrenfest =np.array(lista_x_esp)-np.array(x_esp_teo)
+    fig8, ax8 = plt.subplots(figsize=(9, 5))
+    ax8.plot(tiempos, np.abs(error_abs_ehrenfest), color='red', lw=1.8)
+    ax8.set_title('Error absoluto en Teorema de Ehrenfest')
+    ax8.set_xlabel('Tiempo (s)')
+    ax8.set_ylabel('$|\langle x \\rangle_{sim} - \langle x \\rangle_{teo}|$')
+    ax8.grid(True, linestyle='--')
+    fig8.tight_layout()
+    fig8.savefig('error_ehrenfest.png')
+
     #Anchura
+    sigma_teo=np.array(delta_x_teo)*np.sqrt(2)
+    sigma_sim=np.array(lista_delta_x)*np.sqrt(2)
     fig5, ax5 = plt.subplots(figsize=(8, 4))
-    ax5.plot(tiempos,delta_x_teo, color='purple', lw=1.5, label='Teórico')
-    ax5.plot(tiempos,lista_delta_x, color='green', lw=1.5, linestyle='--', label='Simulación')
-    ax5.set_title('Ensanchamiento del paquete: $\Delta x$')
+    ax5.plot(tiempos,sigma_teo, color='purple', lw=1.5, label='Teórico')
+    ax5.plot(tiempos,sigma_sim, color='green', lw=1.5, linestyle='--', label='Simulación')
+    ax5.set_title('Ensanchamiento del paquete')
     ax5.set_xlabel('Tiempo (s)')
-    ax5.set_ylabel('Incertidumbre $\Delta x$')
+    ax5.set_ylabel('$\sigma $')
     ax5.legend()
     ax5.grid(True, linestyle='--')
     fig5.tight_layout()
     fig5.savefig('anchura.png')
 
     #Altura
+    altura_teo=1/((np.sqrt(2*np.pi))*np.array(delta_x_teo))
     fig6, ax6 = plt.subplots(figsize=(8, 4))
-    ax6.plot(tiempos,1/((np.sqrt(2*np.pi))*np.array(lista_delta_x)), color='purple', lw=1.5, label='Teórico')
+    ax6.plot(tiempos,altura_teo, color='purple', lw=1.5, label='Teórico')
     ax6.plot(tiempos,lista_altura, color='green', lw=1.5, linestyle='--', label='Simulación')
     ax6.set_title('Altura del paquete')
     ax6.set_xlabel('Tiempo (s)')

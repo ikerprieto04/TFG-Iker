@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.24)  18 JUN 2026 17:00
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.24)  24 JUN 2026 13:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1024,7 +1024,7 @@ File: mt-ppl.cfg 2005/11/16 v1.6 microtype config. file: Palatino (RS)
 ) (secciones/01_cubierta.tex
 
 pdfTeX warning: pdflatex (file ./figuras/marca-UniversidadSalamanca-color.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/marca-UniversidadSalamanca-color.pdf, id=126, 2987.5413pt x 825.12967pt>
+<figuras/marca-UniversidadSalamanca-color.pdf, id=166, 2987.5413pt x 825.12967pt>
 File: figuras/marca-UniversidadSalamanca-color.pdf Graphic file (type pdf)
 <use figuras/marca-UniversidadSalamanca-color.pdf>
 Package pdftex.def Info: figuras/marca-UniversidadSalamanca-color.pdf  used on input line 8.
@@ -1119,7 +1119,7 @@ LaTeX Info: Redefining \% on input line 1.
 pdfTeX warning (ext4): destination with the same identifier (name{page.V}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.41 ...ificación del algoritmo}{26}{section.3.2}
+l.36 ...Metodología computacional}{21}{chapter.3}
                                                   % [5
 
 ])
@@ -1135,15 +1135,13 @@ l.47     \newpage
 Cap\'{\i }tulo 1.
 ) (secciones/12_fundamentoteorico.tex [1
 
-] [2]
+]
 Cap\'{\i }tulo 2.
-[3
+[2
 
-
-] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17]) (secciones/13_metodologia.tex [18] [19]
+] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19]) (secciones/13_metodologia.tex [20]
 Cap\'{\i }tulo 3.
-[20
-
+[21
 
 ]
 LaTeX Font Info:    Font shape `U/msa/m/n' will be
@@ -1179,7 +1177,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 41.
 
-[21]
+[22]
 Overfull \hbox (17.38126pt too wide) detected at line 82
 \OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/ppl/m/n/12 , \OML/zplm/m/it/12 t\OT1/zplm/m/n/12 ) + []\OML/zplm/m/it/12 iH\OT1/zplm/m/n/12 ^^A\OML/zplm/m/it/12 t\OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/ppl/m/n/12 , \OML/zplm/m/it/12 t\OT1/zplm/m/n/12 ) = 	[] + []
  []
@@ -1189,7 +1187,7 @@ Overfull \hbox (13.71039pt too wide) detected at line 107
 [][][]\OMS/zplm/m/n/12 ^^@\OML/zplm/m/it/12 \OT1/zplm/m/n/12 	[] + [] 	[] \OMS/zplm/m/n/12 ^^@ \OML/zplm/m/it/12 \OT1/zplm/m/n/12 	[] = \OML/zplm/m/it/12 \OT1/zplm/m/n/12 	[] + [] 	[] + \OML/zplm/m/it/12 \OT1/zplm/m/n/12 	[]
  []
 
-[22]
+[23]
 Underfull \hbox (badness 10000) in paragraph at lines 109--110
 
  []
@@ -1199,7 +1197,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 122--124
 
  []
 
-[23] [24]
+[24] [25]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 233.
@@ -1224,56 +1222,116 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 233.
 
-[25]
+[26]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 240.
+(hyperref)                removing `math shift' on input line 269.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 240.
+(hyperref)                removing `math shift' on input line 269.
 
-<Graficas/analisis_convergencia.png, id=402, 578.16pt x 289.08pt>
-File: Graficas/analisis_convergencia.png Graphic file (type png)
-<use Graficas/analisis_convergencia.png>
-Package pdftex.def Info: Graficas/analisis_convergencia.png  used on input line 257.
+[27]
+<Graficas/3_analisis_convergencia.png, id=483, 578.16pt x 289.08pt>
+File: Graficas/3_analisis_convergencia.png Graphic file (type png)
+<use Graficas/3_analisis_convergencia.png>
+Package pdftex.def Info: Graficas/3_analisis_convergencia.png  used on input line 286.
 (pdftex.def)             Requested size: 318.66948pt x 159.33412pt.
-[26] [27 <./Graficas/analisis_convergencia.png>]
-<Graficas/3_comparacion_autovalores.png, id=415, 578.16pt x 289.08pt>
+ [28 <./Graficas/3_analisis_convergencia.png>] [29]
+<Graficas/3_comparacion_autovalores.png, id=497, 578.16pt x 289.08pt>
 File: Graficas/3_comparacion_autovalores.png Graphic file (type png)
 <use Graficas/3_comparacion_autovalores.png>
-Package pdftex.def Info: Graficas/3_comparacion_autovalores.png  used on input line 306.
+Package pdftex.def Info: Graficas/3_comparacion_autovalores.png  used on input line 335.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
-<Graficas/3_comparacion_autovalores_error.png, id=416, 578.16pt x 289.08pt>
+<Graficas/3_comparacion_autovalores_error.png, id=498, 578.16pt x 289.08pt>
 File: Graficas/3_comparacion_autovalores_error.png Graphic file (type png)
 <use Graficas/3_comparacion_autovalores_error.png>
-Package pdftex.def Info: Graficas/3_comparacion_autovalores_error.png  used on input line 318.
+Package pdftex.def Info: Graficas/3_comparacion_autovalores_error.png  used on input line 347.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
- [28 <./Graficas/3_comparacion_autovalores.png>]
-<Graficas/3_coste_computacional_1.png, id=425, 578.16pt x 289.08pt>
+ [30 <./Graficas/3_comparacion_autovalores.png>] [31 <./Graficas/3_comparacion_autovalores_error.png>]
+<Graficas/3_coste_computacional_1.png, id=516, 578.16pt x 289.08pt>
 File: Graficas/3_coste_computacional_1.png Graphic file (type png)
 <use Graficas/3_coste_computacional_1.png>
-Package pdftex.def Info: Graficas/3_coste_computacional_1.png  used on input line 331.
+Package pdftex.def Info: Graficas/3_coste_computacional_1.png  used on input line 402.
 (pdftex.def)             Requested size: 318.66948pt x 159.33412pt.
- [29 <./Graficas/3_comparacion_autovalores_error.png>]
-<Graficas/3_coste_computacional_2.png, id=432, 578.16pt x 289.08pt>
+<Graficas/3_coste_computacional_2.png, id=517, 578.16pt x 289.08pt>
 File: Graficas/3_coste_computacional_2.png Graphic file (type png)
 <use Graficas/3_coste_computacional_2.png>
-Package pdftex.def Info: Graficas/3_coste_computacional_2.png  used on input line 337.
+Package pdftex.def Info: Graficas/3_coste_computacional_2.png  used on input line 408.
 (pdftex.def)             Requested size: 318.66948pt x 159.33412pt.
-) (secciones/14_resultados.tex [30 <./Graficas/3_coste_computacional_1.png> <./Graficas/3_coste_computacional_2.png>] [31]
+ [32 <./Graficas/3_coste_computacional_1.png>]) (secciones/14_resultados.tex [33 <./Graficas/3_coste_computacional_2.png>]
 Cap\'{\i }tulo 4.
-) [32
+<Graficas/4_conservacion_energia_1.png, id=534, 578.16pt x 289.08pt>
+File: Graficas/4_conservacion_energia_1.png Graphic file (type png)
+<use Graficas/4_conservacion_energia_1.png>
+Package pdftex.def Info: Graficas/4_conservacion_energia_1.png  used on input line 12.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
 
+Underfull \hbox (badness 10000) in paragraph at lines 8--14
 
-] (secciones/31_anexos.tex [33
+ []
 
-] [34] [35
+<Graficas/4_conservacion_energia_2.png, id=535, 578.16pt x 289.08pt>
+File: Graficas/4_conservacion_energia_2.png Graphic file (type png)
+<use Graficas/4_conservacion_energia_2.png>
+Package pdftex.def Info: Graficas/4_conservacion_energia_2.png  used on input line 20.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+[34
 
-] [36]
+ <./Graficas/4_conservacion_energia_1.png>]
+<Graficas/4_conservacion_norma.png, id=543, 578.16pt x 289.08pt>
+File: Graficas/4_conservacion_norma.png Graphic file (type png)
+<use Graficas/4_conservacion_norma.png>
+Package pdftex.def Info: Graficas/4_conservacion_norma.png  used on input line 30.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 27--32
+
+ []
+
+[35 <./Graficas/4_conservacion_energia_2.png>]
+<Graficas/4_teorema_ehrenfest.png, id=551, 578.16pt x 289.08pt>
+File: Graficas/4_teorema_ehrenfest.png Graphic file (type png)
+<use Graficas/4_teorema_ehrenfest.png>
+Package pdftex.def Info: Graficas/4_teorema_ehrenfest.png  used on input line 39.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_error_ehrenfest.png, id=552, 650.43pt x 361.35pt>
+File: Graficas/4_error_ehrenfest.png Graphic file (type png)
+<use Graficas/4_error_ehrenfest.png>
+Package pdftex.def Info: Graficas/4_error_ehrenfest.png  used on input line 46.
+(pdftex.def)             Requested size: 364.19667pt x 202.33807pt.
+ [36 <./Graficas/4_conservacion_norma.png> <./Graficas/4_teorema_ehrenfest.png>]
+<Graficas/4_anchura.png, id=563, 578.16pt x 289.08pt>
+File: Graficas/4_anchura.png Graphic file (type png)
+<use Graficas/4_anchura.png>
+Package pdftex.def Info: Graficas/4_anchura.png  used on input line 60.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_altura.png, id=564, 578.16pt x 289.08pt>
+File: Graficas/4_altura.png Graphic file (type png)
+<use Graficas/4_altura.png>
+Package pdftex.def Info: Graficas/4_altura.png  used on input line 68.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [37 <./Graficas/4_error_ehrenfest.png> <./Graficas/4_anchura.png>]
+<Graficas/4_principio_incertidumbree.png, id=575, 578.16pt x 289.08pt>
+File: Graficas/4_principio_incertidumbree.png Graphic file (type png)
+<use Graficas/4_principio_incertidumbree.png>
+Package pdftex.def Info: Graficas/4_principio_incertidumbree.png  used on input line 79.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+) [38 <./Graficas/4_altura.png> <./Graficas/4_principio_incertidumbree.png>] (secciones/31_anexos.tex [39
+
+] [40] [41
+
+] [42]
 Ap\'{e}ndice A.
-) [37
+[43
 
+]
+Ap\'{e}ndice B.
+[44
+
+]
+Ap\'{e}ndice C.
+) [45
 
 ] (main.aux
 LaTeX Info: Redefining \sptext on input line 12.
@@ -1285,23 +1343,23 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 990C2007D1F6B0BD2B3F90A1F5666FA1;5107.
+(rerunfilecheck)             Checksum: DA73076171865E5612632F978A767DAC;7257.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 44248 strings out of 467871
- 982238 string characters out of 5418376
- 1920498 words of memory out of 5000000
- 71979 multiletter control sequences out of 15000+600000
- 688497 words of font info for 318 fonts, out of 8000000 for 9000
+ 44439 strings out of 467871
+ 986537 string characters out of 5418376
+ 1921231 words of memory out of 5000000
+ 72085 multiletter control sequences out of 15000+600000
+ 690640 words of font info for 338 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,15n,111p,1029b,2404s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,23n,111p,1029b,2431s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmr.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmri.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplb8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplr8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on main.pdf (49 pages, 635313 bytes).
+Output written on main.pdf (57 pages, 876056 bytes).
 PDF statistics:
- 570 PDF objects out of 1000 (max. 8388607)
- 151 named destinations out of 1000 (max. 500000)
- 71963 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 730 PDF objects out of 1000 (max. 8388607)
+ 208 named destinations out of 1000 (max. 500000)
+ 72083 words of extra memory for PDF output out of 74296 (max. 10000000)
 
