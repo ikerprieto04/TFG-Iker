@@ -133,6 +133,48 @@
       \field{title}{Introduction to Quantum Mechanics}
       \field{year}{2018}
     \endentry
+    \entry{Griffiths2001Waves}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a00328547222c4a2a201442ee59dccfd}{%
+           family={Griffiths},
+           familyi={G\bibinitperiod},
+           given={David\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=cc1ef5abde73fdee957a0c32295a348b}{%
+           family={Steinke},
+           familyi={S\bibinitperiod},
+           given={Carl\bibnamedelima A.},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{b7d5de612d25a5b7450228973302c294}
+      \strng{fullhash}{b7d5de612d25a5b7450228973302c294}
+      \strng{fullhashraw}{b7d5de612d25a5b7450228973302c294}
+      \strng{bibnamehash}{b7d5de612d25a5b7450228973302c294}
+      \strng{authorbibnamehash}{b7d5de612d25a5b7450228973302c294}
+      \strng{authornamehash}{b7d5de612d25a5b7450228973302c294}
+      \strng{authorfullhash}{b7d5de612d25a5b7450228973302c294}
+      \strng{authorfullhashraw}{b7d5de612d25a5b7450228973302c294}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Journal of Physics}
+      \field{number}{2}
+      \field{title}{Waves in locally periodic media}
+      \field{volume}{69}
+      \field{year}{2001}
+      \field{pages}{137\bibrangedash 154}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1119/1.1308266
+      \endverb
+      \verb{urlraw}
+      \verb https://pubs.aip.org/aapt/ajp/article/69/2/137/1030282/Waves-in-locally-periodic-media
+      \endverb
+      \verb{url}
+      \verb https://pubs.aip.org/aapt/ajp/article/69/2/137/1030282/Waves-in-locally-periodic-media
+      \endverb
+    \endentry
     \entry{landau2024computational}{book}{}{}
       \name{author}{3}{}{%
         {{hash=3edeebf7f1eb1d1193bde49cc9f07554}{%
