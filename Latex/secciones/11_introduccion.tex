@@ -2,5 +2,18 @@
 \pagenumbering{arabic}
 \chapter{Introducción}\label{cap:introduccion}
 
-La ecuación de Schrödinger es la ecuación fundamental de la mecánica cuántica no relativista. Su papel es análogo a la segunda ley de Newton en la mecánica clásica. \cite{bransden2000quantum} \cite{griffiths2018introduction} \cite{landau2024computational}
+La ecuación de Schrödinger es la ecuación fundamental de la mecánica cuántica no relativista. Su papel es análogo a la segunda ley de Newton en la mecánica clásica. Dicha ecuación se puede estudiar computacionalmente, convirtiendo los problemas continuos en discretos. De esta forma, mediante cálculo numérico se puede corroborar si la discretización realizada coincide con las soluciones analíticas en el espacio continuo. La evolución temporal de un paquete de ondas en presencia de potenciales complejos no puede resolverse de forma analítica en el espacio continuo. Por ello, debemos recurrir a esquemas numéricos discretos para estudiar sus propiedades.
 
+En el Capítulo \ref{cap:fundteorico} se deducen analíticamente las leyes de conservación de la corriente de probabilidad, las propiedades del paquete de ondas gaussiano y las soluciones estacionarias exactas para los potenciales de dispersión clásicos. Asimismo, se introducen formalmente el método WKB y la teoría detrás de los potenciales absorbentes complejos (CAPs).
+\\
+\\
+El Capítulo \ref{cap:metodologia} detalla el proceso de discretización en el espacio y en el tiempo a través del método de Crank-Nicolson y su representación matricial, obteniendo un sistema de ecuaciones que posteriormente el algoritmo resolverá. Se explicará el análisis de estabilidad y convergencia, la optimización mediante el uso de matrices dispersas y el algoritmo de Thomas. Esta parte también trata distintos métodos numéricos que sirven para verificar si la discretización realizada es correcta.
+\\
+\\
+Por último, en el Capítulo \ref{cap:resultados} se aplica el algoritmo y se analiza cuantitativamente la conservación de la energía y de la norma, la velocidad de grupo, comparando los coeficientes de reflexión ($R$) y transmisión ($T$) obtenidos computacionalmente frente a los valores teóricos. Se incluyen capturas obtenidas de las animaciones dinámicas generada.
+\\
+\\
+El trabajo finaliza con unas breves conclusiones (\ref{cap:conclusiones}).\\
+\\
+\\
+También se han añadido 2 Anexos/Apéndices. En el Apéndice \ref{apendice1} se demuestran algunas de las fórmulas utilizadas. En el Apéndice \ref{apendice2} aparecen los códigos usados para la realización del trabajo.

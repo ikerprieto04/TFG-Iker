@@ -4,11 +4,11 @@
 \usepackage{amsmath}
 \usepackage{bm}
 \usepackage{ragged2e}
+\usepackage{listings}
 \usepackage{xcolor}
 \usepackage{multirow}
 \usepackage{amssymb}
 \usepackage{fancyhdr}
-\usepackage{subfigure}
 \usepackage{graphics}
 \usepackage{setspace}
 \usepackage{extarrows}
@@ -17,6 +17,8 @@
 \usepackage{gensymb}
 \usepackage{geometry}
 \usepackage{csquotes}
+\usepackage{subcaption}
+
 
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}  % o la versión que tengas (1.18 es estable)
@@ -44,7 +46,18 @@
 \urlstyle{same}
 
 
-
+\lstset{
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    commentstyle=\color{green!60!black},
+    stringstyle=\color{red},
+    numbers=left,
+    numberstyle=\tiny,
+    frame=single,
+    breaklines=true,
+    showstringspaces=false,
+    tabsize=4
+}
 
 %Gestión de anexos
 \usepackage{appendix}

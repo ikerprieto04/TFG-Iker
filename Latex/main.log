@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.24)  24 JUN 2026 14:07
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.24)  29 JUN 2026 13:04
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -133,7 +133,38 @@ Package: ragged2e 2023/06/22 v3.6 ragged2e Package
 \RaggedLeftParindent=\skip65
 \RaggedRightParindent=\skip66
 \JustifyingParindent=\skip67
-) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
+\lst@mode=\count296
+\lst@gtempboxa=\box55
+\lst@token=\toks25
+\lst@length=\count297
+\lst@currlwidth=\dimen160
+\lst@column=\count298
+\lst@pos=\count299
+\lst@lostspace=\dimen161
+\lst@width=\dimen162
+\lst@newlines=\count300
+\lst@lineno=\count301
+\lst@maxwidth=\dimen163
+ (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count302
+\lst@skipnumbers=\count303
+\lst@framebox=\box56
+) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
@@ -152,9 +183,9 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
 Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@colwidth=\skip68
-\multirow@cntb=\count296
+\multirow@cntb=\count304
 \multirow@dima=\skip69
-\bigstrutjot=\dimen160
+\bigstrutjot=\dimen164
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
@@ -180,37 +211,18 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@widthL=\skip81
 \f@nch@widthC=\skip82
 \f@nch@widthR=\skip83
-\@temptokenb=\toks25
-) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/subfigure\subfigure.sty
-Package: subfigure 2002/07/30 v2.1.4 subfigure package
-\subfigtopskip=\skip84
-\subfigcapskip=\skip85
-\subfigcaptopadj=\dimen161
-\subfigbottomskip=\skip86
-\subfigcapmargin=\dimen162
-\subfiglabelskip=\skip87
-\c@subfigure=\count297
-\c@lofdepth=\count298
-\c@subtable=\count299
-\c@lotdepth=\count300
-
-****************************************
-* Local config file subfigure.cfg used *
-****************************************
-(C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/subfigure\subfigure.cfg)
-\subfig@top=\skip88
-\subfig@bottom=\skip89
+\@temptokenb=\toks26
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/extarrows\extarrows.sty
 Package: extarrows 2020/03/12 v1.2.0 Some extensible arrows
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count301
-\float@exts=\toks26
-\float@box=\box55
-\@float@everytoks=\toks27
-\@floatcapt=\box56
+\c@float@type=\count305
+\float@exts=\toks27
+\float@box=\box57
+\@float@everytoks=\toks28
+\@floatcapt=\box58
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/gensymb\gensymb.sty
 Package: gensymb 2022/10/17 v1.0.2 (KJH)
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
@@ -220,31 +232,31 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ))
-\Gm@cnth=\count302
-\Gm@cntv=\count303
-\c@Gm@tempcnt=\count304
-\Gm@bindingoffset=\dimen163
-\Gm@wd@mp=\dimen164
-\Gm@odd@mp=\dimen165
-\Gm@even@mp=\dimen166
-\Gm@layoutwidth=\dimen167
-\Gm@layoutheight=\dimen168
-\Gm@layouthoffset=\dimen169
-\Gm@layoutvoffset=\dimen170
-\Gm@dimlist=\toks28
+\Gm@cnth=\count306
+\Gm@cntv=\count307
+\c@Gm@tempcnt=\count308
+\Gm@bindingoffset=\dimen165
+\Gm@wd@mp=\dimen166
+\Gm@odd@mp=\dimen167
+\Gm@even@mp=\dimen168
+\Gm@layoutwidth=\dimen169
+\Gm@layoutheight=\dimen170
+\Gm@layouthoffset=\dimen171
+\Gm@layoutvoffset=\dimen172
+\Gm@dimlist=\toks29
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.sty
 Package: csquotes 2024-04-04 v5.2o context-sensitive quotations (JAW)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count305
+\etb@tempcnta=\count309
 )
-\csq@reset=\count306
-\csq@gtype=\count307
-\csq@glevel=\count308
-\csq@qlevel=\count309
-\csq@maxlvl=\count310
-\csq@tshold=\count311
-\csq@ltx@everypar=\toks29
+\csq@reset=\count310
+\csq@gtype=\count311
+\csq@glevel=\count312
+\csq@qlevel=\count313
+\csq@maxlvl=\count314
+\csq@tshold=\count315
+\csq@ltx@everypar=\toks30
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.def
 File: csquotes.def 2024-04-04 v5.2o csquotes generic definitions (JAW)
 )
@@ -252,14 +264,39 @@ Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
 Package csquotes Info: ... configuration file loaded successfully.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.cfg
 File: csquotes.cfg 
-)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.revision.tex)
+)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+ (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen173
+\captionmargin=\dimen174
+\caption@leftmargin=\dimen175
+\caption@rightmargin=\dimen176
+\caption@width=\dimen177
+\caption@indent=\dimen178
+\caption@parindent=\dimen179
+\caption@hangindent=\dimen180
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count316
+\c@continuedfloat=\count317
+Package caption Info: float package is loaded.
+Package caption Info: listings package is loaded.
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count318
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count319
+) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.revision.tex)
 Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
-\pgfutil@everybye=\toks30
-\pgfutil@tempdima=\dimen171
-\pgfutil@tempdimb=\dimen172
+\pgfutil@everybye=\toks31
+\pgfutil@tempdima=\dimen181
+\pgfutil@tempdimb=\dimen182
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
-\pgfutil@abb=\box57
+\pgfutil@abb=\box59
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
 Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
 ))
@@ -267,31 +304,31 @@ Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
 Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
-\pgfkeys@pathtoks=\toks31
-\pgfkeys@temptoks=\toks32
+\pgfkeys@pathtoks=\toks32
+\pgfkeys@temptoks=\toks33
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
-\pgfkeys@tmptoks=\toks33
+\pgfkeys@tmptoks=\toks34
 ))
-\pgf@x=\dimen173
-\pgf@y=\dimen174
-\pgf@xa=\dimen175
-\pgf@ya=\dimen176
-\pgf@xb=\dimen177
-\pgf@yb=\dimen178
-\pgf@xc=\dimen179
-\pgf@yc=\dimen180
-\pgf@xd=\dimen181
-\pgf@yd=\dimen182
+\pgf@x=\dimen183
+\pgf@y=\dimen184
+\pgf@xa=\dimen185
+\pgf@ya=\dimen186
+\pgf@xb=\dimen187
+\pgf@yb=\dimen188
+\pgf@xc=\dimen189
+\pgf@yc=\dimen190
+\pgf@xd=\dimen191
+\pgf@yd=\dimen192
 \w@pgf@writea=\write3
 \r@pgf@reada=\read2
-\c@pgf@counta=\count312
-\c@pgf@countb=\count313
-\c@pgf@countc=\count314
-\c@pgf@countd=\count315
-\t@pgf@toka=\toks34
-\t@pgf@tokb=\toks35
-\t@pgf@tokc=\toks36
-\pgf@sys@id@count=\count316
+\c@pgf@counta=\count320
+\c@pgf@countb=\count321
+\c@pgf@countc=\count322
+\c@pgf@countd=\count323
+\t@pgf@toka=\toks35
+\t@pgf@tokb=\toks36
+\t@pgf@tokc=\toks37
+\pgf@sys@id@count=\count324
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
 File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
 )
@@ -302,59 +339,59 @@ File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
 File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
 ))) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfsyssoftpath@smallbuffer@items=\count317
-\pgfsyssoftpath@bigbuffer@items=\count318
+\pgfsyssoftpath@smallbuffer@items=\count325
+\pgfsyssoftpath@bigbuffer@items=\count326
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
 File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
 Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
-\pgfmath@dimen=\dimen183
-\pgfmath@count=\count319
-\pgfmath@box=\box58
-\pgfmath@toks=\toks37
-\pgfmath@stack@operand=\toks38
-\pgfmath@stack@operation=\toks39
+\pgfmath@dimen=\dimen193
+\pgfmath@count=\count327
+\pgfmath@box=\box60
+\pgfmath@toks=\toks38
+\pgfmath@stack@operand=\toks39
+\pgfmath@stack@operation=\toks40
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count320
+\c@pgfmathroundto@lastzeros=\count328
 )) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@picminx=\dimen184
-\pgf@picmaxx=\dimen185
-\pgf@picminy=\dimen186
-\pgf@picmaxy=\dimen187
-\pgf@pathminx=\dimen188
-\pgf@pathmaxx=\dimen189
-\pgf@pathminy=\dimen190
-\pgf@pathmaxy=\dimen191
-\pgf@xx=\dimen192
-\pgf@xy=\dimen193
-\pgf@yx=\dimen194
-\pgf@yy=\dimen195
-\pgf@zx=\dimen196
-\pgf@zy=\dimen197
+\pgf@picminx=\dimen194
+\pgf@picmaxx=\dimen195
+\pgf@picminy=\dimen196
+\pgf@picmaxy=\dimen197
+\pgf@pathminx=\dimen198
+\pgf@pathmaxx=\dimen199
+\pgf@pathminy=\dimen256
+\pgf@pathmaxy=\dimen257
+\pgf@xx=\dimen258
+\pgf@xy=\dimen259
+\pgf@yx=\dimen260
+\pgf@yy=\dimen261
+\pgf@zx=\dimen262
+\pgf@zy=\dimen263
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@path@lastx=\dimen198
-\pgf@path@lasty=\dimen199
+\pgf@path@lastx=\dimen264
+\pgf@path@lasty=\dimen265
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
 File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@shorten@end@additional=\dimen256
-\pgf@shorten@start@additional=\dimen257
+\pgf@shorten@end@additional=\dimen266
+\pgf@shorten@start@additional=\dimen267
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfpic=\box59
-\pgf@hbox=\box60
-\pgf@layerbox@main=\box61
-\pgf@picture@serial@count=\count321
+\pgfpic=\box61
+\pgf@hbox=\box62
+\pgf@layerbox@main=\box63
+\pgf@picture@serial@count=\count329
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgflinewidth=\dimen258
+\pgflinewidth=\dimen268
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
 File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@pt@x=\dimen259
-\pgf@pt@y=\dimen260
-\pgf@pt@temp=\dimen261
+\pgf@pt@x=\dimen269
+\pgf@pt@y=\dimen270
+\pgf@pt@temp=\dimen271
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
 File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
@@ -363,17 +400,17 @@ File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
 File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfarrowsep=\dimen262
+\pgfarrowsep=\dimen272
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@max=\dimen263
-\pgf@sys@shading@range@num=\count322
-\pgf@shadingcount=\count323
+\pgf@max=\dimen273
+\pgf@sys@shading@range@num=\count330
+\pgf@shadingcount=\count331
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfexternal@startupbox=\box62
+\pgfexternal@startupbox=\box64
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
 File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
@@ -384,98 +421,98 @@ File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfnodeparttextbox=\box63
+\pgfnodeparttextbox=\box65
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
 Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@nodesepstart=\dimen264
-\pgf@nodesepend=\dimen265
+\pgf@nodesepstart=\dimen274
+\pgf@nodesepend=\dimen275
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
 Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
 )) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.code.tex
 Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
-\pgffor@iter=\dimen266
-\pgffor@skip=\dimen267
-\pgffor@stack=\toks40
-\pgffor@toks=\toks41
+\pgffor@iter=\dimen276
+\pgffor@skip=\dimen277
+\pgffor@stack=\toks41
+\pgffor@toks=\toks42
 )) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
 Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@plot@mark@count=\count324
-\pgfplotmarksize=\dimen268
+\pgf@plot@mark@count=\count332
+\pgfplotmarksize=\dimen278
 )
-\tikz@lastx=\dimen269
-\tikz@lasty=\dimen270
-\tikz@lastxsaved=\dimen271
-\tikz@lastysaved=\dimen272
-\tikz@lastmovetox=\dimen273
-\tikz@lastmovetoy=\dimen274
-\tikzleveldistance=\dimen275
-\tikzsiblingdistance=\dimen276
-\tikz@figbox=\box64
-\tikz@figbox@bg=\box65
-\tikz@tempbox=\box66
-\tikz@tempbox@bg=\box67
-\tikztreelevel=\count325
-\tikznumberofchildren=\count326
-\tikznumberofcurrentchild=\count327
-\tikz@fig@count=\count328
+\tikz@lastx=\dimen279
+\tikz@lasty=\dimen280
+\tikz@lastxsaved=\dimen281
+\tikz@lastysaved=\dimen282
+\tikz@lastmovetox=\dimen283
+\tikz@lastmovetoy=\dimen284
+\tikzleveldistance=\dimen285
+\tikzsiblingdistance=\dimen286
+\tikz@figbox=\box66
+\tikz@figbox@bg=\box67
+\tikz@tempbox=\box68
+\tikz@tempbox@bg=\box69
+\tikztreelevel=\count333
+\tikznumberofchildren=\count334
+\tikznumberofcurrentchild=\count335
+\tikz@fig@count=\count336
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfmatrixcurrentrow=\count329
-\pgfmatrixcurrentcolumn=\count330
-\pgf@matrix@numberofcolumns=\count331
+\pgfmatrixcurrentrow=\count337
+\pgfmatrixcurrentcolumn=\count338
+\pgf@matrix@numberofcolumns=\count339
 )
-\tikz@expandcount=\count332
+\tikz@expandcount=\count340
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscore.code.tex
-\t@pgfplots@toka=\toks42
-\t@pgfplots@tokb=\toks43
-\t@pgfplots@tokc=\toks44
-\pgfplots@tmpa=\dimen277
-\c@pgfplots@coordindex=\count333
-\c@pgfplots@scanlineindex=\count334
+\t@pgfplots@toka=\toks43
+\t@pgfplots@tokb=\toks44
+\t@pgfplots@tokc=\toks45
+\pgfplots@tmpa=\dimen287
+\c@pgfplots@coordindex=\count341
+\c@pgfplots@scanlineindex=\count342
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfplotssysgeneric.code.tex)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfplotslibrary.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompatib\pgfplotsoldpgfsupp_loader.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryfpu.code.tex)
 Package pgfplots: loading complementary utilities for your pgf version...
-\t@pgf@toka=\toks45
-\t@pgf@tokb=\toks46
-\t@pgf@tokc=\toks47
+\t@pgf@toka=\toks46
+\t@pgf@tokb=\toks47
+\t@pgf@tokc=\toks48
 (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompatib\pgfplotsoldpgfsupp_pgfutil-common-lists.tex)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsutil.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsliststructure.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsliststructureext.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsarray.code.tex
-\c@pgfplotsarray@tmp=\count335
+\c@pgfplotsarray@tmp=\count343
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsmatrix.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtable\pgfplotstableshared.code.tex
-\c@pgfplotstable@counta=\count336
-\t@pgfplotstable@a=\toks48
+\c@pgfplotstable@counta=\count344
+\t@pgfplotstable@a=\toks49
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsdeque.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsbinary.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsbinary.data.code.tex)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsutil.verb.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgflibrarypgfplots.surfshading.code.tex
-\c@pgfplotslibrarysurf@no=\count337
+\c@pgfplotslibrarysurf@no=\count345
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibrarypgfplots.surfshading.pgfsys-pdftex.def))) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotscolormap.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotscolor.code.tex)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsstackedplots.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsplothandlers.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshplothandler.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshplotimage.code.tex))) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.scaling.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscoordprocessing.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.errorbars.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.markers.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsticks.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.paths.code.tex) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduledecorations.code.tex
-\pgfdecoratedcompleteddistance=\dimen278
-\pgfdecoratedremainingdistance=\dimen279
-\pgfdecoratedinputsegmentcompleteddistance=\dimen280
-\pgfdecoratedinputsegmentremainingdistance=\dimen281
-\pgf@decorate@distancetomove=\dimen282
-\pgf@decorate@repeatstate=\count338
-\pgfdecorationsegmentamplitude=\dimen283
-\pgfdecorationsegmentlength=\dimen284
+\pgfdecoratedcompleteddistance=\dimen288
+\pgfdecoratedremainingdistance=\dimen289
+\pgfdecoratedinputsegmentcompleteddistance=\dimen290
+\pgfdecoratedinputsegmentremainingdistance=\dimen291
+\pgf@decorate@distancetomove=\dimen292
+\pgf@decorate@repeatstate=\count346
+\pgfdecorationsegmentamplitude=\dimen293
+\pgfdecorationsegmentlength=\dimen294
 )
-\tikz@lib@dec@box=\box68
+\tikz@lib@dec@box=\box70
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.pathmorphing.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathmorphing.code.tex)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.pathreplacing.code.tex (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathreplacing.code.tex)) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikzlibrarypgfplots.contourlua.code.tex)
-\pgfplots@numplots=\count339
-\pgfplots@xmin@reg=\dimen285
-\pgfplots@xmax@reg=\dimen286
-\pgfplots@ymin@reg=\dimen287
-\pgfplots@ymax@reg=\dimen288
-\pgfplots@zmin@reg=\dimen289
-\pgfplots@zmax@reg=\dimen290
+\pgfplots@numplots=\count347
+\pgfplots@xmin@reg=\dimen295
+\pgfplots@xmax@reg=\dimen296
+\pgfplots@ymin@reg=\dimen297
+\pgfplots@ymax@reg=\dimen298
+\pgfplots@zmin@reg=\dimen299
+\pgfplots@zmax@reg=\dimen300
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryplotmarks.code.tex
 File: tikzlibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplotmarks.code.tex
 File: pgflibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
 Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
-\babel@savecnt=\count340
+\babel@savecnt=\count348
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2068.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2070.
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2072.
@@ -483,11 +520,11 @@ LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line
 LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2074.
 LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2076.
 LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2101.
-\U@D=\dimen291
+\U@D=\dimen301
 \l@unhyphenated=\language79
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
 \bbl@readstream=\read3
-\bbl@dirlevel=\count341
+\bbl@dirlevel=\count349
 Package babel Info: Configuration files are deprecated, as
 (babel)             they can break document portability.
 (babel)             Reported on input line 4196.
@@ -502,15 +539,15 @@ Package babel Info: Importing font and identification data for spanish
 (babel)             from babel-es.ini. Reported on input line 4320.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/babel-spanish\spanish.ldf
 Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
-\es@quottoks=\toks49
-\es@quotdepth=\count342
+\es@quottoks=\toks50
+\es@quotdepth=\count350
 Package babel Info: Making " an active character on input line 570.
 Package babel Info: Making . an active character on input line 675.
 Package babel Info: Making < an active character on input line 722.
 Package babel Info: Making > an active character on input line 722.
 ))
-LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) on input line 31.
-LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1) on input line 31.
+LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) on input line 33.
+LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1) on input line 33.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
@@ -540,13 +577,13 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
-\c@section@level=\count343
+\c@section@level=\count351
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
 )
-\@linkdim=\dimen292
-\Hy@linkcounter=\count344
-\Hy@pagecounter=\count345
+\@linkdim=\dimen302
+\Hy@linkcounter=\count352
+\Hy@pagecounter=\count353
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
 File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
@@ -554,7 +591,7 @@ Now handling font encoding PD1 ...
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count346
+\Hy@SavedSpaceFactor=\count354
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
 File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
@@ -567,21 +604,21 @@ Package hyperref Info: Plain pages OFF on input line 4210.
 Package hyperref Info: Backreferencing OFF on input line 4215.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4462.
-\c@Hy@tempcnt=\count347
+\c@Hy@tempcnt=\count355
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4801.
-\XeTeXLinkMargin=\dimen293
+\XeTeXLinkMargin=\dimen303
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
-\Fld@menulength=\count348
-\Field@Width=\dimen294
-\Fld@charsize=\dimen295
+\Fld@menulength=\count356
+\Field@Width=\dimen304
+\Fld@charsize=\dimen305
 Package hyperref Info: Hyper figures OFF on input line 6078.
 Package hyperref Info: Link nesting OFF on input line 6083.
 Package hyperref Info: Hyper index ON on input line 6086.
@@ -589,15 +626,15 @@ Package hyperref Info: backreferencing OFF on input line 6093.
 Package hyperref Info: Link coloring OFF on input line 6098.
 Package hyperref Info: Link coloring with OCG OFF on input line 6103.
 Package hyperref Info: PDF/A mode OFF on input line 6108.
-\Hy@abspage=\count349
-\c@Item=\count350
-\c@Hfootnote=\count351
+\Hy@abspage=\count357
+\c@Item=\count358
+\c@Hfootnote=\count359
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
 File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
-\Fld@listcount=\count352
-\c@bookmark@seq@number=\count353
+\Fld@listcount=\count360
+\c@bookmark@seq@number=\count361
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
@@ -605,81 +642,81 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
 )
-\Hy@SectionHShift=\skip90
+\Hy@SectionHShift=\skip84
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 43.
+Package hyperref Info: Option `colorlinks' set `true' on input line 45.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/appendix\appendix.sty
 Package: appendix 2020/02/08 v1.2c extra appendix facilities
-\c@@pps=\count354
-\c@@ppsavesec=\count355
-\c@@ppsaveapp=\count356
+\c@@pps=\count362
+\c@@ppsavesec=\count363
+\c@@ppsaveapp=\count364
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.sty
 Package: biblatex 2025/07/10 v3.21 programmable bibliographies (PK/MW)
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.sty
 Package: logreq 2010/08/04 v1.0 xml request logger
-\lrq@indent=\count357
+\lrq@indent=\count365
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.def
 File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 )) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 )
-\c@tabx@nest=\count358
-\c@listtotal=\count359
-\c@listcount=\count360
-\c@liststart=\count361
-\c@liststop=\count362
-\c@citecount=\count363
-\c@citetotal=\count364
-\c@multicitecount=\count365
-\c@multicitetotal=\count366
-\c@instcount=\count367
-\c@maxnames=\count368
-\c@minnames=\count369
-\c@maxitems=\count370
-\c@minitems=\count371
-\c@citecounter=\count372
-\c@maxcitecounter=\count373
-\c@savedcitecounter=\count374
-\c@uniquelist=\count375
-\c@uniquename=\count376
-\c@refsection=\count377
-\c@refsegment=\count378
-\c@maxextratitle=\count379
-\c@maxextratitleyear=\count380
-\c@maxextraname=\count381
-\c@maxextradate=\count382
-\c@maxextraalpha=\count383
-\c@abbrvpenalty=\count384
-\c@highnamepenalty=\count385
-\c@lownamepenalty=\count386
-\c@maxparens=\count387
-\c@parenlevel=\count388
-\blx@tempcnta=\count389
-\blx@tempcntb=\count390
-\blx@tempcntc=\count391
-\c@blx@maxsection=\count392
-\blx@maxsegment@0=\count393
-\blx@notetype=\count394
-\blx@parenlevel@text=\count395
-\blx@parenlevel@foot=\count396
-\blx@sectionciteorder@0=\count397
-\blx@sectionciteorderinternal@0=\count398
-\blx@entrysetcounter=\count399
-\blx@biblioinstance=\count400
-\labelnumberwidth=\skip91
-\labelalphawidth=\skip92
-\biblabelsep=\skip93
-\bibitemsep=\skip94
-\bibnamesep=\skip95
-\bibinitsep=\skip96
-\bibparsep=\skip97
-\bibhang=\skip98
+\c@tabx@nest=\count366
+\c@listtotal=\count367
+\c@listcount=\count368
+\c@liststart=\count369
+\c@liststop=\count370
+\c@citecount=\count371
+\c@citetotal=\count372
+\c@multicitecount=\count373
+\c@multicitetotal=\count374
+\c@instcount=\count375
+\c@maxnames=\count376
+\c@minnames=\count377
+\c@maxitems=\count378
+\c@minitems=\count379
+\c@citecounter=\count380
+\c@maxcitecounter=\count381
+\c@savedcitecounter=\count382
+\c@uniquelist=\count383
+\c@uniquename=\count384
+\c@refsection=\count385
+\c@refsegment=\count386
+\c@maxextratitle=\count387
+\c@maxextratitleyear=\count388
+\c@maxextraname=\count389
+\c@maxextradate=\count390
+\c@maxextraalpha=\count391
+\c@abbrvpenalty=\count392
+\c@highnamepenalty=\count393
+\c@lownamepenalty=\count394
+\c@maxparens=\count395
+\c@parenlevel=\count396
+\blx@tempcnta=\count397
+\blx@tempcntb=\count398
+\blx@tempcntc=\count399
+\c@blx@maxsection=\count400
+\blx@maxsegment@0=\count401
+\blx@notetype=\count402
+\blx@parenlevel@text=\count403
+\blx@parenlevel@foot=\count404
+\blx@sectionciteorder@0=\count405
+\blx@sectionciteorderinternal@0=\count406
+\blx@entrysetcounter=\count407
+\blx@biblioinstance=\count408
+\labelnumberwidth=\skip85
+\labelalphawidth=\skip86
+\biblabelsep=\skip87
+\bibitemsep=\skip88
+\bibnamesep=\skip89
+\bibinitsep=\skip90
+\bibparsep=\skip91
+\bibhang=\skip92
 \blx@bcfin=\read4
 \blx@bcfout=\write4
 \blx@langwohyphens=\language80
-\c@mincomprange=\count401
-\c@maxcomprange=\count402
-\c@mincompwidth=\count403
+\c@mincomprange=\count409
+\c@maxcomprange=\count410
+\c@mincompwidth=\count411
 Package biblatex Info: Trying to load biblatex default data model...
 Package biblatex Info: ... file 'blx-dm.def' found.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-dm.def
@@ -687,88 +724,88 @@ File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
 )
 Package biblatex Info: Trying to load biblatex custom data model...
 Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
-\c@afterword=\count404
-\c@savedafterword=\count405
-\c@annotator=\count406
-\c@savedannotator=\count407
-\c@author=\count408
-\c@savedauthor=\count409
-\c@bookauthor=\count410
-\c@savedbookauthor=\count411
-\c@commentator=\count412
-\c@savedcommentator=\count413
-\c@editor=\count414
-\c@savededitor=\count415
-\c@editora=\count416
-\c@savededitora=\count417
-\c@editorb=\count418
-\c@savededitorb=\count419
-\c@editorc=\count420
-\c@savededitorc=\count421
-\c@foreword=\count422
-\c@savedforeword=\count423
-\c@holder=\count424
-\c@savedholder=\count425
-\c@introduction=\count426
-\c@savedintroduction=\count427
-\c@namea=\count428
-\c@savednamea=\count429
-\c@nameb=\count430
-\c@savednameb=\count431
-\c@namec=\count432
-\c@savednamec=\count433
-\c@translator=\count434
-\c@savedtranslator=\count435
-\c@shortauthor=\count436
-\c@savedshortauthor=\count437
-\c@shorteditor=\count438
-\c@savedshorteditor=\count439
-\c@labelname=\count440
-\c@savedlabelname=\count441
-\c@institution=\count442
-\c@savedinstitution=\count443
-\c@lista=\count444
-\c@savedlista=\count445
-\c@listb=\count446
-\c@savedlistb=\count447
-\c@listc=\count448
-\c@savedlistc=\count449
-\c@listd=\count450
-\c@savedlistd=\count451
-\c@liste=\count452
-\c@savedliste=\count453
-\c@listf=\count454
-\c@savedlistf=\count455
-\c@location=\count456
-\c@savedlocation=\count457
-\c@organization=\count458
-\c@savedorganization=\count459
-\c@origlocation=\count460
-\c@savedoriglocation=\count461
-\c@origpublisher=\count462
-\c@savedorigpublisher=\count463
-\c@publisher=\count464
-\c@savedpublisher=\count465
-\c@language=\count466
-\c@savedlanguage=\count467
-\c@origlanguage=\count468
-\c@savedoriglanguage=\count469
-\c@pageref=\count470
-\c@savedpageref=\count471
-\shorthandwidth=\skip99
-\shortjournalwidth=\skip100
-\shortserieswidth=\skip101
-\shorttitlewidth=\skip102
-\shortauthorwidth=\skip103
-\shorteditorwidth=\skip104
-\locallabelnumberwidth=\skip105
-\locallabelalphawidth=\skip106
-\localshorthandwidth=\skip107
-\localshortjournalwidth=\skip108
-\localshortserieswidth=\skip109
-\localshorttitlewidth=\skip110
-\localshortauthorwidth=\skip111
-\localshorteditorwidth=\skip112
+\c@afterword=\count412
+\c@savedafterword=\count413
+\c@annotator=\count414
+\c@savedannotator=\count415
+\c@author=\count416
+\c@savedauthor=\count417
+\c@bookauthor=\count418
+\c@savedbookauthor=\count419
+\c@commentator=\count420
+\c@savedcommentator=\count421
+\c@editor=\count422
+\c@savededitor=\count423
+\c@editora=\count424
+\c@savededitora=\count425
+\c@editorb=\count426
+\c@savededitorb=\count427
+\c@editorc=\count428
+\c@savededitorc=\count429
+\c@foreword=\count430
+\c@savedforeword=\count431
+\c@holder=\count432
+\c@savedholder=\count433
+\c@introduction=\count434
+\c@savedintroduction=\count435
+\c@namea=\count436
+\c@savednamea=\count437
+\c@nameb=\count438
+\c@savednameb=\count439
+\c@namec=\count440
+\c@savednamec=\count441
+\c@translator=\count442
+\c@savedtranslator=\count443
+\c@shortauthor=\count444
+\c@savedshortauthor=\count445
+\c@shorteditor=\count446
+\c@savedshorteditor=\count447
+\c@labelname=\count448
+\c@savedlabelname=\count449
+\c@institution=\count450
+\c@savedinstitution=\count451
+\c@lista=\count452
+\c@savedlista=\count453
+\c@listb=\count454
+\c@savedlistb=\count455
+\c@listc=\count456
+\c@savedlistc=\count457
+\c@listd=\count458
+\c@savedlistd=\count459
+\c@liste=\count460
+\c@savedliste=\count461
+\c@listf=\count462
+\c@savedlistf=\count463
+\c@location=\count464
+\c@savedlocation=\count465
+\c@organization=\count466
+\c@savedorganization=\count467
+\c@origlocation=\count468
+\c@savedoriglocation=\count469
+\c@origpublisher=\count470
+\c@savedorigpublisher=\count471
+\c@publisher=\count472
+\c@savedpublisher=\count473
+\c@language=\count474
+\c@savedlanguage=\count475
+\c@origlanguage=\count476
+\c@savedoriglanguage=\count477
+\c@pageref=\count478
+\c@savedpageref=\count479
+\shorthandwidth=\skip93
+\shortjournalwidth=\skip94
+\shortserieswidth=\skip95
+\shorttitlewidth=\skip96
+\shortauthorwidth=\skip97
+\shorteditorwidth=\skip98
+\locallabelnumberwidth=\skip99
+\locallabelalphawidth=\skip100
+\localshorthandwidth=\skip101
+\localshortjournalwidth=\skip102
+\localshortserieswidth=\skip103
+\localshorttitlewidth=\skip104
+\localshortauthorwidth=\skip105
+\localshorteditorwidth=\skip106
 Package biblatex Info: Trying to load compatibility code...
 Package biblatex Info: ... file 'blx-compat.def' found.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-compat.def
@@ -778,19 +815,19 @@ Package biblatex Info: Trying to load generic definitions...
 Package biblatex Info: ... file 'biblatex.def' found.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.def
 File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
-\c@textcitecount=\count472
-\c@textcitetotal=\count473
-\c@textcitemaxnames=\count474
-\c@biburlbigbreakpenalty=\count475
-\c@biburlbreakpenalty=\count476
-\c@biburlnumpenalty=\count477
-\c@biburlucpenalty=\count478
-\c@biburllcpenalty=\count479
+\c@textcitecount=\count480
+\c@textcitetotal=\count481
+\c@textcitemaxnames=\count482
+\c@biburlbigbreakpenalty=\count483
+\c@biburlbreakpenalty=\count484
+\c@biburlnumpenalty=\count485
+\c@biburlucpenalty=\count486
+\c@biburllcpenalty=\count487
 \biburlbigskip=\muskip19
 \biburlnumskip=\muskip20
 \biburlucskip=\muskip21
 \biburllcskip=\muskip22
-\c@smartand=\count480
+\c@smartand=\count488
 )
 Package biblatex Info: Trying to load bibliography style 'numeric'...
 Package biblatex Info: ... file 'numeric.bbx' found.
@@ -800,8 +837,8 @@ Package biblatex Info: Trying to load bibliography style 'standard'...
 Package biblatex Info: ... file 'standard.bbx' found.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\standard.bbx
 File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
-\c@bbx:relatedcount=\count481
-\c@bbx:relatedtotal=\count482
+\c@bbx:relatedcount=\count489
+\c@bbx:relatedtotal=\count490
 ))
 Package biblatex Info: Trying to load citation style 'numeric'...
 Package biblatex Info: ... file 'numeric.cbx' found.
@@ -830,7 +867,7 @@ Package biblatex Info: Document encoding is UTF8 ....
 Package: expl3 2025-12-24 L3 programming layer (loader) 
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count483
+\l__color_backend_stack_int=\count491
 ))
 Package biblatex Info: ... and expl3
 (biblatex)             2025-12-24 L3 programming layer (loader) 
@@ -854,23 +891,23 @@ LaTeX Font Info:    Trying to load font information for T1+ppl on input line 116
 File: t1ppl.fd 2001/06/04 font definitions for T1/ppl.
 )) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
-\MT@toks=\toks50
-\MT@tempbox=\box69
-\MT@count=\count484
+\MT@toks=\toks51
+\MT@tempbox=\box71
+\MT@count=\count492
 LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
 LaTeX Info: Redefining \leftprotrusion on input line 1085.
-\MT@prot@toks=\toks51
+\MT@prot@toks=\toks52
 LaTeX Info: Redefining \rightprotrusion on input line 1104.
 LaTeX Info: Redefining \textls on input line 1449.
-\MT@outer@kern=\dimen296
+\MT@outer@kern=\dimen306
 LaTeX Info: Redefining \microtypecontext on input line 2053.
 LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
-\MT@listname@count=\count485
+\MT@listname@count=\count493
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdftex.def
 File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
 LaTeX Info: Redefining \lsstyle on input line 944.
 LaTeX Info: Redefining \lslig on input line 944.
-\MT@outer@space=\skip113
+\MT@outer@space=\skip107
 )
 Package microtype Info: Loading configuration file microtype.cfg.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
@@ -910,17 +947,17 @@ LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 24.
 LaTeX Font Info:    ... okay on input line 24.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count486
-\scratchdimen=\dimen297
-\scratchbox=\box70
-\nofMPsegments=\count487
-\nofMParguments=\count488
-\everyMPshowfont=\toks52
-\MPscratchCnt=\count489
-\MPscratchDim=\dimen298
-\MPnumerator=\count490
-\makeMPintoPDFobject=\count491
-\everyMPtoPDFconversion=\toks53
+\scratchcounter=\count494
+\scratchdimen=\dimen307
+\scratchbox=\box72
+\nofMPsegments=\count495
+\nofMParguments=\count496
+\everyMPshowfont=\toks53
+\MPscratchCnt=\count497
+\MPscratchDim=\dimen308
+\MPnumerator=\count498
+\makeMPintoPDFobject=\count499
+\everyMPtoPDFconversion=\toks54
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty
@@ -933,6 +970,7 @@ Package grfext Info: Graphics extension search list:
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
+\c@lstlisting=\count500
 LaTeX Info: Redefining \celsius on input line 24.
 Package gensymb Info: Faking symbols for \degree and \celsius on input line 24.
 
@@ -978,6 +1016,9 @@ Package gensymb Warning: Not defining \micro.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: End \AtBeginDocument code.
 Package pgfplots notification 'compat/show suggested version=true': document has been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
 LaTeX Info: Redefining \. on input line 24.
@@ -1024,7 +1065,7 @@ File: mt-ppl.cfg 2005/11/16 v1.6 microtype config. file: Palatino (RS)
 ) (secciones/01_cubierta.tex
 
 pdfTeX warning: pdflatex (file ./figuras/marca-UniversidadSalamanca-color.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/marca-UniversidadSalamanca-color.pdf, id=166, 2987.5413pt x 825.12967pt>
+<figuras/marca-UniversidadSalamanca-color.pdf, id=198, 2987.5413pt x 825.12967pt>
 File: figuras/marca-UniversidadSalamanca-color.pdf Graphic file (type pdf)
 <use figuras/marca-UniversidadSalamanca-color.pdf>
 Package pdftex.def Info: figuras/marca-UniversidadSalamanca-color.pdf  used on input line 8.
@@ -1086,62 +1127,78 @@ Package pdftex.def Info: figuras/marca-UniversidadSalamanca-color.pdf  used on i
 pdfTeX warning (ext4): destination with the same identifier (name{page.I}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.13 \newpage
+l.19 \newpage
               [1
 
 
-]) (secciones/05_palabrasclave.tex
+])
 pdfTeX warning (ext4): destination with the same identifier (name{page.II}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.1 \newpage
-             [2
-
-]
-pdfTeX warning (ext4): destination with the same identifier (name{page.III}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.5 \chapter
-            *{Keywords} [3
-
-])
-pdfTeX warning (ext4): destination with the same identifier (name{page.IV}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.40         \newpage
-                      [4
+l.39         \newpage
+                      [2
 
 ] (main.toc
 LaTeX Info: Redefining \sptext on input line 1.
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
-pdfTeX warning (ext4): destination with the same identifier (name{page.V}) has been already used, duplicate ignored
+pdfTeX warning (ext4): destination with the same identifier (name{page.III}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.36 ...MetodologÃ­a computacional}{21}{chapter.3}
-                                                  % [5
+l.39 ...MetodologÃ­a computacional}{23}{chapter.3}
+                                                  % [3
 
-])
+]
+pdfTeX warning (ext4): destination with the same identifier (name{page.IV}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.86 ...ine {A}Demostraciones}{62}{appendix.Alph1}
+                                                  % [4])
 \tf@toc=\write6
 \openout6 = `main.toc'.
 
 
-pdfTeX warning (ext4): destination with the same identifier (name{page.VI}) has been already used, duplicate ignored
+pdfTeX warning (ext4): destination with the same identifier (name{page.V}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.47     \newpage
-                  [6] (secciones/11_introduccion.tex
+l.46     \newpage
+                  [5] (secciones/11_introduccion.tex
 Cap\'{\i }tulo 1.
-) (secciones/12_fundamentoteorico.tex [1
+) (secciones/12_fundamentoteorico.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--3
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--3
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--3
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--3
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--3
+
+ []
+
+[1
 
 ]
 Cap\'{\i }tulo 2.
 [2
 
-] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19]) (secciones/13_metodologia.tex [20]
+] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21]) (secciones/13_metodologia.tex [22]
 Cap\'{\i }tulo 3.
-[21
+[23
 
 ]
 LaTeX Font Info:    Font shape `U/msa/m/n' will be
@@ -1177,7 +1234,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 41.
 
-[22]
+[24]
 Overfull \hbox (17.38126pt too wide) detected at line 82
 \OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/ppl/m/n/12 , \OML/zplm/m/it/12 t\OT1/zplm/m/n/12 ) + []\OML/zplm/m/it/12 iH\OT1/zplm/m/n/12 ^^A\OML/zplm/m/it/12 t\OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/ppl/m/n/12 , \OML/zplm/m/it/12 t\OT1/zplm/m/n/12 ) = 	[] + []
  []
@@ -1187,7 +1244,7 @@ Overfull \hbox (13.71039pt too wide) detected at line 107
 [][][]\OMS/zplm/m/n/12 ^^@\OML/zplm/m/it/12 \OT1/zplm/m/n/12 	[] + [] 	[] \OMS/zplm/m/n/12 ^^@ \OML/zplm/m/it/12 \OT1/zplm/m/n/12 	[] = \OML/zplm/m/it/12 \OT1/zplm/m/n/12 	[] + [] 	[] + \OML/zplm/m/it/12 \OT1/zplm/m/n/12 	[]
  []
 
-[23]
+[25]
 Underfull \hbox (badness 10000) in paragraph at lines 109--110
 
  []
@@ -1197,71 +1254,80 @@ Underfull \hbox (badness 10000) in paragraph at lines 122--124
 
  []
 
-[24] [25]
+[26] [27] [28]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 233.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\Delta' on input line 233.
+(hyperref)                removing `math shift' on input line 251.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 233.
+(hyperref)                removing `\Delta' on input line 251.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 233.
+(hyperref)                removing `math shift' on input line 251.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\Delta' on input line 233.
+(hyperref)                removing `math shift' on input line 251.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 233.
-
-[26]
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 269.
+(hyperref)                removing `\Delta' on input line 251.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 269.
+(hyperref)                removing `math shift' on input line 251.
 
-[27]
-<Graficas/3_analisis_convergencia.png, id=485, 578.16pt x 289.08pt>
+[29]
+Underfull \hbox (badness 10000) in paragraph at lines 293--295
+
+ []
+
+[30]
+Overfull \hbox (26.6281pt too wide) in paragraph at lines 297--305
+\T1/ppl/m/n/12 (-20) La in-te-gra-ción de las dis-tin-tas va-ria-bles se rea-li-za-rá me-dian-te la fun-ción \T1/ppl/m/it/12 (-20) scipy.integrate.simpson\T1/ppl/m/n/12 (-20) ,
+ []
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 322.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 322.
+
+[31]
+<Graficas/3_analisis_convergencia.png, id=575, 578.16pt x 289.08pt>
 File: Graficas/3_analisis_convergencia.png Graphic file (type png)
 <use Graficas/3_analisis_convergencia.png>
-Package pdftex.def Info: Graficas/3_analisis_convergencia.png  used on input line 286.
+Package pdftex.def Info: Graficas/3_analisis_convergencia.png  used on input line 339.
 (pdftex.def)             Requested size: 318.66948pt x 159.33412pt.
- [28 <./Graficas/3_analisis_convergencia.png>] [29]
-<Graficas/3_comparacion_autovalores.png, id=499, 578.16pt x 289.08pt>
+ [32 <./Graficas/3_analisis_convergencia.png>] [33]
+<Graficas/3_comparacion_autovalores.png, id=590, 578.16pt x 289.08pt>
 File: Graficas/3_comparacion_autovalores.png Graphic file (type png)
 <use Graficas/3_comparacion_autovalores.png>
-Package pdftex.def Info: Graficas/3_comparacion_autovalores.png  used on input line 335.
+Package pdftex.def Info: Graficas/3_comparacion_autovalores.png  used on input line 388.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
-<Graficas/3_comparacion_autovalores_error.png, id=500, 578.16pt x 289.08pt>
+<Graficas/3_comparacion_autovalores_error.png, id=591, 578.16pt x 289.08pt>
 File: Graficas/3_comparacion_autovalores_error.png Graphic file (type png)
 <use Graficas/3_comparacion_autovalores_error.png>
-Package pdftex.def Info: Graficas/3_comparacion_autovalores_error.png  used on input line 347.
+Package pdftex.def Info: Graficas/3_comparacion_autovalores_error.png  used on input line 400.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
- [30 <./Graficas/3_comparacion_autovalores.png>] [31 <./Graficas/3_comparacion_autovalores_error.png>]
-<Graficas/3_coste_computacional_1.png, id=518, 578.16pt x 289.08pt>
+ [34 <./Graficas/3_comparacion_autovalores.png>] [35 <./Graficas/3_comparacion_autovalores_error.png>]
+<Graficas/3_coste_computacional_1.png, id=612, 578.16pt x 289.08pt>
 File: Graficas/3_coste_computacional_1.png Graphic file (type png)
 <use Graficas/3_coste_computacional_1.png>
-Package pdftex.def Info: Graficas/3_coste_computacional_1.png  used on input line 402.
+Package pdftex.def Info: Graficas/3_coste_computacional_1.png  used on input line 457.
 (pdftex.def)             Requested size: 318.66948pt x 159.33412pt.
-<Graficas/3_coste_computacional_2.png, id=519, 578.16pt x 289.08pt>
+<Graficas/3_coste_computacional_2.png, id=613, 578.16pt x 289.08pt>
 File: Graficas/3_coste_computacional_2.png Graphic file (type png)
 <use Graficas/3_coste_computacional_2.png>
-Package pdftex.def Info: Graficas/3_coste_computacional_2.png  used on input line 408.
+Package pdftex.def Info: Graficas/3_coste_computacional_2.png  used on input line 463.
 (pdftex.def)             Requested size: 318.66948pt x 159.33412pt.
- [32 <./Graficas/3_coste_computacional_1.png>]) (secciones/14_resultados.tex [33 <./Graficas/3_coste_computacional_2.png>]
+ [36 <./Graficas/3_coste_computacional_1.png>]) (secciones/14_resultados.tex [37 <./Graficas/3_coste_computacional_2.png>]
 Cap\'{\i }tulo 4.
-<Graficas/4_conservacion_energia_1.png, id=536, 578.16pt x 289.08pt>
+<Graficas/4_conservacion_energia_1.png, id=632, 578.16pt x 289.08pt>
 File: Graficas/4_conservacion_energia_1.png Graphic file (type png)
 <use Graficas/4_conservacion_energia_1.png>
 Package pdftex.def Info: Graficas/4_conservacion_energia_1.png  used on input line 12.
@@ -1271,67 +1337,339 @@ Underfull \hbox (badness 10000) in paragraph at lines 8--14
 
  []
 
-<Graficas/4_conservacion_energia_2.png, id=537, 578.16pt x 289.08pt>
+<Graficas/4_conservacion_energia_2.png, id=633, 578.16pt x 289.08pt>
 File: Graficas/4_conservacion_energia_2.png Graphic file (type png)
 <use Graficas/4_conservacion_energia_2.png>
 Package pdftex.def Info: Graficas/4_conservacion_energia_2.png  used on input line 20.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
-[34
+[38
 
  <./Graficas/4_conservacion_energia_1.png>]
-<Graficas/4_conservacion_norma.png, id=545, 578.16pt x 289.08pt>
+<Graficas/4_conservacion_norma.png, id=644, 578.16pt x 289.08pt>
 File: Graficas/4_conservacion_norma.png Graphic file (type png)
 <use Graficas/4_conservacion_norma.png>
-Package pdftex.def Info: Graficas/4_conservacion_norma.png  used on input line 30.
+Package pdftex.def Info: Graficas/4_conservacion_norma.png  used on input line 31.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 27--32
+Underfull \hbox (badness 10000) in paragraph at lines 28--33
 
  []
 
-[35 <./Graficas/4_conservacion_energia_2.png>]
-<Graficas/4_teorema_ehrenfest.png, id=553, 578.16pt x 289.08pt>
+[39 <./Graficas/4_conservacion_energia_2.png>]
+<Graficas/4_teorema_ehrenfest.png, id=652, 578.16pt x 289.08pt>
 File: Graficas/4_teorema_ehrenfest.png Graphic file (type png)
 <use Graficas/4_teorema_ehrenfest.png>
 Package pdftex.def Info: Graficas/4_teorema_ehrenfest.png  used on input line 39.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
-<Graficas/4_error_ehrenfest.png, id=554, 650.43pt x 361.35pt>
+<Graficas/4_error_ehrenfest.png, id=653, 650.43pt x 361.35pt>
 File: Graficas/4_error_ehrenfest.png Graphic file (type png)
 <use Graficas/4_error_ehrenfest.png>
 Package pdftex.def Info: Graficas/4_error_ehrenfest.png  used on input line 46.
 (pdftex.def)             Requested size: 364.19667pt x 202.33807pt.
- [36 <./Graficas/4_conservacion_norma.png> <./Graficas/4_teorema_ehrenfest.png>]
-<Graficas/4_anchura.png, id=565, 578.16pt x 289.08pt>
+ [40 <./Graficas/4_conservacion_norma.png> <./Graficas/4_teorema_ehrenfest.png>]
+<Graficas/4_anchura.png, id=664, 578.16pt x 289.08pt>
 File: Graficas/4_anchura.png Graphic file (type png)
 <use Graficas/4_anchura.png>
 Package pdftex.def Info: Graficas/4_anchura.png  used on input line 60.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
-<Graficas/4_altura.png, id=566, 578.16pt x 289.08pt>
+ [41 <./Graficas/4_error_ehrenfest.png> <./Graficas/4_anchura.png>]
+<Graficas/4_altura.png, id=676, 578.16pt x 289.08pt>
 File: Graficas/4_altura.png Graphic file (type png)
 <use Graficas/4_altura.png>
-Package pdftex.def Info: Graficas/4_altura.png  used on input line 68.
+Package pdftex.def Info: Graficas/4_altura.png  used on input line 67.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
- [37 <./Graficas/4_error_ehrenfest.png> <./Graficas/4_anchura.png>]
-<Graficas/4_principio_incertidumbree.png, id=577, 578.16pt x 289.08pt>
-File: Graficas/4_principio_incertidumbree.png Graphic file (type png)
-<use Graficas/4_principio_incertidumbree.png>
-Package pdftex.def Info: Graficas/4_principio_incertidumbree.png  used on input line 79.
+<Graficas/4_principio_incertidumbre_2.png, id=677, 578.16pt x 289.08pt>
+File: Graficas/4_principio_incertidumbre_2.png Graphic file (type png)
+<use Graficas/4_principio_incertidumbre_2.png>
+Package pdftex.def Info: Graficas/4_principio_incertidumbre_2.png  used on input line 78.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
-) [38 <./Graficas/4_altura.png> <./Graficas/4_principio_incertidumbree.png>] (secciones/31_anexos.tex [39
+ [42 <./Graficas/4_altura.png> <./Graficas/4_principio_incertidumbre_2.png>]
+<Graficas/4_sumaRT_escalon.png, id=691, 578.16pt x 289.08pt>
+File: Graficas/4_sumaRT_escalon.png Graphic file (type png)
+<use Graficas/4_sumaRT_escalon.png>
+Package pdftex.def Info: Graficas/4_sumaRT_escalon.png  used on input line 96.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_T_escalon_1.png, id=692, 578.16pt x 289.08pt>
+File: Graficas/4_T_escalon_1.png Graphic file (type png)
+<use Graficas/4_T_escalon_1.png>
+Package pdftex.def Info: Graficas/4_T_escalon_1.png  used on input line 103.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [43 <./Graficas/4_sumaRT_escalon.png>]
+<Graficas/4_T_escalon_3.png, id=700, 578.16pt x 289.08pt>
+File: Graficas/4_T_escalon_3.png Graphic file (type png)
+<use Graficas/4_T_escalon_3.png>
+Package pdftex.def Info: Graficas/4_T_escalon_3.png  used on input line 111.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_sumaRT_bajada_2.png, id=701, 578.16pt x 289.08pt>
+File: Graficas/4_sumaRT_bajada_2.png Graphic file (type png)
+<use Graficas/4_sumaRT_bajada_2.png>
+Package pdftex.def Info: Graficas/4_sumaRT_bajada_2.png  used on input line 119.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [44 <./Graficas/4_T_escalon_1.png> <./Graficas/4_T_escalon_3.png>]
+<Graficas/4_T_bajada_2.png, id=712, 578.16pt x 289.08pt>
+File: Graficas/4_T_bajada_2.png Graphic file (type png)
+<use Graficas/4_T_bajada_2.png>
+Package pdftex.def Info: Graficas/4_T_bajada_2.png  used on input line 125.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_sumaRT_barrera_2.png, id=713, 578.16pt x 289.08pt>
+File: Graficas/4_sumaRT_barrera_2.png Graphic file (type png)
+<use Graficas/4_sumaRT_barrera_2.png>
+Package pdftex.def Info: Graficas/4_sumaRT_barrera_2.png  used on input line 135.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [45 <./Graficas/4_sumaRT_bajada_2.png> <./Graficas/4_T_bajada_2.png>]
+<Graficas/4_T_barrera_2.png, id=723, 578.16pt x 289.08pt>
+File: Graficas/4_T_barrera_2.png Graphic file (type png)
+<use Graficas/4_T_barrera_2.png>
+Package pdftex.def Info: Graficas/4_T_barrera_2.png  used on input line 141.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_sumaRT_pozo_2.png, id=724, 578.16pt x 289.08pt>
+File: Graficas/4_sumaRT_pozo_2.png Graphic file (type png)
+<use Graficas/4_sumaRT_pozo_2.png>
+Package pdftex.def Info: Graficas/4_sumaRT_pozo_2.png  used on input line 153.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [46 <./Graficas/4_sumaRT_barrera_2.png> <./Graficas/4_T_barrera_2.png>]
+<Graficas/4_T_pozo_2.png, id=734, 578.16pt x 289.08pt>
+File: Graficas/4_T_pozo_2.png Graphic file (type png)
+<use Graficas/4_T_pozo_2.png>
+Package pdftex.def Info: Graficas/4_T_pozo_2.png  used on input line 159.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_sumaRT_delta.png, id=735, 578.16pt x 289.08pt>
+File: Graficas/4_sumaRT_delta.png Graphic file (type png)
+<use Graficas/4_sumaRT_delta.png>
+Package pdftex.def Info: Graficas/4_sumaRT_delta.png  used on input line 171.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [47 <./Graficas/4_sumaRT_pozo_2.png> <./Graficas/4_T_pozo_2.png>]
+<Graficas/4_T_delta.png, id=745, 578.16pt x 289.08pt>
+File: Graficas/4_T_delta.png Graphic file (type png)
+<use Graficas/4_T_delta.png>
+Package pdftex.def Info: Graficas/4_T_delta.png  used on input line 177.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_sumaRT_doblebarrera_3.png, id=746, 578.16pt x 289.08pt>
+File: Graficas/4_sumaRT_doblebarrera_3.png Graphic file (type png)
+<use Graficas/4_sumaRT_doblebarrera_3.png>
+Package pdftex.def Info: Graficas/4_sumaRT_doblebarrera_3.png  used on input line 187.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [48 <./Graficas/4_sumaRT_delta.png> <./Graficas/4_T_delta.png>]
+<Graficas/4_T_doblebarrera_3.png, id=756, 578.16pt x 289.08pt>
+File: Graficas/4_T_doblebarrera_3.png Graphic file (type png)
+<use Graficas/4_T_doblebarrera_3.png>
+Package pdftex.def Info: Graficas/4_T_doblebarrera_3.png  used on input line 193.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_sumaRT_dobledelta_2.png, id=757, 578.16pt x 289.08pt>
+File: Graficas/4_sumaRT_dobledelta_2.png Graphic file (type png)
+<use Graficas/4_sumaRT_dobledelta_2.png>
+Package pdftex.def Info: Graficas/4_sumaRT_dobledelta_2.png  used on input line 202.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [49 <./Graficas/4_sumaRT_doblebarrera_3.png> <./Graficas/4_T_doblebarrera_3.png>]
+<Graficas/4_T_dobledelta_2.png, id=767, 578.16pt x 289.08pt>
+File: Graficas/4_T_dobledelta_2.png Graphic file (type png)
+<use Graficas/4_T_dobledelta_2.png>
+Package pdftex.def Info: Graficas/4_T_dobledelta_2.png  used on input line 208.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/4_sumaRT_4deltas.png, id=768, 578.16pt x 289.08pt>
+File: Graficas/4_sumaRT_4deltas.png Graphic file (type png)
+<use Graficas/4_sumaRT_4deltas.png>
+Package pdftex.def Info: Graficas/4_sumaRT_4deltas.png  used on input line 218.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [50 <./Graficas/4_sumaRT_dobledelta_2.png> <./Graficas/4_T_dobledelta_2.png>]
+<Graficas/4_T_4deltas_2.png, id=779, 578.16pt x 289.08pt>
+File: Graficas/4_T_4deltas_2.png Graphic file (type png)
+<use Graficas/4_T_4deltas_2.png>
+Package pdftex.def Info: Graficas/4_T_4deltas_2.png  used on input line 224.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+<Graficas/T3_WKB.png, id=781, 578.16pt x 289.08pt>
+File: Graficas/T3_WKB.png Graphic file (type png)
+<use Graficas/T3_WKB.png>
+Package pdftex.def Info: Graficas/T3_WKB.png  used on input line 233.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [51 <./Graficas/4_sumaRT_4deltas.png> <./Graficas/4_T_4deltas_2.png>]
+<Graficas/4_T_CAP_barrera.png, id=793, 578.16pt x 289.08pt>
+File: Graficas/4_T_CAP_barrera.png Graphic file (type png)
+<use Graficas/4_T_CAP_barrera.png>
+Package pdftex.def Info: Graficas/4_T_CAP_barrera.png  used on input line 243.
+(pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
+ [52 <./Graficas/T3_WKB.png> <./Graficas/4_T_CAP_barrera.png>]
+<Graficas/captura_t_0.0_barrera.png, id=803, 722.7pt x 433.62pt>
+File: Graficas/captura_t_0.0_barrera.png Graphic file (type png)
+<use Graficas/captura_t_0.0_barrera.png>
+Package pdftex.def Info: Graficas/captura_t_0.0_barrera.png  used on input line 259.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_50.0_barrera.png, id=804, 722.7pt x 433.62pt>
+File: Graficas/captura_t_50.0_barrera.png Graphic file (type png)
+<use Graficas/captura_t_50.0_barrera.png>
+Package pdftex.def Info: Graficas/captura_t_50.0_barrera.png  used on input line 265.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_100.0_barrera.png, id=805, 722.7pt x 433.62pt>
+File: Graficas/captura_t_100.0_barrera.png Graphic file (type png)
+<use Graficas/captura_t_100.0_barrera.png>
+Package pdftex.def Info: Graficas/captura_t_100.0_barrera.png  used on input line 273.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_150.0_barrera.png, id=806, 722.7pt x 433.62pt>
+File: Graficas/captura_t_150.0_barrera.png Graphic file (type png)
+<use Graficas/captura_t_150.0_barrera.png>
+Package pdftex.def Info: Graficas/captura_t_150.0_barrera.png  used on input line 279.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_0.0_pozo.png, id=807, 722.7pt x 433.62pt>
+File: Graficas/captura_t_0.0_pozo.png Graphic file (type png)
+<use Graficas/captura_t_0.0_pozo.png>
+Package pdftex.def Info: Graficas/captura_t_0.0_pozo.png  used on input line 291.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_50.0_pozo.png, id=808, 722.7pt x 433.62pt>
+File: Graficas/captura_t_50.0_pozo.png Graphic file (type png)
+<use Graficas/captura_t_50.0_pozo.png>
+Package pdftex.def Info: Graficas/captura_t_50.0_pozo.png  used on input line 297.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_75.0_pozo.png, id=809, 722.7pt x 433.62pt>
+File: Graficas/captura_t_75.0_pozo.png Graphic file (type png)
+<use Graficas/captura_t_75.0_pozo.png>
+Package pdftex.def Info: Graficas/captura_t_75.0_pozo.png  used on input line 305.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_100.0_pozo.png, id=810, 722.7pt x 433.62pt>
+File: Graficas/captura_t_100.0_pozo.png Graphic file (type png)
+<use Graficas/captura_t_100.0_pozo.png>
+Package pdftex.def Info: Graficas/captura_t_100.0_pozo.png  used on input line 311.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+ [53 <./Graficas/captura_t_0.0_barrera.png> <./Graficas/captura_t_50.0_barrera.png> <./Graficas/captura_t_100.0_barrera.png> <./Graficas/captura_t_150.0_barrera.png>] [54 <./Graficas/captura_t_0.0_pozo.png> <./Graficas/captura_t_50.0_pozo.png> <./Graficas/captura_t_75.0_pozo.png> <./Graficas/captura_t_100.0_pozo.png>]
+<Graficas/captura_t_0.0_doble_barrera.png, id=831, 722.7pt x 433.62pt>
+File: Graficas/captura_t_0.0_doble_barrera.png Graphic file (type png)
+<use Graficas/captura_t_0.0_doble_barrera.png>
+Package pdftex.def Info: Graficas/captura_t_0.0_doble_barrera.png  used on input line 325.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_50.0_doble_barrera.png, id=832, 722.7pt x 433.62pt>
+File: Graficas/captura_t_50.0_doble_barrera.png Graphic file (type png)
+<use Graficas/captura_t_50.0_doble_barrera.png>
+Package pdftex.def Info: Graficas/captura_t_50.0_doble_barrera.png  used on input line 331.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_75.0_doble_barrera.png, id=833, 722.7pt x 433.62pt>
+File: Graficas/captura_t_75.0_doble_barrera.png Graphic file (type png)
+<use Graficas/captura_t_75.0_doble_barrera.png>
+Package pdftex.def Info: Graficas/captura_t_75.0_doble_barrera.png  used on input line 339.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_100.0_doble_barrera.png, id=834, 722.7pt x 433.62pt>
+File: Graficas/captura_t_100.0_doble_barrera.png Graphic file (type png)
+<use Graficas/captura_t_100.0_doble_barrera.png>
+Package pdftex.def Info: Graficas/captura_t_100.0_doble_barrera.png  used on input line 345.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_0.0_4_deltas.png, id=835, 722.7pt x 433.62pt>
+File: Graficas/captura_t_0.0_4_deltas.png Graphic file (type png)
+<use Graficas/captura_t_0.0_4_deltas.png>
+Package pdftex.def Info: Graficas/captura_t_0.0_4_deltas.png  used on input line 357.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_50.0_4_deltas.png, id=836, 722.7pt x 433.62pt>
+File: Graficas/captura_t_50.0_4_deltas.png Graphic file (type png)
+<use Graficas/captura_t_50.0_4_deltas.png>
+Package pdftex.def Info: Graficas/captura_t_50.0_4_deltas.png  used on input line 363.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_100.0_4_deltas.png, id=837, 722.7pt x 433.62pt>
+File: Graficas/captura_t_100.0_4_deltas.png Graphic file (type png)
+<use Graficas/captura_t_100.0_4_deltas.png>
+Package pdftex.def Info: Graficas/captura_t_100.0_4_deltas.png  used on input line 371.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_t_125.0_4_deltas.png, id=838, 722.7pt x 433.62pt>
+File: Graficas/captura_t_125.0_4_deltas.png Graphic file (type png)
+<use Graficas/captura_t_125.0_4_deltas.png>
+Package pdftex.def Info: Graficas/captura_t_125.0_4_deltas.png  used on input line 377.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+ [55 <./Graficas/captura_t_0.0_doble_barrera.png> <./Graficas/captura_t_50.0_doble_barrera.png> <./Graficas/captura_t_75.0_doble_barrera.png> <./Graficas/captura_t_100.0_doble_barrera.png> <./Graficas/captura_t_0.0_4_deltas.png> <./Graficas/captura_t_50.0_4_deltas.png> <./Graficas/captura_t_100.0_4_deltas.png> <./Graficas/captura_t_125.0_4_deltas.png>]
+<Graficas/captura_cap_t_0.0_libre.png, id=855, 722.7pt x 433.62pt>
+File: Graficas/captura_cap_t_0.0_libre.png Graphic file (type png)
+<use Graficas/captura_cap_t_0.0_libre.png>
+Package pdftex.def Info: Graficas/captura_cap_t_0.0_libre.png  used on input line 390.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_cap_t_100.0_libre.png, id=856, 722.7pt x 433.62pt>
+File: Graficas/captura_cap_t_100.0_libre.png Graphic file (type png)
+<use Graficas/captura_cap_t_100.0_libre.png>
+Package pdftex.def Info: Graficas/captura_cap_t_100.0_libre.png  used on input line 396.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_cap_t_120.0_libre.png, id=857, 722.7pt x 433.62pt>
+File: Graficas/captura_cap_t_120.0_libre.png Graphic file (type png)
+<use Graficas/captura_cap_t_120.0_libre.png>
+Package pdftex.def Info: Graficas/captura_cap_t_120.0_libre.png  used on input line 404.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_cap_t_150.0_libre.png, id=858, 722.7pt x 433.62pt>
+File: Graficas/captura_cap_t_150.0_libre.png Graphic file (type png)
+<use Graficas/captura_cap_t_150.0_libre.png>
+Package pdftex.def Info: Graficas/captura_cap_t_150.0_libre.png  used on input line 410.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_cap_t_0.0_barrera.png, id=859, 722.7pt x 433.62pt>
+File: Graficas/captura_cap_t_0.0_barrera.png Graphic file (type png)
+<use Graficas/captura_cap_t_0.0_barrera.png>
+Package pdftex.def Info: Graficas/captura_cap_t_0.0_barrera.png  used on input line 423.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_cap_t_50.0_barrera.png, id=860, 722.7pt x 433.62pt>
+File: Graficas/captura_cap_t_50.0_barrera.png Graphic file (type png)
+<use Graficas/captura_cap_t_50.0_barrera.png>
+Package pdftex.def Info: Graficas/captura_cap_t_50.0_barrera.png  used on input line 429.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_cap_t_100.0_barrera.png, id=861, 722.7pt x 433.62pt>
+File: Graficas/captura_cap_t_100.0_barrera.png Graphic file (type png)
+<use Graficas/captura_cap_t_100.0_barrera.png>
+Package pdftex.def Info: Graficas/captura_cap_t_100.0_barrera.png  used on input line 437.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+<Graficas/captura_cap_t_200.0_barrera.png, id=862, 722.7pt x 433.62pt>
+File: Graficas/captura_cap_t_200.0_barrera.png Graphic file (type png)
+<use Graficas/captura_cap_t_200.0_barrera.png>
+Package pdftex.def Info: Graficas/captura_cap_t_200.0_barrera.png  used on input line 443.
+(pdftex.def)             Requested size: 223.07211pt x 133.84517pt.
+) (secciones/21_conclusiones.tex [56 <./Graficas/captura_cap_t_0.0_libre.png> <./Graficas/captura_cap_t_100.0_libre.png> <./Graficas/captura_cap_t_120.0_libre.png> <./Graficas/captura_cap_t_150.0_libre.png> <./Graficas/captura_cap_t_0.0_barrera.png> <./Graficas/captura_cap_t_50.0_barrera.png> <./Graficas/captura_cap_t_100.0_barrera.png> <./Graficas/captura_cap_t_200.0_barrera.png>]
+Cap\'{\i }tulo 5.
 
-] [40] [41
+Underfull \hbox (badness 10000) in paragraph at lines 5--6
 
-] [42]
+ []
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 7--59
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--59
+
+ []
+
+(secciones/22_conclusions.tex [57
+
+]) [58
+
+]
+Overfull \hbox (18.96922pt too wide) in paragraph at lines 67--67
+\T1/ppl/m/n/12 (-20) Cam-brid-ge, Uni-ted King-dom: Cam-brid-ge Uni-ver-sity Press, 2018. \T1/ppl/m/sc/12 (-20) isbn\T1/ppl/m/n/12 (-20) : 9781107189638. 
+ []
+
+[59
+
+] (secciones/31_anexos.tex [60] [61
+
+]
 Ap\'{e}ndice A.
-[43
+[62
 
-]
+] [63] [64] (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 97.
+ (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
+File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `pcr' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+Overfull \hbox (40.81773pt too wide) detected at line 111
+\OML/zplm/m/it/12 k\OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/zplm/m/n/12 ) = \OMS/zplm/m/n/12 ^^@\OML/zplm/m/it/12 i [] []e[]e[] \OT1/zplm/m/n/12 = \OMS/zplm/m/n/12 ^^@\OML/zplm/m/it/12 i [] \OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/zplm/m/n/12 ) = [] 	(\OML/zplm/m/it/12 x\OT1/zplm/m/n/12 )
+ []
+
+[65]
 Ap\'{e}ndice B.
-[44
-
-]
-Ap\'{e}ndice C.
-) [45
+) [66
 
 ] (main.aux
 LaTeX Info: Redefining \sptext on input line 12.
@@ -1343,23 +1681,23 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: DA73076171865E5612632F978A767DAC;7257.
+(rerunfilecheck)             Checksum: 949B3683C2810C13FC93D4DF00FAEEE5;8197.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 44445 strings out of 467871
- 986738 string characters out of 5418376
- 1921303 words of memory out of 5000000
- 72088 multiletter control sequences out of 15000+600000
- 690796 words of font info for 340 fonts, out of 8000000 for 9000
+ 55579 strings out of 467871
+ 1201640 string characters out of 5418376
+ 2873557 words of memory out of 5000000
+ 82987 multiletter control sequences out of 15000+600000
+ 700921 words of font info for 413 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,23n,111p,1029b,2431s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmr.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmri.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplb8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplr8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on main.pdf (57 pages, 877881 bytes).
+ 108i,23n,111p,1029b,8790s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmr.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmri.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplb8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplbi8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplr8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplri8a.pfb>
+Output written on main.pdf (77 pages, 5509943 bytes).
 PDF statistics:
- 736 PDF objects out of 1000 (max. 8388607)
- 209 named destinations out of 1000 (max. 500000)
- 72083 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 1107 PDF objects out of 1200 (max. 8388607)
+ 311 named destinations out of 1000 (max. 500000)
+ 83626 words of extra memory for PDF output out of 89155 (max. 10000000)
 

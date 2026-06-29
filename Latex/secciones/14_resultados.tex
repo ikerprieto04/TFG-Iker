@@ -2,7 +2,7 @@
 
 \chapter{Resultados y aplicaciones}\label{cap:resultados}
 \section{Aplicación al paquete libre}
-En la sección 2.4. hemos estudiado distintas propiedades del paquete libre gaussiano que pueden ser simuladas para comprobar si nuestro algoritmo computacional es correcto y se ajusta a las expresiones teóricas de dicha sección.\\
+En la sección \ref{sec:paquetesdeonda} hemos estudiado distintas propiedades del paquete libre gaussiano que pueden ser simuladas para comprobar si nuestro algoritmo computacional es correcto y se ajusta a las expresiones teóricas de dicha sección.\\
 A lo largo de este capítulo de resultados es importante destacar que hay que tener cuidado con los límites del mallado. Esto es debido a que el paquete cuando llega a los límites de la malla de simulación el paquete choca con las paredes y provoca inestabilidades en la simulación. Estas inestabilidades se deben a las condiciones de Dirichlet, que anulan la función de onda en los límites $x=L$ y $x=-L$.
 \subsubsection{Conservación de la energía}
 Los valores de los parámetros de la simulación son: $N_x=1001$; $L=100$; $\Delta x=0,2$; $N_t=10000$; $\Delta t=0,01$; $dframe=20$.\\
@@ -12,7 +12,7 @@ Los valores de los parámetros del paquete gaussiano son: $x_0=-30$; $k_0=1,5$; 
     \includegraphics[width=0.8\textwidth]{4_conservacion_energia_1.png}
     \caption{Representación gráfica de la energía respecto al tiempo para $L=100$}
 \end{figure}
-En un principio la energía debería de mantenerse constante, pero vemos que no es así. Esto sugiere un factor que tendremos que tener en cuenta en las siguientes simulaciones. El paquete ha llegado al límite de la malla y al imponer condiciones de Dirichlet se destruye la energía, lo que provoca que la energía deje de ser constante a partir de $t\approx 55$ s.\\
+En un principio la energía debería de mantenerse constante, pero vemos que no es así. Esto sugiere un factor que tendremos que tener en cuenta en las siguientes simulaciones. El paquete ha llegado al límite de la malla y al imponer condiciones de Dirichlet se destruye la energía, lo que provoca que deje de ser constante a partir de $t\approx 55$ s.\\
 Este problema se soluciona de dos posibles maneras: incrementando $k_0$ o incrementando $L$.\\
 Ahora $L=200$ (entonces $\Delta x=0,4$) obteniendo la siguiente gráfica:
 \begin{figure}[H]
@@ -20,7 +20,8 @@ Ahora $L=200$ (entonces $\Delta x=0,4$) obteniendo la siguiente gráfica:
     \includegraphics[width=0.8\textwidth]{4_conservacion_energia_2.png}
     \caption{Representación gráfica de la energía respecto al tiempo para $L=200$}
 \end{figure}
-Ahora la energía no varía con el tiempo. Podemos comprobar si el valor constante de la energía es el correcto. La expresión del valor esperado de la energía en el espectro continuo hemos visto que es: $\langle E \rangle_{\text{continuo}}= \frac{\hbar^2}{4ma^2} + \frac{\hbar^2 k_0^2}{2m}$, mientras que la expresión del valor esperado de la energía en el espectro discreto es: $\langle E \rangle_{\text{discreto}}= \frac{1}{\Delta x^2} \left[ 1 - \cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right]$
+Ahora la energía no varía con el tiempo. Podemos comprobar si el valor constante de la energía es el correcto. La expresión del valor esperado de la energía en el espectro continuo hemos visto que es \ref{eq:valesp_energia_continua}, mientras que la expresión del valor esperado de la energía en el espectro discreto viene dada por \ref{eq:valesp_energia_discreta}.
+\\
 Sustituyendo valores obtenemos: $\langle E \rangle_{\text{continuo}}=1,1875$, $\langle E \rangle_{\text{discreto}}=1,142978$. El valor promedio de $\langle E \rangle$ en la simulación es $\langle E \rangle_{\text{sim}}=1,142979$. Es decir, la formulación teórica de $\langle E \rangle_{\text{discreto}}$ coincide con el resultado de la simulación.
 
 \subsubsection{Conservación de la norma}
@@ -30,8 +31,7 @@ Las siguientes simulaciones se realizarán con los siguientes parámetros al ser
     \includegraphics[width=0.8\textwidth]{4_conservacion_norma.png}
     \caption{Representación gráfica de la norma respecto al tiempo.}
 \end{figure}
-Como vemos la norma es igual a 1, lo que indica que la simulación es estable.
-
+Como vemos la norma es igual a $1\pm 10^{-12}$, lo que indica que la simulación es estable.
 \subsubsection{Teorema de Ehrenfest}
 
 \begin{figure}[H]
@@ -48,7 +48,7 @@ Tanto $ \langle x \rangle_{\text{teo}}$ como $ \langle x \rangle_{\text{sim}}$ e
 \end{figure}
 
 El error absoluto de los valores esperados teóricos y simulado de la posición tiene una tendencia lineal.\\
-Sabemos que $v_{g,\text{teo}}=\hbar k=k$, mientras que $\langle v_g \rangle_{\text{sim}}$ viene dada por \ref{eq:velogrupovalesp}. Sustituyendo los valores: $v_{g,\text{teo}}=1,5$; $\langle v_g \rangle \approx 1,3975$.
+Sabemos que $v_{g,\text{teo}}=k$, mientras que $\langle v_g \rangle_{\text{sim}}$ viene dada por \ref{eq:velogrupovalesp}. Sustituyendo los valores: $v_{g,\text{teo}}=1,5$; $\langle v_g \rangle \approx 1,3975$.
 Esta diferencia provoca que el paquete viaje más lento que el teórico. La pendiente de la gráfica será:
 $$v_{g,\text{teo}} - \langle v_g \rangle_{\text{sim}}=0,1025$$
 
@@ -60,8 +60,7 @@ Teniendo en cuenta que $\Delta x = \frac{\sigma_0}{\sqrt{2}}$, podemos represent
     \includegraphics[width=0.8\textwidth]{4_anchura.png}
     \caption{Representación gráfica de $ \sigma$  frente a $t$.}
 \end{figure}
-
-
+La pendiente de la simulación numérica es inferior a la del espectro continuo. Esto se debe a la dispersión numérica de la velocidad de grupo. Sustituyendo en \ref{eq:dispersion_continuo} obtenemos: $C_{\text{continuo}}=1$. Haciendo lo mismo en \ref{eq:dispersion_discreto}: $C_{\text{discreto}}=C_{\text{discreto}} =\cos(k\Delta x)=\cos(1,5\cdot 0,4)\approx 0,825$. Por lo tanto, el paquete de ondas simulado se ensancha a una velocidad menor que el teórico.
 \subsubsection{Altura}
 \begin{figure}[H]
     \centering
@@ -69,19 +68,382 @@ Teniendo en cuenta que $\Delta x = \frac{\sigma_0}{\sqrt{2}}$, podemos represent
     \caption{Representación gráfica de $|\Psi|^2$  frente a $t$.}
 \end{figure}
 
-Vemos que tanto los valores teóricos como los experimentales siguen una curva 
+Vemos que tanto los valores experimentales del valor máximo de la densidad de probabilidad en $<x>$ siguen una curva que decae con el tiempo, lo que concuerda con los teóricos. La razón de la discrepancia entre estos valores es la misma que la del apartado anterior, es decir, $\sigma_{\text{sim}}<\sigma_{\text{teo}}$.
 
 
 \subsubsection{Principio de incertidumbre}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.8\textwidth]{4_principio_incertidumbree.png}
+    \includegraphics[width=0.8\textwidth]{4_principio_incertidumbre_2.png}
     \caption{Representación gráfica de $\Delta x \Delta p$ frente a $t$.}
 \end{figure}
-La gráfica muestra una dependencia lineal prácticamente perfecta del producto de incertidumbres respecto al tiempo. 
+A tiempos elevados $\sqrt{1+t^2}\simeq t$, de ahí esa dependencia lineal prácticamente perfecta del producto de incertidumbres respecto al tiempo. Es fácil comprobar que $\Delta x \Delta p \geq \frac{1}{2}$. Hemos demostrado que $\Delta p$ es constante, por lo que solo depende de $\Delta x$
 
 
 
-\section{Aplicación a potenciales}
+\section{Aplicación a potenciales} \label{sec:aplicacion_potenciales}
+
+En esta sección hallaremos los coeficientes de reflexión ($R$) y de transmisión ($T$) computacionalmente y compararemos los resultados obtenidos con los teóricos que se desarrollaron en la sección \ref{sec:esit}. La forma de operar será ir 'barriendo' distintos $k$ e integrar la función de onda como en \ref{eq:coef_r} y \ref{eq:coef_t}. Al ir calculando para distintos $k$ es lo mismo que calcular dichos coeficientes para distintas energías. De forma que obtendremos gráficas donde representaremos dichos coeficientes frente a $E$. Asimismo podremos comprobar si se cumple la igualdad $R+T=1$.\\
+Tomaremos 100 valores de $k$ para parecerse lo máximo posible a una línea continua. Estos valores están equiespaciados, empezando por $k=0,5\implies E=0,125$ y finalizando por $k=3\implies E=4,5$. También se analizará el tiempo $t_{sim}$ que ha tardado el código en realizar la simulación 
+\subsubsection{Potencial escalón} \label{sec:escalon}
+Los parámetros de la simulación son los siguientes. Para el paquete gaussiano: $x_0=-30$; $\sigma=10$. Para la simulación: $N_x=2001$; $L=100$; $\Delta x=0,1$; $\eta=2$; $\Delta t=0,01$; $x_{izq}=-1$; $x_{der}=1$. El tiempo que ha tardado ha sido: $t_{sim}=35$ s.
+\\
+La altura del escalón será $V_0=1$ para simplificar cálculos.\\
+Primero comprobaremos que se cumple la relación de $R+T=1$:
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_sumaRT_escalon.png}
+    \caption{Representación gráfica de $R+T$ frente a $E$ para el potencial escalón.}
+\end{figure}
+Vemos que el valor es mínimo en $E=V_0$.\\
+Ahora compararemos como varía los valores de $T$ teóricos y los experimentales para distintas energías:
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_escalon_1.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para el potencial escalón.}
+\end{figure}
+La principal discrepancia vuelve a ocurrir en $E=V_0$, donde $T_{teo}$ aumenta drásticamente mientras que $T_{sim}$ tiene un comportamiento más suave. Para energías altas ambas curvas se estabilizan y $T\to 1$.
+\\
+Ahora modificaremos los parámetros: $x_0=-120$; $\sigma=40$; $N_x=5001$; $L=250$; $\Delta x=0,1$; $\eta=2$; $\Delta t=0,01$; $x_{izq}=-1$; $x_{der}=1$; $t_{sim}=251$ s. Hemos incrementado la anchura del paquete para que se parezca más a una onda libre, de forma que hemos tenido que alejarlo y también hemos tenido que incrementar las fronteras pero manteniendo el interespaciado $\Delta x$. Por ello, el tiempo que ha tardado en ejecutarse el código también ha sido mayor, pero obteniendo mejores resultados.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_escalon_3.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para el potencial escalón (2)}
+\end{figure}
+
+\subsubsection{Escalón de bajada}
+Los parámetros de la simulación son: $x_0=-30$; $\sigma=10$; $N_x=5001$; $L=250$; $\Delta x=0,1$; $\eta=2$; $\Delta t=0,01$; $x_{izq}=-1$; $x_{der}=1$; $t_{sim}=163$ s.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_sumaRT_bajada_2.png}
+    \caption{Representación gráfica de $R+T$ frente a $E$ para el escalón de bajada.}
+\end{figure}
+La suma de los coeficientes crece a medida que lo hace $E$.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_bajada_2.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para el escalón de bajada.}
+\end{figure}
+La curva de datos simulados solapa casi a la perfección a la teórica.
+
+\subsubsection{Barrera de potencial}
+Ahora tendremos una barrera de altura $V_0=1$. La barrera estará situada en $0<x<a$, donde $a$ es la anchura.
+\\Para esta simulación $a=2$; $x_0=-120$; $\sigma=40$; $N_x=5001$; $L=250$; $\Delta x=0,1$; $\eta=2$; $\Delta t=0,01$; $x_{izq}=-1$; $x_{der}=3$; $t_{sim}=270$ s.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_sumaRT_barrera_2.png}
+    \caption{Representación gráfica de $R+T$ frente a $E$ para la barrera de potencial.}
+\end{figure}
+La suma de los coeficientes tiene una precisión del orden de $1\pm 10^{-5}$.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_barrera_2.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para la barrera de potencial.}
+    \label{fig:barrera}
+\end{figure}
+Tanto la curva teórica como la curva de simulación son prácticamente iguales. Se ve que las resonancias coinciden en la región $E>V_0$ y la existencia de efecto túnel en $E<V_0$.
+
+\subsubsection{Pozo de potencial}
+El pozo estará situado en $-a<x<a$, donde $a$ es la anchura desde el origen. Es un potencial simétrico y realmente el pozo tendrá una anchura $2a$.
+\\Para esta simulación $a=2$; $x_0=-120$; $\sigma=40$; $N_x=5001$; $L=250$; $\Delta x=0,1$; $\eta=2$; $\Delta t=0,01$; $x_{izq}=-3$; $x_{der}=3$; $t_{sim}=239$ s.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_sumaRT_pozo_2.png}
+    \caption{Representación gráfica de $R+T$ frente a $E$ para el pozo de potencial.}
+\end{figure}
+La suma es prácticamente igual a 1.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_pozo_2.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para el pozo de potencial.}
+\end{figure}
+
+La simulación con $x_0=-30$; $\sigma=10$; $N_x=2001$; $L=100$ mostraba peores resultados. La curva de simulación no llegaba a $T=1$ en la primera resonancia.
+Pero incrementando los valores como en la simulación del escalón se obtienen muy buenos resultados.
+
+\subsubsection{Delta}
+Para el caso de la delta no existe ya que el infinito no está definido computacionalmente. Lo más razonable es dividir un coeficiente $\alpha$ entre $\Delta x$ obteniendo un valor del potencial muy alto en el punto en el que se encuentre, en nuestro caso estará centrada en el origen.\\
+Para esta simulación $\alpha=3$; $x_0=-30$; $\sigma=10$; $N_x=2001$; $L=100$; $\Delta x=0,1$; $\eta=2,5$; $\Delta t=0,01$; $x_{izq}=-1$; $x_{der}=1$, $\alpha/\Delta x=30$
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_sumaRT_delta.png}
+    \caption{Representación gráfica de $R+T$ frente a $E$ para la delta repulsiva.}
+\end{figure}
+La suma es prácticamente igual a 1.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_delta.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para la delta repulsiva.}
+\end{figure}
+Ambas curvas se asemejan bastante sin necesidad de incrementar los valores de los parámetros como en los casos anteriores.\\
+Para el caso de la delta atractiva es análogo al caso de la delta repulsiva.
+
+\subsubsection{Doble barrera}
+Para esta simulación $a=2$; $x_0=-120$; $\sigma=40$; $N_x=10001$; $L=500$; $\Delta x=0,1$; $\eta=4$; $\Delta t=0,01$; $x_{izq}=-1$; $x_{der}=7$; $t_{sim}=960$ s. Al tratarse de una doble barrera necesitamos que atraviese por completo ambas se deben incrementar los valores de los parámetros
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_sumaRT_doblebarrera_3.png}
+    \caption{Representación gráfica de $R+T$ frente a $E$ para la doble barrera.}
+\end{figure}
+La suma es exactamente igual a la unidad, excepto en $E\approx 0,4$, donde disminuye y luego vuelve a hacerse 1.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_doblebarrera_3.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para la doble barrera.}
+\end{figure}
+Si nos damos cuenta en las dos primeras resonancias las curvas de simulación son muy picudas. Esto se debe a la cavidad entre las dos barreras que provoca que una parte de la función de onda se encuentre confinada.
+
+\subsubsection{Doble delta}
+Para esta simulación $\alpha=3$; $x_0=-120$; $\sigma=40$; $N_x=10001$; $L=500$; $\Delta x=0,1$; $\eta=4$; $\Delta t=0,01$; $x_{izq}=-1$; $x_{der}=5$; $t_{sim}=883$ s.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_sumaRT_dobledelta_2.png}
+    \caption{Representación gráfica de $R+T$ frente a $E$ para la doble delta.}
+\end{figure}
+La suma es aproximadamente igual a la unidad.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_dobledelta_2.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para la doble delta.}
+\end{figure}
+Los dos picos de resonancia son claramente visibles. El primero no llega a $T=1$. La razón es idéntica a la del apartado anterior.
+
+\subsubsection{N deltas}
+Para esta simulación $\alpha=3$; $x_0=-120$; $\sigma=40$; $N_x=10001$; $L=500$; $\Delta x=0,1$; $\eta=4$; $\Delta t=0,01$; $x_{izq}=-1$; $x_{der}=7$.\\
+El número de deltas es $N=4$. Se ha incrementado el número de $k$ calculados de 100 a 300 para que la gráfica se viese más continua. En este caso $t_{sim}=2568$ s.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_sumaRT_4deltas.png}
+    \caption{Representación gráfica de $R+T$ frente a $E$ para 4-delta.}
+\end{figure}
+La suma es aproximadamente igual a la unidad excepto en la primera zona de resonancia.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_4deltas_2.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para 4-delta.}
+\end{figure}
+Cada zona de resonancia (donde hay un triplete de resonancias) coincide con los valores teóricos pero no llegan a la misma altura. El efecto de las 3 cavidades que se encuentran entre las 4 deltas es más visible que en el caso de la doble delta.
+
+\subsubsection{WKB}
+A continuación se mostrará la comparación entre las barreras rectangular y suave mediante el algoritmo Crank Nicolson y las expresiones teóricas halladas utilizando el método WKB de la sección \ref{sec:wkb}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{T3_WKB.png}
+    \caption{Representación gráfica de $T$ frente a $E$ mediante simulación (línea continua) y método WKB (línea discontinua) para la barrera rectangular y la barrera suave.}
+\end{figure}
+En la aproximación WKB se asume que $E\ge V_0$ entonces $T=1$, que es exactamente lo que se impone en el código. Este es un problema del método WKB en los puntos de retorno, donde $p|(x)|\to 0$.
+
+\subsubsection{CAP}
+Ahora no tenemos que asegurarnos de que el paquete no llegue a las fronteras del mallado. Nos interesa que llegue y comprobar si el paquete es absorbido por el potencial complejo porque esta es la función principal del CAP. Los coeficientes de reflexión y transmisión no deberían de verse modificados por el potencial complejo.\\
+Vamos a simular la misma barrera que la de \ref{fig:barrera} ($a=2$; $x_0=-120$; $\sigma=40$; $N_x=5001$; $L=250$; $\Delta x=0,1$; $\eta=4$; $\Delta t=0,01$; $x_{izq}=-199$; $x_{der}=3$; $t_{sim}=549$ s.) con un CAP cuya expresión es \ref{eq:cap} ($\eta=0,001;\ x_W=200;\ m=2$).
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{4_T_CAP_barrera.png}
+    \caption{Representación gráfica de $T$ frente a $E$ para barrera y CAP.}
+\end{figure}
+
+
+
+\section{Animaciones}
+En esta sección se mostrará como evoluciona el paquete gaussiano a lo largo del tiempo. Para los distintos potenciales se mostrarán $|\Psi(x,t)|^2$, Re($\Psi(x,t)$) y Im($\Psi(x,t)$) en función de $t$. También se podrá ver como cambian la norma y la energía. El código genera un archivo tipo GIF, pero se pueden obtener gráficas para distintos valores temporales.\\
+Los valores de los parámetros del paquete gaussiano son: $x_0=-60$; $k_0=1,5$; $\sigma=10$; $N_x=4001$; $L=200$; $\Delta x=0,1$; $N_t=20000$; $\Delta t=0,01$; $dframe=20$
+
+\subsubsection{Barrera}
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_0.0_barrera.png}
+        %\caption{$t=0$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_50.0_barrera.png}
+        %\caption{$t=100$ s}
+    \end{subfigure}
+
+    %\vspace{0.3cm}
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_100.0_barrera.png}
+        %\caption{$t=120$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_150.0_barrera.png}
+        %\caption{$t=150$ s}
+    \end{subfigure}
+
+    \caption{Evolución temporal del paquete ($k_0=1$) con barrera ($V_0=0,5,\ a=50$) a $t=0$ s, $t=50$ s, $t=100$ s y $t=150$ s}
+\end{figure}
+\subsubsection{Pozo}
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_0.0_pozo.png}
+        %\caption{$t=0$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_50.0_pozo.png}
+        %\caption{$t=100$ s}
+    \end{subfigure}
+
+    %\vspace{0.3cm}
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_75.0_pozo.png}
+        %\caption{$t=120$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_100.0_pozo.png}
+        %\caption{$t=150$ s}
+    \end{subfigure}
+
+    \caption{Evolución temporal del paquete ($k_0=1,5$) con pozo ($V_0=1,\ a=20$) a $t=0$ s, $t=50$ s, $t=75$ s y $t=100$ s}
+\end{figure}
+
+\newpage
+\subsubsection{Doble barrera}
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_0.0_doble_barrera.png}
+        %\caption{$t=0$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_50.0_doble_barrera.png}
+        %\caption{$t=100$ s}
+    \end{subfigure}
+
+    %\vspace{0.3cm}
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_75.0_doble_barrera.png}
+        %\caption{$t=120$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_100.0_doble_barrera.png}
+        %\caption{$t=150$ s}
+    \end{subfigure}
+
+    \caption{Evolución temporal del paquete con doble barrera ($V_0=1,\ a=20$) a $t=0$ s, $t=50$ s, $t=75$ s y $t=100$ s}
+\end{figure}
+\subsubsection{4 deltas}
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_0.0_4_deltas.png}
+        %\caption{$t=0$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_50.0_4_deltas.png}
+        %\caption{$t=100$ s}
+    \end{subfigure}
+
+    %\vspace{0.3cm}
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_100.0_4_deltas.png}
+        %\caption{$t=120$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_t_125.0_4_deltas.png}
+        %\caption{$t=150$ s}
+    \end{subfigure}
+
+    \caption{Evolución temporal del paquete con 4 deltas ($\alpha=3,\ a=20$) a $t=0$ s, $t=50$ s, $t=100$ s y $t=125$ s}
+\end{figure}
+\newpage
+\subsubsection{CAP}
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_cap_t_0.0_libre.png}
+        %\caption{$t=0$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_cap_t_100.0_libre.png}
+        %\caption{$t=100$ s}
+    \end{subfigure}
+
+    %\vspace{0.3cm}
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_cap_t_120.0_libre.png}
+        %\caption{$t=120$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_cap_t_150.0_libre.png}
+        %\caption{$t=150$ s}
+    \end{subfigure}
+
+    \caption{Evolución temporal del paquete con CAP ($\eta=0,001,\ x_W=100,\ m=2$) a $t=0$ s, $t=100$ s, $t=120$ s y $t=150$ s}
+\end{figure}
+
+\subsubsection{Barrera con CAP}
+\begin{figure}[htbp]
+    \centering
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_cap_t_0.0_barrera.png}
+        %\caption{$t=0$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_cap_t_50.0_barrera.png}
+        %\caption{$t=100$ s}
+    \end{subfigure}
+
+    %\vspace{0.3cm}
+
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_cap_t_100.0_barrera.png}
+        %\caption{$t=120$ s}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{captura_cap_t_200.0_barrera.png}
+        %\caption{$t=150$ s}
+    \end{subfigure}
+
+    \caption{Evolución temporal del paquete con barrera ($V_0=1$, $a=20$) y CAP ($\eta=0,001,\ x_W=100,\ m=2$) a $t=0$ s, $t=50$ s, $t=100$ s y $t=200$ s}
+\end{figure}
 

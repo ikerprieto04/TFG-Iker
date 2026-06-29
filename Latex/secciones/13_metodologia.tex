@@ -38,7 +38,7 @@ La forma más general de escribir el Hamiltoniano es:
 \end{align}
 
 
-\subsection{Discretización de $H$ y de $\Psi$}
+\subsection{Discretización de $H$ y de $\Psi$} \label{sec:discretizacion}
 
 Para resolver la ESDT mediante diferencias finitas, se debe transformar el dominio continuo en uno discreto para poder resolver el problema computacionalmente.
 
@@ -230,11 +230,30 @@ Dado que $|\xi|\leq1$ los errores numéricos no pueden crecer de forma exponenci
 
 Esto confirma que el método es estable independientemente del tamaño de los pasos de espacio o de tiempo que se elijan.
 
+\subsection{Algoritmo de Thomas}
+Para optimizar el rendimiento del algoritmo uno de los mejores métodos para resolver sistemas de ecuaciones lineales tridiagonales es el método de Thomas.\\
+A partir de \ref{eq:37} podemos escribir dicho sistema de la siguiente manera:
+\begin{equation}
+    a_j \Psi_{j-1} + d_j \Psi_j + c_j \Psi_{j+1} = b_j
+\end{equation}
+donde $a_j$ son los elementos de la diagonal inferior, $d_j$ son los elementos de la diagonal principal, $c_j$ son los elementos de la diagonal superior y $b_j$ son los elementos del vector independiente. En la primera fila $a_1 = 0$ y en la última $c_N = 0$ debido a las condiciones de frontera de Dirichlet.\\
+Definimos dos vectores $P$ y $Q$. Primero se parte de un 'barrido hacia delante' desde $j=1$:
+$$P_1=\frac{c_1}{d_1}, \quad Q_1=\frac{b_1}{d_1}$$
+Para el resto de las filas del sistema (desde $j=2$ hasta $j=N$) se calculan el resto de vectores con las siguientes fórmulas:
+$$P_j=\frac{c_j}{d_j-a_jP_{j-1}},\qquad Q_j=\frac{b_j-a_jQ_{j-1}}{d_j-a_jP_{j-1}}$$
+Al terminar esta parte el sistema original tiene una estructura triangular superior. La última componente de la función de onda es el último $Q$, es decir:
+$$\Psi_N=Q_N$$
+Ahora se realiza 'sustitución hacia atrás' desde $j=N-1$ hasta $j=1$ mediante la siguiente relación:
+$$\Psi_j=Q_j-P_j\Psi_{j+1}$$
+De esta manera obtenemos todos los elementos del vector $\Psi$.
+
+
 \subsection{Selección de $\Delta x$ y $\Delta t$}
 A pesar de que se ha demostrado en el apartado \ref{sec:estabilidad} que el método de Crank-Nicolson es incondicionalmente estable, no podemos elegir arbitrariamente los valores de $\Delta x$ y $\Delta t$. En método explícitos para ecuaciones de tipo parabólico (como la ESDT), el análisis de Von Neumann impone una restricción conocida como la condición de escala parabólica:
 \begin{equation*}
     \Delta t \leq (\Delta x)^2
 \end{equation*}
+La relación anterior minimiza la dispersión numérica e incrementa la precisión del algoritmo.
 
 \subsection{Relación entre parámetros}
 Existen relaciones entre los distintos parámetros de la simulación que son útiles a la hora de elaborar el código de programación.\\
@@ -265,6 +284,40 @@ Despejando $t_{\text{choque}}$:
     t_{\text{choque}}\approx \frac{L - x_0}{v_g}
 \end{equation}
 A partir de este tiempo el paquete gaussiano se destruirá y ocurrirán inestabilidades.
+
+\subsection{Otros aspectos}
+En la sección \ref{sec:aplicacion_potenciales} analizaremos los coeficientes $R$ y $T$ para distintas energías. Tendremos que elegir distintos $N_t$ para que el bucle que calcula los coeficientes termine correctamente.\\
+Sabemos que $v_g=k$. Si el paquete parte de $x_0$ siendo $x_0<0$ y el origen del potencial que vayamos a estudiar está en $x=0$ entonces el centro del paquete recorrerá una distancia $|x_0|$. Entonces el tiempo hasta que llegue es:
+$$t=\frac{|x_0|}{v_g}=\frac{|x_0|}{k}$$
+Entonces el número de pasos temporales hasta llegar serán:
+$$N_t=\frac{|x_0|}{k\ \Delta t}$$
+Pero queremos evaluar los coeficientes después del choque con el potencial, entonces tendremos que multiplicar la expresión anterior por un factor (que llamaremos $\eta$) para asegurar que el paquete cuando choque una parte rebote y otra se transmita. Este factor será $\eta>1$.\\
+\begin{equation}
+    N_t=\eta \frac{|x_0|}{k\ \Delta t}
+\end{equation}
+Por ejemplo si $\eta=2$ entonces el paquete recorrerá $|x_0|$ y el reflejado volverá exactamente a $|x_0|$. La elección de este parámetro es importante para que los resultados sean correctos. Una manera fácil de comprobar esto es si se cumple la igualdad $R+T=1$
+\\
+También es importante elegir el recinto de integración. Integrar exactamente en los puntos definidos del potencial puede provocar inestabilidades ya que son los puntos donde el paquete está colisionando. $R$ y $T$ se calculan en regiones donde $V=0$, entonces debemos integrar a partir de un espacio superior a los puntos que definen el potencial porque en esas regiones el paquete se comportará como uno libre
+\\
+Para asegurarnos de que el paquete no llega a las fronteras del mallado, imponemos la condición de que $|L|>x_0\pm 5\sigma$.
+\\
+La integración de las distintas variables se realizará mediante la función \textit{scipy.integrate.simpson}, que utiliza el método de Simpson para el cálculo numérico de integrales.
+
+\section{Plataforma de trabajo}
+\subsection{\textit{Hardware}}
+Las especificaciones del equipo informático utilizado son: CPU Intel Core i7-11800H (8 núcleos, frecuencia base de 2,30 GHz y frecuencia máxima de 4,60 GHz) y memoria RAM de 16 GB.
+
+\subsection{\textit{Software}}
+Las herramientas con sus versiones son:
+\begin{itemize}
+    \item Visual Studio Code (1.126). Empleado para la escritura de código y su ejecución.
+    \item Python (3.13.12). Lenguaje de programación de alto nivel usado por su sintaxis fácil de entender y su cálculo numérico.
+    \item Numpy (2.4.2). Librería utilizada para el almacenamiento de matrices y vectores.
+    \item Scipy (1.17.1). Manejo de álgebra lineal en el algoritmo Crank Nicolson.
+    \item Matplotlib (3.10.8). Generación de gráficos y animaciones.
+\end{itemize}
+
+
 \section{Verificación del algoritmo}
 \subsection{Hermiticidad de $H$}
 Al ser un Hamiltoniano real y simétrico, también es hermítico ($H^{\dagger}=H$). Se puede hallar la norma de la diferencia relativa entre la matriz $H$ y su traspuesta $H^{T}$ y ver que es un número muy pequeño.
@@ -276,7 +329,7 @@ Una manera de validar que el Hamiltoniano que hemos construido es correcto es co
 Las paredes del entorno de simulación se comportan como un pozo infinito, es decir, $\Psi(L)=\Psi(-L)=0$, siendo $L$ el ancho desde el centro en $x=0$. Los autovectores y autovalores (o autoenergías) son:
 $$\Psi_n=\frac{1}{\sqrt{L}}\sin{\left(\frac{n\pi(x+L)}{2L} \right)}\qquad E_n=\frac{n^2\pi^2}{8L^2}$$
 Computacionalmente se puede calcular los autovalores numéricos $E_{num}$ y compararlos con los autovalores teóricos $E_n$. 
-Tal como se ha desarrollado en el apartado 3.1.1. las matrices tridiagonales $H$, $A$ y $B$ se construyen a primer orden, truncando el desarrollo en serie. El error absoluto es
+Tal como se ha desarrollado en la sección \ref{sec:discretizacion}, las matrices tridiagonales $H$, $A$ y $B$ se construyen a primer orden, truncando el desarrollo en serie. El error absoluto es
 $$E=\left|-\frac{\Psi^{(4)}(x)}{12} \right|\Delta x^2=K\Delta x^2$$
 luego el error numérico es de segundo orden ($O(\Delta x^2)$). Tomando logaritmos la ecuación se reescribe como:
 $$\ln{(E)}=2\ln{\Delta x}+\ln{K}=2\ln{\Delta x}+C$$
@@ -323,7 +376,7 @@ Los autovalores para la energía discretizada son
 $$E_{n,\text{discreto}}= \frac{\hbar^2}{m (\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right]$$
 Para $m=\hbar=1$ obtenemos:
 \begin{equation}
-    E_{n,\text{discreto}}= \frac{1}{(\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right]
+    E_{n,\text{discreto}}= \frac{1}{(\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right]=\frac{1}{(\Delta x)^2} \left[ 1 - \cos(k\Delta x) \right]
 \end{equation}
 Por otro lado los autovalores para un pozo infinito de longitud $2L$ son:
 \begin{equation}
@@ -357,21 +410,23 @@ Sustituyendo:
     &= \frac{1}{\Delta x^2} \left[\underbrace{ \int_{-\infty}^{\infty} |\Phi(k)|^2 dk }_{1}- \frac{\sigma_0}{\sqrt{\pi}} \int_{-\infty}^{\infty} e^{-\sigma_0^2 (k - k_0)^2} \cos(k \Delta x) \ dk \right]    
     \end{split}
 \end{equation*}
-La resolución de la integral se detalla en el Anexo.\\
-Finalmente obtenemos:
+La resolución de la integral se detalla en \ref{eqanexo:ediscreta}. Finalmente obtenemos:
 \begin{equation}
-    \langle E \rangle_{\text{discreto}} = \frac{1}{\Delta x^2} \left[ 1 - \cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right] \label{valesp_energia_discreta}
+    \langle E \rangle_{\text{discreto}}=\frac{1}{\Delta x^2} \left[1 -\cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right]     \label{eq:valesp_energia_discreta}
 \end{equation}
 
 \subsubsection{Velocidad de grupo y dispersión}
 
-También se puede hallar la expresión de la velocidad de grupo . Sabiendo que $v_g=\frac{1}{\hbar}\frac{\partial E}{\partial k}$, entonces:
+También se puede hallar la expresión de la velocidad de grupo. Sabiendo que $v_g=\frac{1}{\hbar}\frac{\partial E}{\partial k}$, entonces:
 \begin{equation}
-    v_g = \frac{1}{\Delta x} \sin(k_0 \Delta x) \label{eq:velgrupo}
+    v_{g,\text{continuo}}=\frac{\hbar k}{m}=k
+\end{equation}
+\begin{equation}
+    v_{g,\text{discreto}} = \frac{1}{\Delta x} \sin(k_0 \Delta x) \label{eq:velgrupo}
 \end{equation}
 Su valor esperado se puede hallar por Taylor centrado en $k_0$ truncando a segundo orden:
 $$\langle v_g \rangle \approx v_g(k_0) + \frac{1}{2} v_g''(k_0) \langle (k-k_0)^2 \rangle$$
-donde $\langle (k-k_0)^2 \rangle = \frac{1}{2\sigma^2}$ (demostración en el Anexo). Derivando dos veces y sustituyendo:
+donde $\langle (k-k_0)^2 \rangle = \frac{1}{2\sigma^2}$ (demostración en \ref{eqanexo:kk0}). Derivando dos veces y sustituyendo:
 \begin{equation}
     \langle v_g \rangle \approx v_g(k_0) - \frac{\hbar \Delta x}{4 m \sigma_0^2} \sin(k_0 \Delta x) \label{eq:velogrupovalesp}
 \end{equation}
@@ -382,10 +437,10 @@ También se puede definir la dispersión de la velocidad de grupo:
 \end{equation}
 entonces
 \begin{equation}
-    C_{\text{continuo}}=\frac{\hbar}{m}
+    C_{\text{continuo}}=\frac{\hbar}{m} \label{eq:dispersion_continuo}
 \end{equation}
 \begin{equation}
-    C_{\text{discreto}}=\frac{\hbar}{m}\cos(k\delta x)
+    C_{\text{discreto}}=\frac{\hbar}{m}\cos(k\Delta x) \label{eq:dispersion_discreto}
 \end{equation}
 
 
@@ -395,7 +450,7 @@ entonces
 Hemos visto que el método Crank Nicolson implica resolver un sistema de ecuaciones lineales para cada paso temporal:
 $$A\Psi^{n+1}=B\Psi^{n}$$
 Los métodos directos de resolución para matrices densas generales como la eliminación gaussiana o la descomposición LU implementados en paquetes como \textit{numpy.linalg.solve} provocan que la complejidad algorítmica sea de orden cúbico, $\mathcal{O}(N_x^3)$.\\
-Pero debido a la discretización por diferencias finitas la matriz $A$ posee una estructura tridiagonal. Almacenar esta matriz en un formato disperso (\textit{CSC} si es por columnas o \textit{CSR} si es por filas) reduce el coste de almacenamiento de $N_x^2$ (matriz $N_x \times N_x$) a un orden lineal de $3N_x$ elementos. Computacionalmente, resolver un sistema tridiagonal disperso mediante algoritmos especializados (como el algoritmo de de Thomas o factorizaciones dispersas en \textit{scipy.sparse.linalg.spsolve}) reduce la complejidad algorítmica a un orden lineal, $\mathcal{O}(N_x)$.
+Pero debido a la discretización por diferencias finitas la matriz $A$ posee una estructura tridiagonal. Almacenar esta matriz en un formato disperso (\textit{CSC} si es por columnas o \textit{CSR} si es por filas) reduce el coste de almacenamiento de $N_x^2$ (matriz $N_x \times N_x$) a un orden lineal de $3N_x$ elementos. Computacionalmente, resolver un sistema tridiagonal disperso mediante algoritmos especializados (como el algoritmo de de Thomas o factorizaciones dispersas en \textit{scipy.sparse.linalg.spsolve}) reduce la complejidad algorítmica a un orden lineal $\mathcal{O}(N_x)$.
 
 \begin{figure}[H]
     \centering

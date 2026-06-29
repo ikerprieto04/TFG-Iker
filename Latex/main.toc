@@ -1,62 +1,87 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {chapter}{\numberline {1}Introducción}{1}{chapter.1}%
 \contentsline {chapter}{\numberline {2}Fundamento teórico}{2}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Introducción}{2}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Ecuación de continuidad y corriente de probabilidad}{2}{section.2.2}%
-\contentsline {subsection}{\numberline {2.2.1}Coeficientes de reflexión y transmisión en problemas de dispersión}{3}{subsection.2.2.1}%
-\contentsline {section}{\numberline {2.3}Paquetes de onda}{4}{section.2.3}%
-\contentsline {subsection}{\numberline {2.3.1}Conservación de la energía}{4}{subsection.2.3.1}%
-\contentsline {subsection}{\numberline {2.3.2}Conservación de la norma / Unitaridad}{4}{subsection.2.3.2}%
-\contentsline {subsection}{\numberline {2.3.3}Posición y Teorema de Ehrenfest}{5}{subsection.2.3.3}%
-\contentsline {subsection}{\numberline {2.3.4}Anchura}{5}{subsection.2.3.4}%
-\contentsline {subsection}{\numberline {2.3.5}Altura}{6}{subsection.2.3.5}%
-\contentsline {subsection}{\numberline {2.3.6}Principio de incertidumbre de Heisenberg}{7}{subsection.2.3.6}%
-\contentsline {subsection}{\numberline {2.3.7}Representación en el espacio de momentos}{7}{subsection.2.3.7}%
-\contentsline {section}{\numberline {2.4}Ecuación de Schrödinger independiente del tiempo}{8}{section.2.4}%
+\contentsline {section}{\numberline {2.1}Ecuación de continuidad y corriente de probabilidad}{2}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Coeficientes de reflexión y transmisión en problemas de dispersión}{3}{subsection.2.1.1}%
+\contentsline {section}{\numberline {2.2}Paquetes de onda}{4}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Función de onda en el espacio de momentos}{4}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Conservación de la energía}{5}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Conservación de la norma / Unitaridad}{5}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Posición y Teorema de Ehrenfest}{5}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {2.2.5}Anchura}{6}{subsection.2.2.5}%
+\contentsline {subsection}{\numberline {2.2.6}Altura}{7}{subsection.2.2.6}%
+\contentsline {subsection}{\numberline {2.2.7}Principio de incertidumbre de Heisenberg}{7}{subsection.2.2.7}%
+\contentsline {section}{\numberline {2.3}Ecuación de Schrödinger independiente del tiempo}{8}{section.2.3}%
 \contentsline {subsubsection}{Comportamiento local de la función de onda}{8}{section*.6}%
 \contentsline {subsubsection}{Estados ligados y de dispersión}{9}{section*.7}%
-\contentsline {subsection}{\numberline {2.4.1}Partícula libre}{9}{subsection.2.4.1}%
-\contentsline {subsection}{\numberline {2.4.2}Potencial escalón}{10}{subsection.2.4.2}%
-\contentsline {subsubsection}{Caso $\bm {0<E<V_0}$}{10}{section*.8}%
-\contentsline {subsubsection}{Caso \bm {$E>V_0$}}{11}{section*.9}%
-\contentsline {subsection}{\numberline {2.4.3}Escalón de bajada}{12}{subsection.2.4.3}%
-\contentsline {subsubsection}{Caso \bm {$E>0$}}{12}{section*.10}%
-\contentsline {subsubsection}{Caso \bm {$0>E>-V_0$}}{13}{section*.11}%
-\contentsline {subsection}{\numberline {2.4.4}Barrera de potencial}{14}{subsection.2.4.4}%
-\contentsline {subsubsection}{Caso \bm {$E>V_0$}}{14}{section*.12}%
-\contentsline {subsubsection}{Caso \bm {$E<V_0$}}{15}{section*.13}%
-\contentsline {subsection}{\numberline {2.4.5}Pozo finito}{16}{subsection.2.4.5}%
-\contentsline {subsection}{\numberline {2.4.6}Delta}{17}{subsection.2.4.6}%
-\contentsline {subsubsection}{Caso Delta repulsiva (\bm {$\alpha >0,\ E>0$})}{17}{section*.14}%
-\contentsline {subsubsection}{Caso Delta atractiva (\bm {$\alpha <0,\ E>0$})}{18}{section*.15}%
-\contentsline {subsection}{\numberline {2.4.7}Otros}{18}{subsection.2.4.7}%
-\contentsline {subsubsection}{Doble barrera}{18}{section*.16}%
-\contentsline {subsubsection}{Doble delta}{19}{section*.17}%
-\contentsline {subsubsection}{$N$ deltas}{20}{section*.18}%
-\contentsline {chapter}{\numberline {3}Metodología computacional}{21}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Crank Nicolson}{21}{section.3.1}%
-\contentsline {subsection}{\numberline {3.1.1}Discretización de $H$ y de $\Psi $}{22}{subsection.3.1.1}%
-\contentsline {subsection}{\numberline {3.1.2}Conservación de la norma}{25}{subsection.3.1.2}%
-\contentsline {subsection}{\numberline {3.1.3}Análisis de estabilidad}{25}{subsection.3.1.3}%
-\contentsline {subsection}{\numberline {3.1.4}Selección de $\Delta x$ y $\Delta t$}{26}{subsection.3.1.4}%
-\contentsline {subsection}{\numberline {3.1.5}Relación entre parámetros}{27}{subsection.3.1.5}%
-\contentsline {section}{\numberline {3.2}Verificación del algoritmo}{28}{section.3.2}%
-\contentsline {subsection}{\numberline {3.2.1}Hermiticidad de $H$}{28}{subsection.3.2.1}%
-\contentsline {subsection}{\numberline {3.2.2}Análisis de convergencia}{28}{subsection.3.2.2}%
-\contentsline {subsection}{\numberline {3.2.3}Comparación de autovalores}{29}{subsection.3.2.3}%
-\contentsline {subsubsection}{Velocidad de grupo y dispersión}{31}{section*.19}%
-\contentsline {subsection}{\numberline {3.2.4}Coste computacional}{32}{subsection.3.2.4}%
-\contentsline {chapter}{\numberline {4}Resultados y aplicaciones}{34}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Aplicación al paquete libre}{34}{section.4.1}%
-\contentsline {subsubsection}{Conservación de la energía}{34}{section*.20}%
-\contentsline {subsubsection}{Conservación de la norma}{35}{section*.21}%
-\contentsline {subsubsection}{Teorema de Ehrenfest}{36}{section*.22}%
-\contentsline {subsubsection}{Anchura}{37}{section*.23}%
-\contentsline {subsubsection}{Altura}{38}{section*.24}%
-\contentsline {subsubsection}{Principio de incertidumbre}{38}{section*.25}%
-\contentsline {section}{\numberline {4.2}Aplicación a potenciales}{38}{section.4.2}%
-\contentsline {chapter}{Anexos}{40}{section*.27}%
-\contentsline {chapter}{\numberline {A}Anexo I. Resolución de integrales}{43}{appendix.Alph1}%
-\contentsline {subsubsection}{Transformada de Fourier}{43}{section*.28}%
-\contentsline {chapter}{\numberline {B}Anexo II. Códigos}{44}{appendix.Alph2}%
-\contentsline {chapter}{\numberline {C}Anexo III. Animaciones}{45}{appendix.Alph3}%
+\contentsline {subsection}{\numberline {2.3.1}Partícula libre}{9}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Potencial escalón}{10}{subsection.2.3.2}%
+\contentsline {subsubsection}{Caso $\bm {0<E<V_0}$}{10}{section*.10}%
+\contentsline {subsubsection}{Caso \bm {$E>V_0$}}{11}{section*.11}%
+\contentsline {subsection}{\numberline {2.3.3}Escalón de bajada}{12}{subsection.2.3.3}%
+\contentsline {subsubsection}{Caso \bm {$E>0$}}{12}{section*.13}%
+\contentsline {subsubsection}{Caso \bm {$0>E>-V_0$}}{13}{section*.14}%
+\contentsline {subsection}{\numberline {2.3.4}Barrera de potencial}{14}{subsection.2.3.4}%
+\contentsline {subsubsection}{Caso \bm {$E>V_0$}}{14}{section*.16}%
+\contentsline {subsubsection}{Caso \bm {$E<V_0$}}{15}{section*.17}%
+\contentsline {subsection}{\numberline {2.3.5}Pozo finito}{16}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {2.3.6}Delta}{17}{subsection.2.3.6}%
+\contentsline {subsubsection}{Caso Delta repulsiva (\bm {$\alpha >0,\ E>0$})}{17}{section*.20}%
+\contentsline {subsubsection}{Caso Delta atractiva (\bm {$\alpha <0,\ E>0$})}{18}{section*.21}%
+\contentsline {subsection}{\numberline {2.3.7}Otros}{18}{subsection.2.3.7}%
+\contentsline {subsubsection}{Doble barrera}{18}{section*.22}%
+\contentsline {subsubsection}{Doble delta}{19}{section*.23}%
+\contentsline {subsubsection}{$N$ deltas}{20}{section*.24}%
+\contentsline {subsection}{\numberline {2.3.8}Método WKB}{20}{subsection.2.3.8}%
+\contentsline {subsubsection}{Barrera rectangular}{21}{section*.25}%
+\contentsline {subsubsection}{Barrera suave}{21}{section*.26}%
+\contentsline {subsection}{\numberline {2.3.9}Potenciales absorbentes complejos (CAPs)}{21}{subsection.2.3.9}%
+\contentsline {chapter}{\numberline {3}Metodología computacional}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Crank Nicolson}{23}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Discretización de $H$ y de $\Psi $}{24}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Conservación de la norma}{27}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Análisis de estabilidad}{27}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {3.1.4}Algoritmo de Thomas}{28}{subsection.3.1.4}%
+\contentsline {subsection}{\numberline {3.1.5}Selección de $\Delta x$ y $\Delta t$}{29}{subsection.3.1.5}%
+\contentsline {subsection}{\numberline {3.1.6}Relación entre parámetros}{29}{subsection.3.1.6}%
+\contentsline {subsection}{\numberline {3.1.7}Otros aspectos}{30}{subsection.3.1.7}%
+\contentsline {section}{\numberline {3.2}Plataforma de trabajo}{31}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}\textit {Hardware}}{31}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}\textit {Software}}{31}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Verificación del algoritmo}{32}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Hermiticidad de $H$}{32}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Análisis de convergencia}{32}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Comparación de autovalores}{33}{subsection.3.3.3}%
+\contentsline {subsubsection}{Velocidad de grupo y dispersión}{35}{section*.30}%
+\contentsline {subsection}{\numberline {3.3.4}Coste computacional}{36}{subsection.3.3.4}%
+\contentsline {chapter}{\numberline {4}Resultados y aplicaciones}{38}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Aplicación al paquete libre}{38}{section.4.1}%
+\contentsline {subsubsection}{Conservación de la energía}{38}{section*.33}%
+\contentsline {subsubsection}{Conservación de la norma}{39}{section*.36}%
+\contentsline {subsubsection}{Teorema de Ehrenfest}{40}{section*.38}%
+\contentsline {subsubsection}{Anchura}{41}{section*.41}%
+\contentsline {subsubsection}{Altura}{42}{section*.43}%
+\contentsline {subsubsection}{Principio de incertidumbre}{42}{section*.45}%
+\contentsline {section}{\numberline {4.2}Aplicación a potenciales}{43}{section.4.2}%
+\contentsline {subsubsection}{Potencial escalón}{43}{section*.47}%
+\contentsline {subsubsection}{Escalón de bajada}{44}{section*.51}%
+\contentsline {subsubsection}{Barrera de potencial}{45}{section*.54}%
+\contentsline {subsubsection}{Pozo de potencial}{46}{section*.57}%
+\contentsline {subsubsection}{Delta}{47}{section*.60}%
+\contentsline {subsubsection}{Doble barrera}{48}{section*.63}%
+\contentsline {subsubsection}{Doble delta}{49}{section*.66}%
+\contentsline {subsubsection}{N deltas}{50}{section*.69}%
+\contentsline {subsubsection}{WKB}{51}{section*.72}%
+\contentsline {subsubsection}{CAP}{52}{section*.74}%
+\contentsline {section}{\numberline {4.3}Animaciones}{53}{section.4.3}%
+\contentsline {subsubsection}{Barrera}{53}{section*.76}%
+\contentsline {subsubsection}{Pozo}{54}{section*.78}%
+\contentsline {subsubsection}{Doble barrera}{55}{section*.80}%
+\contentsline {subsubsection}{4 deltas}{55}{section*.82}%
+\contentsline {subsubsection}{CAP}{56}{section*.84}%
+\contentsline {subsubsection}{Barrera con CAP}{56}{section*.86}%
+\contentsline {chapter}{\numberline {5}Conclusiones}{57}{chapter.5}%
+\contentsline {chapter}{Conclusions}{58}{chapter*.88}%
+\contentsline {chapter}{Anexos}{60}{section*.90}%
+\contentsline {chapter}{\numberline {A}Demostraciones}{62}{appendix.Alph1}%
+\contentsline {chapter}{\numberline {B}Códigos}{66}{appendix.Alph2}%

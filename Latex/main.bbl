@@ -19,6 +19,44 @@
 
 \refsection{0}
   \datalist[entry]{nty/global//global/global/global}
+    \entry{adamopoulos2024time}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=202a753ce87132e24a004e4de8b3dd16}{%
+           family={Adamopoulos},
+           familyi={A\bibinitperiod},
+           given={Ioannis},
+           giveni={I\bibinitperiod}}}%
+        {{hash=4d76e63c6b7c2483488237029d73fe48}{%
+           family={Valamontes},
+           familyi={V\bibinitperiod},
+           given={Antonios},
+           giveni={A\bibinitperiod}}}%
+        {{hash=c892e1708e18ddacd2096638b564119e}{%
+           family={Syrou},
+           familyi={S\bibinitperiod},
+           given={Niki},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{eff954aee4ca39898d5bd857db1c3bc9}
+      \strng{fullhash}{eff954aee4ca39898d5bd857db1c3bc9}
+      \strng{fullhashraw}{eff954aee4ca39898d5bd857db1c3bc9}
+      \strng{bibnamehash}{eff954aee4ca39898d5bd857db1c3bc9}
+      \strng{authorbibnamehash}{eff954aee4ca39898d5bd857db1c3bc9}
+      \strng{authornamehash}{eff954aee4ca39898d5bd857db1c3bc9}
+      \strng{authorfullhash}{eff954aee4ca39898d5bd857db1c3bc9}
+      \strng{authorfullhashraw}{eff954aee4ca39898d5bd857db1c3bc9}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{KHWARIZMIA}
+      \field{title}{Time Evolution of Quantum Wave Packets: A Numerical Approach Using Schrödinger’s Equation}
+      \field{volume}{2024}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{95\bibrangedash 104}
+      \range{pages}{10}
+    \endentry
     \entry{boyce2017elementary}{book}{}{}
       \name{author}{3}{}{%
         {{hash=cd2f3f46a13671d5a3c84ea92508961b}{%
@@ -96,6 +134,78 @@
       \field{isbn}{9780582356917}
       \field{title}{Quantum Mechanics}
       \field{year}{2000}
+    \endentry
+    \entry{burth2025complex}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=5064acd14c74c1a256472b3724bc2227}{%
+           family={Burth},
+           familyi={B\bibinitperiod},
+           given={Loris},
+           giveni={L\bibinitperiod}}}%
+        {{hash=4aca2abccf658b32d4198520d153276f}{%
+           family={Kossoski},
+           familyi={K\bibinitperiod},
+           given={Fábris},
+           giveni={F\bibinitperiod}}}%
+        {{hash=e2dca88ff2e7638a4c11707b2750f92d}{%
+           family={Loos},
+           familyi={L\bibinitperiod},
+           given={Pierre-François},
+           giveni={P\bibinithyphendelim F\bibinitperiod}}}%
+      }
+      \strng{namehash}{2099630b53f48925c35f4e7ee84c1243}
+      \strng{fullhash}{2099630b53f48925c35f4e7ee84c1243}
+      \strng{fullhashraw}{2099630b53f48925c35f4e7ee84c1243}
+      \strng{bibnamehash}{2099630b53f48925c35f4e7ee84c1243}
+      \strng{authorbibnamehash}{2099630b53f48925c35f4e7ee84c1243}
+      \strng{authornamehash}{2099630b53f48925c35f4e7ee84c1243}
+      \strng{authorfullhash}{2099630b53f48925c35f4e7ee84c1243}
+      \strng{authorfullhashraw}{2099630b53f48925c35f4e7ee84c1243}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Chemical Theory and Computation}
+      \field{number}{22}
+      \field{title}{Complex Absorbing Potential {{Green}}'s Function Methods for Resonances}
+      \field{volume}{21}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{6927\bibrangedash 6938}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1021/acs.jctc.5c01164
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org
+      \endverb
+      \verb{url}
+      \verb https://doi.org
+      \endverb
+    \endentry
+    \entry{apuntes_mec_cuantica}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f571a7f2764222a02baed9927acb3d05}{%
+           family={Díez\bibnamedelima Fernández},
+           familyi={D\bibinitperiod\bibinitdelim F\bibinitperiod},
+           given={Enrique},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{f571a7f2764222a02baed9927acb3d05}
+      \strng{fullhash}{f571a7f2764222a02baed9927acb3d05}
+      \strng{fullhashraw}{f571a7f2764222a02baed9927acb3d05}
+      \strng{bibnamehash}{f571a7f2764222a02baed9927acb3d05}
+      \strng{authorbibnamehash}{f571a7f2764222a02baed9927acb3d05}
+      \strng{authornamehash}{f571a7f2764222a02baed9927acb3d05}
+      \strng{authorfullhash}{f571a7f2764222a02baed9927acb3d05}
+      \strng{authorfullhashraw}{f571a7f2764222a02baed9927acb3d05}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Apuntes de la asignatura. Grado en Física. Universidad de Salamanca}
+      \field{note}{Curso 2025-2026}
+      \field{title}{Mecánica Cuántica}
     \endentry
     \entry{griffiths2018introduction}{book}{}{}
       \name{author}{2}{}{%
@@ -175,6 +285,74 @@
       \verb https://pubs.aip.org/aapt/ajp/article/69/2/137/1030282/Waves-in-locally-periodic-media
       \endverb
     \endentry
+    \entry{Gyamfi_2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=3cb1290419a1e353e4fa821485b8adc4}{%
+           family={Gyamfi},
+           familyi={G\bibinitperiod},
+           given={Jerryman\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=703c5f82a17d1b773756b98b68fa1d42}{%
+           family={Jagau},
+           familyi={J\bibinitperiod},
+           given={Thomas-C.},
+           giveni={T\bibinithyphendelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{c6809919cbf6a6cd0ef34a6fe40b0b92}
+      \strng{fullhash}{c6809919cbf6a6cd0ef34a6fe40b0b92}
+      \strng{fullhashraw}{c6809919cbf6a6cd0ef34a6fe40b0b92}
+      \strng{bibnamehash}{c6809919cbf6a6cd0ef34a6fe40b0b92}
+      \strng{authorbibnamehash}{c6809919cbf6a6cd0ef34a6fe40b0b92}
+      \strng{authornamehash}{c6809919cbf6a6cd0ef34a6fe40b0b92}
+      \strng{authorfullhash}{c6809919cbf6a6cd0ef34a6fe40b0b92}
+      \strng{authorfullhashraw}{c6809919cbf6a6cd0ef34a6fe40b0b92}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Chemical Theory and Computation}
+      \field{number}{3}
+      \field{title}{A New Strategy to Optimize Complex Absorbing Potentials for the Computation of Resonance Energies and Widths}
+      \field{volume}{20}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{1125\bibrangedash 1135}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1021/acs.jctc.3c01039
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org
+      \endverb
+      \verb{url}
+      \verb https://doi.org
+      \endverb
+    \endentry
+    \entry{kabir2024numerical}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=59337705a1e2a43daf3f65b6b7d36bf6}{%
+           family={Kabir},
+           familyi={K\bibinitperiod},
+           given={Adib},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{59337705a1e2a43daf3f65b6b7d36bf6}
+      \strng{fullhash}{59337705a1e2a43daf3f65b6b7d36bf6}
+      \strng{fullhashraw}{59337705a1e2a43daf3f65b6b7d36bf6}
+      \strng{bibnamehash}{59337705a1e2a43daf3f65b6b7d36bf6}
+      \strng{authorbibnamehash}{59337705a1e2a43daf3f65b6b7d36bf6}
+      \strng{authornamehash}{59337705a1e2a43daf3f65b6b7d36bf6}
+      \strng{authorfullhash}{59337705a1e2a43daf3f65b6b7d36bf6}
+      \strng{authorfullhashraw}{59337705a1e2a43daf3f65b6b7d36bf6}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2410.10060}
+      \field{title}{Numerical Simulation of the Time-Dependent Schrodinger Equation Using the Crank-Nicolson Method}
+      \field{year}{2024}
+      \true{nocite}
+    \endentry
     \entry{landau2024computational}{book}{}{}
       \name{author}{3}{}{%
         {{hash=3edeebf7f1eb1d1193bde49cc9f07554}{%
@@ -210,6 +388,37 @@
       \field{labeltitlesource}{title}
       \field{title}{Computational physics: Problem solving with Python}
       \field{year}{2024}
+      \true{nocite}
+    \endentry
+    \entry{manassaldi_thomas}{misc}{}{}
+      \name{author}{2}{}{%
+        {{hash=964e335dcc177579dfc2ea52d610a2ea}{%
+           family={Manassaldi},
+           familyi={M\bibinitperiod},
+           given={Juan\bibnamedelima Ignacio},
+           giveni={J\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=3849b55b1b0f5ec58e1c7972d65cff62}{%
+           family={Rueda},
+           familyi={R\bibinitperiod},
+           given={Amalia},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{0188fda4181d423be3a05e903f653c96}
+      \strng{fullhash}{0188fda4181d423be3a05e903f653c96}
+      \strng{fullhashraw}{0188fda4181d423be3a05e903f653c96}
+      \strng{bibnamehash}{0188fda4181d423be3a05e903f653c96}
+      \strng{authorbibnamehash}{0188fda4181d423be3a05e903f653c96}
+      \strng{authornamehash}{0188fda4181d423be3a05e903f653c96}
+      \strng{authorfullhash}{0188fda4181d423be3a05e903f653c96}
+      \strng{authorfullhashraw}{0188fda4181d423be3a05e903f653c96}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.modeladoeningenieria.edu.ar/images/MatSup/2023/SEAL/thomas.pdf}}
+      \field{note}{Material docente de Matemática Superior Aplicada}
+      \field{title}{Método de Thomas}
+      \true{nocite}
     \endentry
     \entry{Miller2008}{book}{}{}
       \name{author}{1}{}{%
@@ -242,6 +451,141 @@
       \field{year}{2008}
       \true{nocite}
     \endentry
+    \entry{Muga_2004}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=9ef00dd484145b3544da85e5fed7a21a}{%
+           family={Muga},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi G.},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=0e1c955ab3d064a4d1db1ca24cf3973f}{%
+           family={Palao},
+           familyi={P\bibinitperiod},
+           given={J.\bibnamedelimi P.},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=c2ef28481ab00c09826a4739eb1e6743}{%
+           family={Navarro},
+           familyi={N\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=a011d0803b3041cf29d9143137d075f7}{%
+           family={Egusquiza},
+           familyi={E\bibinitperiod},
+           given={I.\bibnamedelimi L.},
+           giveni={I\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{201e8f6982c97edc4618546c50d7061e}
+      \strng{fullhash}{de6d39f4c4d64a8e2a1d5ab71a0f80fd}
+      \strng{fullhashraw}{de6d39f4c4d64a8e2a1d5ab71a0f80fd}
+      \strng{bibnamehash}{201e8f6982c97edc4618546c50d7061e}
+      \strng{authorbibnamehash}{201e8f6982c97edc4618546c50d7061e}
+      \strng{authornamehash}{201e8f6982c97edc4618546c50d7061e}
+      \strng{authorfullhash}{de6d39f4c4d64a8e2a1d5ab71a0f80fd}
+      \strng{authorfullhashraw}{de6d39f4c4d64a8e2a1d5ab71a0f80fd}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physics Reports}
+      \field{number}{6}
+      \field{title}{Complex absorbing potentials}
+      \field{volume}{395}
+      \field{year}{2004}
+      \true{nocite}
+      \field{pages}{357\bibrangedash 426}
+      \range{pages}{70}
+      \verb{doi}
+      \verb 10.1016/j.physrep.2004.03.002
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/j.physrep.2004.03.002
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/j.physrep.2004.03.002
+      \endverb
+    \endentry
+    \entry{Ngampitipana:2013b}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=40c510bbd6c2c3b4aa387b9821b9dc97}{%
+           family={Ngampitipana},
+           familyi={N\bibinitperiod},
+           given={Tritos},
+           giveni={T\bibinitperiod}}}%
+        {{hash=de802c5fa55f2a8bb7f0c8d06ff634f7}{%
+           family={Boonserm},
+           familyi={B\bibinitperiod},
+           given={Petarpa},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{2b145a78d1dee2fa50ee7c3abc176c07}
+      \strng{fullhash}{2b145a78d1dee2fa50ee7c3abc176c07}
+      \strng{fullhashraw}{2b145a78d1dee2fa50ee7c3abc176c07}
+      \strng{bibnamehash}{2b145a78d1dee2fa50ee7c3abc176c07}
+      \strng{authorbibnamehash}{2b145a78d1dee2fa50ee7c3abc176c07}
+      \strng{authornamehash}{2b145a78d1dee2fa50ee7c3abc176c07}
+      \strng{authorfullhash}{2b145a78d1dee2fa50ee7c3abc176c07}
+      \strng{authorfullhashraw}{2b145a78d1dee2fa50ee7c3abc176c07}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:1302.2403}
+      \field{title}{Reflection and transmission resonances and accuracy of the WKB method}
+      \field{year}{2013}
+      \true{nocite}
+    \endentry
+    \entry{Oishi2015}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=11e21dc8fdce858d4bc6198d6c80756b}{%
+           family={Oishi},
+           familyi={O\bibinitperiod},
+           given={Cassio\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=cb8cd21538579e67034e60de0eaded18}{%
+           family={Yuan},
+           familyi={Y\bibinitperiod},
+           given={Jin\bibnamedelima Y.},
+           giveni={J\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+        {{hash=cadb9aebf0e902c17760b85663f5947a}{%
+           family={Cuminato},
+           familyi={C\bibinitperiod},
+           given={Jose\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=f5003f438d27eacbb94f94bace68fd4f}{%
+           family={Stewart},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{8da12d519e918bf6d3b7dcc17ef98d01}
+      \strng{fullhash}{b59c043b889d423f11f08f5b48db88ea}
+      \strng{fullhashraw}{b59c043b889d423f11f08f5b48db88ea}
+      \strng{bibnamehash}{8da12d519e918bf6d3b7dcc17ef98d01}
+      \strng{authorbibnamehash}{8da12d519e918bf6d3b7dcc17ef98d01}
+      \strng{authornamehash}{8da12d519e918bf6d3b7dcc17ef98d01}
+      \strng{authorfullhash}{b59c043b889d423f11f08f5b48db88ea}
+      \strng{authorfullhashraw}{b59c043b889d423f11f08f5b48db88ea}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{BIT Numerical Mathematics}
+      \field{title}{Stability analysis of Crank–Nicolson and Euler schemes for time-dependent diffusion equations}
+      \field{volume}{55}
+      \field{year}{2015}
+      \true{nocite}
+      \field{pages}{487\bibrangedash 513}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1007/s10543-014-0509-x
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org
+      \endverb
+      \verb{url}
+      \verb https://doi.org
+      \endverb
+    \endentry
     \entry{press2007numerical}{book}{}{}
       \name{author}{1}{}{%
         {{hash=0eab1ccd4d6c57a2ff6794a4724ccafb}{%
@@ -268,6 +612,52 @@
       \field{title}{Numerical recipes 3rd edition: The art of scientific computing}
       \field{year}{2007}
       \true{nocite}
+    \endentry
+    \entry{Riss1993}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a3ee003aa9ec2322c4d3130ad50554e4}{%
+           family={Riss},
+           familyi={R\bibinitperiod},
+           given={U.\bibnamedelimi V.},
+           giveni={U\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+        {{hash=c01a7f5c84ada9e86068333e5843b409}{%
+           family={Meyer},
+           familyi={M\bibinitperiod},
+           given={H.-D.},
+           giveni={H\bibinithyphendelim D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IOP Publishing}%
+      }
+      \strng{namehash}{0e9ff10f14dc320c2b3a6c5f5a8091a8}
+      \strng{fullhash}{0e9ff10f14dc320c2b3a6c5f5a8091a8}
+      \strng{fullhashraw}{0e9ff10f14dc320c2b3a6c5f5a8091a8}
+      \strng{bibnamehash}{0e9ff10f14dc320c2b3a6c5f5a8091a8}
+      \strng{authorbibnamehash}{0e9ff10f14dc320c2b3a6c5f5a8091a8}
+      \strng{authornamehash}{0e9ff10f14dc320c2b3a6c5f5a8091a8}
+      \strng{authorfullhash}{0e9ff10f14dc320c2b3a6c5f5a8091a8}
+      \strng{authorfullhashraw}{0e9ff10f14dc320c2b3a6c5f5a8091a8}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Physics B: Atomic, Molecular and Optical Physics}
+      \field{number}{23}
+      \field{title}{Calculation of resonance energies and widths using the complex absorbing potential method}
+      \field{volume}{26}
+      \field{year}{1993}
+      \true{nocite}
+      \field{pages}{4503\bibrangedash 4535}
+      \range{pages}{33}
+      \verb{doi}
+      \verb 10.1088/0953-4075/26/23/021
+      \endverb
+      \verb{urlraw}
+      \verb https://iopscience.iop.org/article/10.1088/0953-4075/26/23/021
+      \endverb
+      \verb{url}
+      \verb https://iopscience.iop.org/article/10.1088/0953-4075/26/23/021
+      \endverb
     \endentry
     \entry{sakurai2020modern}{book}{}{}
       \name{author}{2}{}{%
@@ -306,6 +696,35 @@
       \field{year}{2020}
       \true{nocite}
     \endentry
+    \entry{trefethen1996finite}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=e3376455eaec77b00950a1dc9ce095f5}{%
+           family={Trefethen},
+           familyi={T\bibinitperiod},
+           given={Lloyd\bibnamedelima N.},
+           giveni={L\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Draft available online}%
+      }
+      \strng{namehash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{fullhash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{fullhashraw}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{bibnamehash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{authorbibnamehash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{authornamehash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{authorfullhash}{e3376455eaec77b00950a1dc9ce095f5}
+      \strng{authorfullhashraw}{e3376455eaec77b00950a1dc9ce095f5}
+      \field{extraname}{1}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Available at \url{https://people.maths.ox.ac.uk/trefethen/pdetext.html}}
+      \field{title}{Finite Difference and Spectral Methods for Ordinary and Partial Differential Equations}
+      \field{year}{1996}
+      \true{nocite}
+    \endentry
     \entry{Trefethen:1982:GVF}{article}{}{}
       \name{author}{1}{}{%
         {{hash=e3376455eaec77b00950a1dc9ce095f5}{%
@@ -322,6 +741,7 @@
       \strng{authornamehash}{e3376455eaec77b00950a1dc9ce095f5}
       \strng{authorfullhash}{e3376455eaec77b00950a1dc9ce095f5}
       \strng{authorfullhashraw}{e3376455eaec77b00950a1dc9ce095f5}
+      \field{extraname}{2}
       \field{sortinit}{T}
       \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
       \field{labelnamesource}{author}
@@ -344,6 +764,52 @@
       \endverb
       \verb{url}
       \verb https://siam.org
+      \endverb
+    \endentry
+    \entry{Vibok_1992}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=6bd22c1f464438fa6d6e9f0d7fd3bae5}{%
+           family={Vibók},
+           familyi={V\bibinitperiod},
+           given={Á.},
+           giveni={Á\bibinitperiod}}}%
+        {{hash=3916b853670f2c0d91b1682e6b0e9044}{%
+           family={Balint-Kurti},
+           familyi={B\bibinithyphendelim K\bibinitperiod},
+           given={G.\bibnamedelimi G.},
+           giveni={G\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {American Chemical Society}%
+      }
+      \strng{namehash}{e42779d6b9007b031fa6481385de1f9a}
+      \strng{fullhash}{e42779d6b9007b031fa6481385de1f9a}
+      \strng{fullhashraw}{e42779d6b9007b031fa6481385de1f9a}
+      \strng{bibnamehash}{e42779d6b9007b031fa6481385de1f9a}
+      \strng{authorbibnamehash}{e42779d6b9007b031fa6481385de1f9a}
+      \strng{authornamehash}{e42779d6b9007b031fa6481385de1f9a}
+      \strng{authorfullhash}{e42779d6b9007b031fa6481385de1f9a}
+      \strng{authorfullhashraw}{e42779d6b9007b031fa6481385de1f9a}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Physical Chemistry}
+      \field{number}{22}
+      \field{title}{Parametrization of complex absorbing potentials for time-dependent quantum dynamics}
+      \field{volume}{96}
+      \field{year}{1992}
+      \true{nocite}
+      \field{pages}{8712\bibrangedash 8719}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1021/j100201a012
+      \endverb
+      \verb{urlraw}
+      \verb https://pubs.acs.org/doi/10.1021/j100201a012
+      \endverb
+      \verb{url}
+      \verb https://pubs.acs.org/doi/10.1021/j100201a012
       \endverb
     \endentry
   \enddatalist
