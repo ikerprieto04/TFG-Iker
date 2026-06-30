@@ -418,7 +418,6 @@
       \field{howpublished}{\url{https://www.modeladoeningenieria.edu.ar/images/MatSup/2023/SEAL/thomas.pdf}}
       \field{note}{Material docente de Matemática Superior Aplicada}
       \field{title}{Método de Thomas}
-      \true{nocite}
     \endentry
     \entry{Miller2008}{book}{}{}
       \name{author}{1}{}{%
@@ -573,7 +572,6 @@
       \field{title}{Stability analysis of Crank–Nicolson and Euler schemes for time-dependent diffusion equations}
       \field{volume}{55}
       \field{year}{2015}
-      \true{nocite}
       \field{pages}{487\bibrangedash 513}
       \range{pages}{27}
       \verb{doi}
@@ -696,6 +694,38 @@
       \field{year}{2020}
       \true{nocite}
     \endentry
+    \entry{smith1985numerical}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=d11a82bdedcb4aa32fb632be969c943d}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={G.\bibnamedelimi D.},
+           giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{d11a82bdedcb4aa32fb632be969c943d}
+      \strng{fullhash}{d11a82bdedcb4aa32fb632be969c943d}
+      \strng{fullhashraw}{d11a82bdedcb4aa32fb632be969c943d}
+      \strng{bibnamehash}{d11a82bdedcb4aa32fb632be969c943d}
+      \strng{authorbibnamehash}{d11a82bdedcb4aa32fb632be969c943d}
+      \strng{authornamehash}{d11a82bdedcb4aa32fb632be969c943d}
+      \strng{authorfullhash}{d11a82bdedcb4aa32fb632be969c943d}
+      \strng{authorfullhashraw}{d11a82bdedcb4aa32fb632be969c943d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3rd}
+      \field{isbn}{0198596413}
+      \field{series}{Oxford applied mathematics and computing science series}
+      \field{title}{Numerical Solution of Partial Differential Equations: Finite Difference Methods}
+      \field{year}{1985}
+    \endentry
     \entry{trefethen1996finite}{book}{}{}
       \name{author}{1}{}{%
         {{hash=e3376455eaec77b00950a1dc9ce095f5}{%
@@ -723,7 +753,6 @@
       \field{note}{Available at \url{https://people.maths.ox.ac.uk/trefethen/pdetext.html}}
       \field{title}{Finite Difference and Spectral Methods for Ordinary and Partial Differential Equations}
       \field{year}{1996}
-      \true{nocite}
     \endentry
     \entry{Trefethen:1982:GVF}{article}{}{}
       \name{author}{1}{}{%
@@ -753,7 +782,6 @@
       \field{title}{Group Velocity in Finite Difference Schemes}
       \field{volume}{24}
       \field{year}{1982}
-      \true{nocite}
       \field{pages}{113\bibrangedash 136}
       \range{pages}{24}
       \verb{doi}

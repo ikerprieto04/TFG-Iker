@@ -3,7 +3,7 @@
 \chapter{Resultados y aplicaciones}\label{cap:resultados}
 \section{Aplicación al paquete libre}
 En la sección \ref{sec:paquetesdeonda} hemos estudiado distintas propiedades del paquete libre gaussiano que pueden ser simuladas para comprobar si nuestro algoritmo computacional es correcto y se ajusta a las expresiones teóricas de dicha sección.\\
-A lo largo de este capítulo de resultados es importante destacar que hay que tener cuidado con los límites del mallado. Esto es debido a que el paquete cuando llega a los límites de la malla de simulación el paquete choca con las paredes y provoca inestabilidades en la simulación. Estas inestabilidades se deben a las condiciones de Dirichlet, que anulan la función de onda en los límites $x=L$ y $x=-L$.
+A lo largo de este capítulo de resultados es importante destacar que hay que tener cuidado con los límites del mallado. Esto es debido a que el paquete cuando llega a los límites de la malla de simulación choca con las paredes y provoca inestabilidades en la simulación. Estas inestabilidades se deben a las condiciones de Dirichlet, que anulan la función de onda en los límites $x=L$ y $x=-L$.
 \subsubsection{Conservación de la energía}
 Los valores de los parámetros de la simulación son: $N_x=1001$; $L=100$; $\Delta x=0,2$; $N_t=10000$; $\Delta t=0,01$; $dframe=20$.\\
 Los valores de los parámetros del paquete gaussiano son: $x_0=-30$; $k_0=1,5$; $\sigma_0=2$.\\
@@ -84,7 +84,7 @@ A tiempos elevados $\sqrt{1+t^2}\simeq t$, de ahí esa dependencia lineal práct
 
 \section{Aplicación a potenciales} \label{sec:aplicacion_potenciales}
 
-En esta sección hallaremos los coeficientes de reflexión ($R$) y de transmisión ($T$) computacionalmente y compararemos los resultados obtenidos con los teóricos que se desarrollaron en la sección \ref{sec:esit}. La forma de operar será ir 'barriendo' distintos $k$ e integrar la función de onda como en \ref{eq:coef_r} y \ref{eq:coef_t}. Al ir calculando para distintos $k$ es lo mismo que calcular dichos coeficientes para distintas energías. De forma que obtendremos gráficas donde representaremos dichos coeficientes frente a $E$. Asimismo podremos comprobar si se cumple la igualdad $R+T=1$.\\
+En esta sección hallaremos los coeficientes de reflexión ($R$) y de transmisión ($T$) computacionalmente y compararemos los resultados obtenidos con los teóricos que se desarrollaron en la sección \ref{sec:potenciales1D}. La forma de operar será ir 'barriendo' distintos $k$ e integrar la función de onda como en \ref{eq:coef_r} y \ref{eq:coef_t}. Al ir calculando para distintos $k$ es lo mismo que calcular dichos coeficientes para distintas energías. De forma que obtendremos gráficas donde representaremos dichos coeficientes frente a $E$. Asimismo podremos comprobar si se cumple la igualdad $R+T=1$.\\
 Tomaremos 100 valores de $k$ para parecerse lo máximo posible a una línea continua. Estos valores están equiespaciados, empezando por $k=0,5\implies E=0,125$ y finalizando por $k=3\implies E=4,5$. También se analizará el tiempo $t_{sim}$ que ha tardado el código en realizar la simulación 
 \subsubsection{Potencial escalón} \label{sec:escalon}
 Los parámetros de la simulación son los siguientes. Para el paquete gaussiano: $x_0=-30$; $\sigma=10$. Para la simulación: $N_x=2001$; $L=100$; $\Delta x=0,1$; $\eta=2$; $\Delta t=0,01$; $x_{izq}=-1$; $x_{der}=1$. El tiempo que ha tardado ha sido: $t_{sim}=35$ s.

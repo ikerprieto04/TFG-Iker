@@ -2,43 +2,19 @@
 %\cleardoublepage
 \chapter{Metodología computacional}\label{cap:metodologia}
 
-\section{Crank Nicolson}
+\section{Discretización de $H$ y $\Psi$} \label{sec:discretizacion}
+
 Primeramente, vamos a recurrir a la ESDT suponiendo que $\hbar=m=1$ para simplificar cálculos, de forma que \ref{eq:21} se convierte en
 
 \begin{equation}
-    i\frac{\partial \Psi(x,t)}{\partial t}=-\frac{1}{2}\frac{\partial^2 \Psi(x,t)}{\partial x^2}+V(x,t)\Psi(x,t)=H(x,t)\Psi(x,t)
+    i\frac{\partial \Psi(x,t)}{\partial t}=-\frac{1}{2}\frac{\partial^2 \Psi(x,t)}{\partial x^2}+V(x,t)\Psi(x,t)=H(x,t)\Psi(x,t).
     \label{eq:31}
 \end{equation}
 cuya solución hemos visto que es \ref{eq:22}. De forma que
 
 \begin{equation}
-    \Psi(x,t)=e^{-iHt}\Psi(x,0) \label{eq:32}
+    \Psi(x,t)=e^{-iHt}\Psi(x,0) \label{eq:32}.
 \end{equation}
-
-Debemos aproximar el operador $e^{-iHt}$. Una expansión de Taylor a primer orden ($e^{-iHt}\simeq1-iHt$) resulta en un operador que no es unitario y provoca inestabilidades numéricas.
-
-Para solucionar esto, el método de Crank-Nicolson recurre a la aproximación de Padé de orden (1,1) para la función exponencial, la cual en el contexto de operadores algebraicos se conoce como la Transformada de Cayley.
-
-\begin{equation}
-    e^{-iHt}\thickapprox \frac{1-\frac{1}{2}iH\Delta t}{1+\frac{1}{2}iH\Delta t}
-    \label{eq:33}
-\end{equation}
-La transformada de Cayley es unitaria y precisa a segundo orden de $\Delta t$. Sustituyendo en \ref{eq:32}:
-\begin{align*}
-    \Psi(x,t) &= \frac{1-\frac{1}{2}iH\Delta t}{1+\frac{1}{2}iH\Delta t}\Psi(x,0) \\
-\end{align*}
-\begin{equation}
-    \Psi(x,t)+\frac{1}{2}iH\Delta t\Psi(x,t)=\Psi(x,0)-\frac{1}{2}iH\Delta t\Psi(x,0) \label{eq:34}
-\end{equation}
-
-La forma más general de escribir el Hamiltoniano es:
-\begin{align}
-    H(x,t)\Psi(x,t) &= \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,t) \label{eq:35}\\
-    H(x,t)\Psi(x,0) &= \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,0) \label{eq:36}
-\end{align}
-
-
-\subsection{Discretización de $H$ y de $\Psi$} \label{sec:discretizacion}
 
 Para resolver la ESDT mediante diferencias finitas, se debe transformar el dominio continuo en uno discreto para poder resolver el problema computacionalmente.
 
@@ -66,15 +42,191 @@ Despejando $\psi''(x)$:
 $$ \psi''(x) = \frac{\psi(x + \Delta x) - 2\psi(x) + \psi(x - \Delta x)}{\Delta x^2} - \frac{\psi^{(4)}(x)}{12}\Delta x^2 + \dots $$
 En el código, se empleará el primer término de la expresión anterior, mientras que el término $- \frac{\psi^{(4)}(x)}{12}\Delta x^2$ da el error al truncar la serie infinita.
 Por lo tanto:
-\begin{equation*}
-    \frac{\partial^2\Psi}{\partial x^2}\simeq\frac{\Psi_{j+1}-2\Psi_{j}+\Psi_{j-1}}{(\Delta x)^2}
-\end{equation*}
+\begin{equation}
+    \frac{\partial^2\Psi}{\partial x^2}\simeq\frac{\Psi_{j+1}-2\Psi_{j}+\Psi_{j-1}}{(\Delta x)^2} \label{eq:operador_cinetico}
+\end{equation}
 
-de forma que \ref{eq:35} y \ref{eq:36} obtienen la siguiente forma:
+\section{Construcción de $H$}
+La forma más general de escribir el Hamiltoniano es:
+\begin{align}
+    H(x,t)\Psi(x,t) &= \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,t) \label{eq:35}\\
+    H(x,t)\Psi(x,0) &= \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,0) \label{eq:36}
+\end{align}
+
+Sustituyendo \ref{eq:operador_cinetico} en \ref{eq:35} y \ref{eq:36}:
 \begin{align*}
     \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,t) &=  -\frac{\hbar^2}{2m}\left(\frac{\Psi_{j+1}^{n+1}-2\Psi_{j}^{n+1}+\Psi_{j-1}^{n+1}}{(\Delta x)^2} \right)+V_{j}^{n+1}\Psi_{j}^{n+1}\\
     \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,0) &=  -\frac{\hbar^2}{2m}\left(\frac{\Psi_{j+1}^{n}-2\Psi_{j}^{n}+\Psi_{j-1}^{n}}{(\Delta x)^2} \right)+V_{j}^{n}\Psi_{j}^{n}
 \end{align*}
+
+A partir de la discretización de $H$ y de $\Psi$:
+$$H\Psi=T\Psi+V\Psi=-\frac{\hbar^2}{2m\Delta x^2}(\Psi_{j+1}-2\Psi_j+\Psi_{j-1})+V_j\Psi_j$$
+
+Definimos el parámetro $\beta$:
+$$\beta=\frac{\hbar^2}{2m\Delta x^2}$$
+
+Es decir
+$$H\Psi_j=-\beta\Psi_{j-1}+(2\beta+V_j)\Psi_j+\beta\Psi_{j+1}$$
+
+Matricialmente:
+\begin{equation}
+H=
+\begin{pmatrix}
+2\beta+V_1 & -\beta & 0 & \cdots & 0 \\
+-\beta & \ddots &  &  & \vdots \\
+0 &  & \ddots &  & 0 \\
+\vdots &  &  & \ddots & -\beta \\
+0 & \cdots & 0 & -\beta & 2\beta+V_N
+\end{pmatrix}
+\end{equation}
+
+
+\section{Validación de $H$}
+En esta sección verificaremos si el algoritmo funciona correctamente realizando algunas pruebas con él:
+\subsection{Hermiticidad de $H$}
+Al ser un Hamiltoniano real y simétrico, también es hermítico ($H^{\dagger}=H$). Se puede hallar la norma de la diferencia relativa entre la matriz $H$ y su traspuesta $H^{T}$ y ver que es un número muy pequeño.
+\subsection{Comparación de autovalores}
+Partiendo de la ESDT para $V=0$ y teniendo en cuenta la constante $\beta$, el Hamiltoniano discretizado es:
+
+\begin{equation}
+H=
+\begin{pmatrix}
+2\beta & -\beta & 0 & \cdots & 0 \\
+-\beta & \ddots &  &  & \vdots \\
+0 &  & \ddots &  & 0 \\
+\vdots &  &  & \ddots & -\beta \\
+0 & \cdots & 0 & -\beta & 2\beta
+\end{pmatrix}
+\end{equation}
+
+Para hallar los autovalores podemos recurrir a la ecuación para este caso:
+\begin{equation*}
+    -\beta \Psi_{j+1}+2\beta \Psi_{j}-\beta \Psi_{j+1}=E \Psi_{j}
+\end{equation*}
+\begin{equation*}
+    \Psi_{j+1}+ \Psi_{j+1}=\left(2-\frac{E}{\beta} \right) \Psi_{j}
+\end{equation*}
+La solución será de tipo oscilatorio . Una posible solución es (se encuenrta en \cite{smith1985numerical}):
+\begin{equation*}
+    \Psi_{j}=A\sin({j\theta})
+\end{equation*}
+Sustituyendo tenemos:
+$$A \sin((j-1)\theta) + A \sin((j+1)\theta) = \left( 2 - \frac{E}{\beta} \right) A \sin(j \theta)$$
+Teniendo en cuenta la relación trigonométrica $\sin(a-b) + \sin(a+b) = 2 \sin(a) \cos(b)$:
+$$2 A \sin(j\theta) \cos(\theta) = \left( 2 - \frac{E}{\beta} \right) A \sin(j \theta)$$
+Por lo que:
+$$E = 2\beta (1 - \cos(\theta)) = \frac{\hbar^2}{m (\Delta x)^2} ( 1 - \cos(\theta) )$$
+Aplicamos condiciones de contorno. En el borde izquierdo $j=0$, luego $\Psi_0=0$. En el borde derecho $j=N+1$, entonces $\Psi_{N+1}=A \sin((N+1)\theta)=0$. Luego para que $A\neq0$, $(N+1)\theta=n\pi$.\\
+Los autovalores para la energía discretizada son
+$$E_{n,\text{discreto}}= \frac{\hbar^2}{m (\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right]$$
+Para $m=\hbar=1$ obtenemos:
+\begin{equation}
+    E_{n,\text{discreto}}= \frac{1}{(\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right]=\frac{1}{(\Delta x)^2} \left[ 1 - \cos(k\Delta x) \right]
+\end{equation}
+Por otro lado los autovalores para un pozo infinito de longitud $2L$ son:
+\begin{equation}
+    E_{n,\text{continuo}}= \frac{\hbar^2n^2\pi^2}{8mL^2} \xlongequal{\hbar=m=1} \frac{n^2\pi^2}{8L^2}
+\end{equation}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{3_comparacion_autovalores.png}
+    \caption{Comparación de autovalores de fórmula teórica y aproximación discretizada}
+\end{figure}
+
+Se puede observar que a $n$ pequeños, ambas curvas prácticamente coinciden. Como el argumento del coseno es pequeño se puede aproximar a primer orden por Taylor: $\cos(\theta)\simeq 1-\frac{\theta^2}{2}$. De forma que:
+$$E_n^{\text{discreto}} \approx \frac{\hbar^2}{m(\Delta x)^2} \left[ 1 - \left(1-\frac{1}{2}\left(\frac{n\pi}{N+1}\right)^2 \right) \right]=\frac{\hbar^2n^2\pi^2}{2m[(N+1)\Delta x]^2}$$
+Como la longitud de la caja es $2L=(N+1)\Delta x$:
+$$E_n^{\text{discreto}} \approx \frac{\hbar^2n^2\pi^2}{8mL^2} = E_n^{\text{continuo}}$$
+
+Asimismo, se puede hallar el número $n$ a partir del cual existe un error entre la energía discretizada y la continua. Por ejemplo, para un umbral de error superior al 5\%, $n=250$.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{3_comparacion_autovalores_error.png}
+    \caption{Error relativo frente a $n$. Para $n> 250$, el error es mayor al 5\%}
+\end{figure}
+
+El valor esperado de la energía discreta será:
+$$\langle E \rangle_{\text{discreto}} = \int |\Phi(k)|^2 E_{\text{discreto}}(k) \ dk$$
+Sustituyendo:
+\begin{equation*}
+    \begin{split}
+    \langle E \rangle_{\text{discreto}} &= \int_{-\infty}^{\infty} \frac{\sigma_0}{\sqrt{\pi}} e^{-\sigma_0^2 (k - k_0)^2}  \frac{1}{\Delta x^2} (1 - \cos(k \Delta x))  dk \\
+    &= \frac{1}{\Delta x^2} \left[\underbrace{ \int_{-\infty}^{\infty} |\Phi(k)|^2 dk }_{1}- \frac{\sigma_0}{\sqrt{\pi}} \int_{-\infty}^{\infty} e^{-\sigma_0^2 (k - k_0)^2} \cos(k \Delta x) \ dk \right]    
+    \end{split}
+\end{equation*}
+La resolución de la integral se detalla en \ref{eqanexo:ediscreta}. Finalmente obtenemos:
+\begin{equation}
+    \langle E \rangle_{\text{discreto}}=\frac{1}{\Delta x^2} \left[1 -\cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right]     \label{eq:valesp_energia_discreta}
+\end{equation}
+
+\subsubsection{Velocidad de grupo y dispersión}
+
+También se puede hallar la expresión de la velocidad de grupo. Sabiendo que $v_g=\frac{1}{\hbar}\frac{\partial E}{\partial k}$, entonces:
+\begin{equation}
+    v_{g,\text{continuo}}=\frac{\hbar k}{m}=k
+\end{equation}
+\begin{equation}
+    v_{g,\text{discreto}} = \frac{1}{\Delta x} \sin(k_0 \Delta x) \label{eq:velgrupo}
+\end{equation}
+Su valor esperado se puede hallar por Taylor centrado en $k_0$ truncando a segundo orden:
+$$\langle v_g \rangle \approx v_g(k_0) + \frac{1}{2} v_g''(k_0) \langle (k-k_0)^2 \rangle$$
+donde $\langle (k-k_0)^2 \rangle = \frac{1}{2\sigma^2}$ (demostración en \ref{eqanexo:kk0}). Derivando dos veces y sustituyendo:
+\begin{equation}
+    \langle v_g \rangle \approx v_g(k_0) - \frac{\hbar \Delta x}{4 m \sigma_0^2} \sin(k_0 \Delta x) \label{eq:velogrupovalesp}
+\end{equation}
+
+También se puede definir la dispersión de la velocidad de grupo (una derivación más detallada de esta expresión se encuentra en \cite{Griffiths2001Waves} y en \cite{Trefethen:1982:GVF}):
+\begin{equation}
+    C=\frac{\partial v_g}{\partial k} \label{eq:dispersion}
+\end{equation}
+entonces
+\begin{equation}
+    C_{\text{continuo}}=\frac{\hbar}{m} \label{eq:dispersion_continuo}
+\end{equation}
+\begin{equation}
+    C_{\text{discreto}}=\frac{\hbar}{m}\cos(k\Delta x) \label{eq:dispersion_discreto}
+\end{equation}
+
+\subsection{Análisis de convergencia}
+
+Una manera de validar que el Hamiltoniano que hemos construido es correcto es comprobando que la matriz discretizada $H$ se comporta como el continuo. Podremos hacer una estimación del error cometido.
+
+Las paredes del entorno de simulación se comportan como un pozo infinito, es decir, $\Psi(L)=\Psi(-L)=0$, siendo $L$ el ancho desde el centro en $x=0$. Los autovectores y autovalores (o autoenergías) son:
+$$\Psi_n=\frac{1}{\sqrt{L}}\sin{\left(\frac{n\pi(x+L)}{2L} \right)}\qquad E_n=\frac{n^2\pi^2}{8L^2}$$
+Computacionalmente se puede calcular los autovalores numéricos $E_{num}$ y compararlos con los autovalores teóricos $E_n$. 
+Tal como se ha desarrollado en la sección \ref{sec:discretizacion}, las matrices tridiagonales $H$, $A$ y $B$ se construyen a primer orden, truncando el desarrollo en serie. El error absoluto es
+$$E=\left|-\frac{\Psi^{(4)}(x)}{12} \right|\Delta x^2=K\Delta x^2$$
+luego el error numérico es de segundo orden ($O(\Delta x^2)$). Tomando logaritmos la ecuación se reescribe como:
+$$\ln{(E)}=2\ln{\Delta x}+\ln{K}=2\ln{\Delta x}+C$$
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{3_analisis_convergencia.png}
+    \caption{Análisis del error de los autovalores teóricos y numéricos}
+\end{figure}
+
+\section{Crank Nicolson}
+
+
+Debemos aproximar el operador $e^{-iHt}$ en \ref{eq:32}. Una expansión de Taylor a primer orden ($e^{-iHt}\simeq1-iHt$) resulta en un operador que no es unitario y provoca inestabilidades numéricas.
+
+Para solucionar esto, el método de Crank-Nicolson recurre a la aproximación de Padé para la función exponencial, la cual en el contexto de operadores algebraicos se conoce como la Transformada de Cayley.
+
+\begin{equation}
+    e^{-iHt}\thickapprox \frac{1-\frac{1}{2}iH\Delta t}{1+\frac{1}{2}iH\Delta t}
+    \label{eq:33}
+\end{equation}
+La transformada de Cayley es unitaria y precisa a segundo orden de $\Delta t$. Sustituyendo en \ref{eq:32}:
+\begin{align*}
+    \Psi(x,t) &= \frac{1-\frac{1}{2}iH\Delta t}{1+\frac{1}{2}iH\Delta t}\Psi(x,0) \\
+\end{align*}
+\begin{equation}
+    \Psi(x,t)+\frac{1}{2}iH\Delta t\Psi(x,t)=\Psi(x,0)-\frac{1}{2}iH\Delta t\Psi(x,0) \label{eq:34}
+\end{equation}
+
+
+
 
 Ahora, sustituimos las expresiones anteriores en \ref{eq:34}. La parte izquierda queda de la siguiente manera:
 \begin{equation*}
@@ -146,27 +298,6 @@ A\begin{pmatrix}
     A\Psi_j^{n+1}=B\Psi_j^{n}
 \end{equation}
 
-A partir de la discretización de $H$ y de $\Psi$:
-$$H\Psi=T\Psi+V\Psi=-\frac{\hbar^2}{2m\Delta x^2}(\Psi_{j+1}-2\Psi_j+\Psi_{j-1})+V_j\Psi_j$$
-
-Definimos el parámetro $\beta$:
-$$\beta=\frac{\hbar^2}{2m\Delta x^2}$$
-
-Es decir
-$$H\Psi_j=-\beta\Psi_{j-1}+(2\beta+V_j)\Psi_j+\beta\Psi_{j+1}$$
-
-Matricialmente:
-\begin{equation}
-H=
-\begin{pmatrix}
-2\beta+V_1 & -\beta & 0 & \cdots & 0 \\
--\beta & \ddots &  &  & \vdots \\
-0 &  & \ddots &  & 0 \\
-\vdots &  &  & \ddots & -\beta \\
-0 & \cdots & 0 & -\beta & 2\beta+V_N
-\end{pmatrix}
-\end{equation}
-
 
 \subsection{Conservación de la norma}
 El método Crank-Nicolson se caracteriza por conservar la norma de la función de onda.\newline
@@ -192,7 +323,7 @@ donde se han aplicado las propiedades de operadores: $A^{\dagger}=(A^*)^T=(A^T)^
 \subsection{Análisis de estabilidad} \label{sec:estabilidad}
 El método de Crank Nicolson destaca por ser incondicionalmente estable. 
 
-Para demostrar dicha afirmación, se emplea el análisis de estabilidad de von Neumann. Este método evalúa si los errores crecen a medida que se avanza en los pasos de la simulación.
+Para demostrar dicha afirmación, se emplea el análisis de estabilidad de von Neumann (desarrollado en \cite{Oishi2015} y \cite{trefethen1996finite}). Este método evalúa si los errores crecen a medida que se avanza en los pasos de la simulación.
 
 Las soluciones son de tipo onda plana (donde $j$ es el índice espacial y $\Delta x$ el interespaciado de los puntos espaciales) multiplicada por un factor de amplificación $\xi(k)$ para los pasos temporales $n$:
 \begin{equation*}
@@ -230,9 +361,29 @@ Dado que $|\xi|\leq1$ los errores numéricos no pueden crecer de forma exponenci
 
 Esto confirma que el método es estable independientemente del tamaño de los pasos de espacio o de tiempo que se elijan.
 
-\subsection{Algoritmo de Thomas}
+
+\section{Coste computacional}
+
+Hemos visto que el método Crank Nicolson implica resolver un sistema de ecuaciones lineales para cada paso temporal:
+$$A\Psi^{n+1}=B\Psi^{n}$$
+Los métodos directos de resolución para matrices densas generales como la eliminación gaussiana o la descomposición LU implementados en paquetes como \textit{numpy.linalg.solve} provocan que la complejidad algorítmica sea de orden cúbico, $\mathcal{O}(N_x^3)$.\\
+Pero debido a la discretización por diferencias finitas la matriz $A$ posee una estructura tridiagonal. Almacenar esta matriz en un formato disperso (\textit{CSC} si es por columnas o \textit{CSR} si es por filas) reduce el coste de almacenamiento de $N_x^2$ (matriz $N_x \times N_x$) a un orden lineal de $3N_x$ elementos. Computacionalmente, resolver un sistema tridiagonal disperso mediante algoritmos especializados (como el algoritmo de de Thomas o factorizaciones dispersas en \textit{scipy.sparse.linalg.spsolve}) reduce la complejidad algorítmica a un orden lineal $\mathcal{O}(N_x)$.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{3_coste_computacional_1.png}
+    \caption{Coste computacional}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{3_coste_computacional_2.png}
+    \caption{Coste computacional comparado con $\mathcal{O}(N_x)$ y $\mathcal{O}(N_x^3)$}
+\end{figure}
+
+\section{Algoritmo de Thomas}
 Para optimizar el rendimiento del algoritmo uno de los mejores métodos para resolver sistemas de ecuaciones lineales tridiagonales es el método de Thomas.\\
-A partir de \ref{eq:37} podemos escribir dicho sistema de la siguiente manera:
+A partir de \ref{eq:37} podemos escribir dicho sistema de la siguiente manera siguiendo la estructura de \cite{manassaldi_thomas}:
 \begin{equation}
     a_j \Psi_{j-1} + d_j \Psi_j + c_j \Psi_{j+1} = b_j
 \end{equation}
@@ -247,8 +398,8 @@ Ahora se realiza 'sustitución hacia atrás' desde $j=N-1$ hasta $j=1$ mediante 
 $$\Psi_j=Q_j-P_j\Psi_{j+1}$$
 De esta manera obtenemos todos los elementos del vector $\Psi$.
 
-
-\subsection{Selección de $\Delta x$ y $\Delta t$}
+\section{Definición de parámetros}
+\subsection{Criterio de estabilidad}
 A pesar de que se ha demostrado en el apartado \ref{sec:estabilidad} que el método de Crank-Nicolson es incondicionalmente estable, no podemos elegir arbitrariamente los valores de $\Delta x$ y $\Delta t$. En método explícitos para ecuaciones de tipo parabólico (como la ESDT), el análisis de Von Neumann impone una restricción conocida como la condición de escala parabólica:
 \begin{equation*}
     \Delta t \leq (\Delta x)^2
@@ -301,7 +452,7 @@ También es importante elegir el recinto de integración. Integrar exactamente e
 \\
 Para asegurarnos de que el paquete no llega a las fronteras del mallado, imponemos la condición de que $|L|>x_0\pm 5\sigma$.
 \\
-La integración de las distintas variables se realizará mediante la función \textit{scipy.integrate.simpson}, que utiliza el método de Simpson para el cálculo numérico de integrales.
+La integración de las distintas variables se realizará mediante el método de Simpson, cuyo cálculo numérico se puede obtener de \textit{scipy.integrate.simpson}.
 
 \section{Plataforma de trabajo}
 \subsection{\textit{Hardware}}
@@ -318,149 +469,8 @@ Las herramientas con sus versiones son:
 \end{itemize}
 
 
-\section{Verificación del algoritmo}
-\subsection{Hermiticidad de $H$}
-Al ser un Hamiltoniano real y simétrico, también es hermítico ($H^{\dagger}=H$). Se puede hallar la norma de la diferencia relativa entre la matriz $H$ y su traspuesta $H^{T}$ y ver que es un número muy pequeño.
-
-\subsection{Análisis de convergencia}
-
-Una manera de validar que el Hamiltoniano que hemos construido es correcto es comprobando que la matriz discretizada $H$ se comporta como el continuo.
-
-Las paredes del entorno de simulación se comportan como un pozo infinito, es decir, $\Psi(L)=\Psi(-L)=0$, siendo $L$ el ancho desde el centro en $x=0$. Los autovectores y autovalores (o autoenergías) son:
-$$\Psi_n=\frac{1}{\sqrt{L}}\sin{\left(\frac{n\pi(x+L)}{2L} \right)}\qquad E_n=\frac{n^2\pi^2}{8L^2}$$
-Computacionalmente se puede calcular los autovalores numéricos $E_{num}$ y compararlos con los autovalores teóricos $E_n$. 
-Tal como se ha desarrollado en la sección \ref{sec:discretizacion}, las matrices tridiagonales $H$, $A$ y $B$ se construyen a primer orden, truncando el desarrollo en serie. El error absoluto es
-$$E=\left|-\frac{\Psi^{(4)}(x)}{12} \right|\Delta x^2=K\Delta x^2$$
-luego el error numérico es de segundo orden ($O(\Delta x^2)$). Tomando logaritmos la ecuación se reescribe como:
-$$\ln{(E)}=2\ln{\Delta x}+\ln{K}=2\ln{\Delta x}+C$$
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.7\textwidth]{3_analisis_convergencia.png}
-    \caption{Análisis del error de los autovalores teóricos y numéricos}
-\end{figure}
-
-\subsection{Comparación de autovalores}
-Partiendo de la ESDT para $V=0$ y teniendo en cuenta la constante $\beta$, el Hamiltoniano discretizado es:
-
-\begin{equation}
-H=
-\begin{pmatrix}
-2\beta & -\beta & 0 & \cdots & 0 \\
--\beta & \ddots &  &  & \vdots \\
-0 &  & \ddots &  & 0 \\
-\vdots &  &  & \ddots & -\beta \\
-0 & \cdots & 0 & -\beta & 2\beta
-\end{pmatrix}
-\end{equation}
-
-Para hallar los autovalores podemos recurrir a la ecuación para este caso:
-\begin{equation*}
-    -\beta \Psi_{j+1}+2\beta \Psi_{j}-\beta \Psi_{j+1}=E \Psi_{j}
-\end{equation*}
-\begin{equation*}
-    \Psi_{j+1}+ \Psi_{j+1}=\left(2-\frac{E}{\beta} \right) \Psi_{j}
-\end{equation*}
-La solución será de tipo oscilatorio. Una posible solución es:
-\begin{equation*}
-    \Psi_{j}=A\sin({j\theta})
-\end{equation*}
-Sustituyendo tenemos:
-$$A \sin((j-1)\theta) + A \sin((j+1)\theta) = \left( 2 - \frac{E}{\beta} \right) A \sin(j \theta)$$
-Teniendo en cuenta la relación trigonométrica $\sin(a-b) + \sin(a+b) = 2 \sin(a) \cos(b)$:
-$$2 A \sin(j\theta) \cos(\theta) = \left( 2 - \frac{E}{\beta} \right) A \sin(j \theta)$$
-Por lo que:
-$$E = 2\beta (1 - \cos(\theta)) = \frac{\hbar^2}{m (\Delta x)^2} ( 1 - \cos(\theta) )$$
-Aplicamos condiciones de contorno. En el borde izquierdo $j=0$, luego $\Psi_0=0$. En el borde derecho $j=N+1$, entonces $\Psi_{N+1}=A \sin((N+1)\theta)=0$. Luego para que $A\neq0$, $(N+1)\theta=n\pi$.\\
-Los autovalores para la energía discretizada son
-$$E_{n,\text{discreto}}= \frac{\hbar^2}{m (\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right]$$
-Para $m=\hbar=1$ obtenemos:
-\begin{equation}
-    E_{n,\text{discreto}}= \frac{1}{(\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right]=\frac{1}{(\Delta x)^2} \left[ 1 - \cos(k\Delta x) \right]
-\end{equation}
-Por otro lado los autovalores para un pozo infinito de longitud $2L$ son:
-\begin{equation}
-    E_{n,\text{continuo}}= \frac{\hbar^2n^2\pi^2}{8mL^2} \xlongequal{\hbar=m=1} \frac{n^2\pi^2}{8L^2}
-\end{equation}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{3_comparacion_autovalores.png}
-    \caption{Comparación de autovalores de fórmula teórica y aproximación discretizada}
-\end{figure}
-
-Se puede observar que a $n$ pequeños, ambas curvas prácticamente coinciden. Como el argumento del coseno es pequeño se puede aproximar a primer orden por Taylor: $\cos(\theta)\simeq 1-\frac{\theta^2}{2}$. De forma que:
-$$E_n^{\text{discreto}} \approx \frac{\hbar^2}{m(\Delta x)^2} \left[ 1 - \left(1-\frac{1}{2}\left(\frac{n\pi}{N+1}\right)^2 \right) \right]=\frac{\hbar^2n^2\pi^2}{2m[(N+1)\Delta x]^2}$$
-Como la longitud de la caja es $2L=(N+1)\Delta x$:
-$$E_n^{\text{discreto}} \approx \frac{\hbar^2n^2\pi^2}{8mL^2} = E_n^{\text{continuo}}$$
-
-Asimismo, se puede hallar el número $n$ a partir del cual existe un error entre la energía discretizada y la continua. Por ejemplo, para un umbral de error superior al 5\%, $n=250$.
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{3_comparacion_autovalores_error.png}
-    \caption{Error relativo frente a $n$. Para $n> 250$, el error es mayor al 5\%}
-\end{figure}
-
-El valor esperado de la energía discreta será:
-$$\langle E \rangle_{\text{discreto}} = \int |\Phi(k)|^2 E_{\text{discreto}}(k) \ dk$$
-Sustituyendo:
-\begin{equation*}
-    \begin{split}
-    \langle E \rangle_{\text{discreto}} &= \int_{-\infty}^{\infty} \frac{\sigma_0}{\sqrt{\pi}} e^{-\sigma_0^2 (k - k_0)^2}  \frac{1}{\Delta x^2} (1 - \cos(k \Delta x))  dk \\
-    &= \frac{1}{\Delta x^2} \left[\underbrace{ \int_{-\infty}^{\infty} |\Phi(k)|^2 dk }_{1}- \frac{\sigma_0}{\sqrt{\pi}} \int_{-\infty}^{\infty} e^{-\sigma_0^2 (k - k_0)^2} \cos(k \Delta x) \ dk \right]    
-    \end{split}
-\end{equation*}
-La resolución de la integral se detalla en \ref{eqanexo:ediscreta}. Finalmente obtenemos:
-\begin{equation}
-    \langle E \rangle_{\text{discreto}}=\frac{1}{\Delta x^2} \left[1 -\cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right]     \label{eq:valesp_energia_discreta}
-\end{equation}
-
-\subsubsection{Velocidad de grupo y dispersión}
-
-También se puede hallar la expresión de la velocidad de grupo. Sabiendo que $v_g=\frac{1}{\hbar}\frac{\partial E}{\partial k}$, entonces:
-\begin{equation}
-    v_{g,\text{continuo}}=\frac{\hbar k}{m}=k
-\end{equation}
-\begin{equation}
-    v_{g,\text{discreto}} = \frac{1}{\Delta x} \sin(k_0 \Delta x) \label{eq:velgrupo}
-\end{equation}
-Su valor esperado se puede hallar por Taylor centrado en $k_0$ truncando a segundo orden:
-$$\langle v_g \rangle \approx v_g(k_0) + \frac{1}{2} v_g''(k_0) \langle (k-k_0)^2 \rangle$$
-donde $\langle (k-k_0)^2 \rangle = \frac{1}{2\sigma^2}$ (demostración en \ref{eqanexo:kk0}). Derivando dos veces y sustituyendo:
-\begin{equation}
-    \langle v_g \rangle \approx v_g(k_0) - \frac{\hbar \Delta x}{4 m \sigma_0^2} \sin(k_0 \Delta x) \label{eq:velogrupovalesp}
-\end{equation}
-
-También se puede definir la dispersión de la velocidad de grupo:
-\begin{equation}
-    C=\frac{\partial v_g}{\partial k} \label{eq:dispersion}
-\end{equation}
-entonces
-\begin{equation}
-    C_{\text{continuo}}=\frac{\hbar}{m} \label{eq:dispersion_continuo}
-\end{equation}
-\begin{equation}
-    C_{\text{discreto}}=\frac{\hbar}{m}\cos(k\Delta x) \label{eq:dispersion_discreto}
-\end{equation}
 
 
 
-\subsection{Coste computacional}
 
-Hemos visto que el método Crank Nicolson implica resolver un sistema de ecuaciones lineales para cada paso temporal:
-$$A\Psi^{n+1}=B\Psi^{n}$$
-Los métodos directos de resolución para matrices densas generales como la eliminación gaussiana o la descomposición LU implementados en paquetes como \textit{numpy.linalg.solve} provocan que la complejidad algorítmica sea de orden cúbico, $\mathcal{O}(N_x^3)$.\\
-Pero debido a la discretización por diferencias finitas la matriz $A$ posee una estructura tridiagonal. Almacenar esta matriz en un formato disperso (\textit{CSC} si es por columnas o \textit{CSR} si es por filas) reduce el coste de almacenamiento de $N_x^2$ (matriz $N_x \times N_x$) a un orden lineal de $3N_x$ elementos. Computacionalmente, resolver un sistema tridiagonal disperso mediante algoritmos especializados (como el algoritmo de de Thomas o factorizaciones dispersas en \textit{scipy.sparse.linalg.spsolve}) reduce la complejidad algorítmica a un orden lineal $\mathcal{O}(N_x)$.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.7\textwidth]{3_coste_computacional_1.png}
-    \caption{Coste computacional}
-\end{figure}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.7\textwidth]{3_coste_computacional_2.png}
-    \caption{Coste computacional comparado con $\mathcal{O}(N_x)$ y $\mathcal{O}(N_x^3)$}
-\end{figure}
 

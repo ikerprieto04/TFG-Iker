@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 1782730411.98249 "main.bcf" "main.bbl" "main" 1782731054.8921 0
-  "bibliografia.bib" 1782721336 6659 5f069a3028ce41aa5918ddb3d81cb9d2 ""
-  "main.bcf" 1782731054 108922 af79f230b4a8a3061e065b14b390cf91 "pdflatex"
+["biber main"] 1782819087.23656 "main.bcf" "main.bbl" "main" 1782819199.92107 0
+  "bibliografia.bib" 1782816842 6986 35804be1d85ccbf3873359fa2d43111c ""
+  "main.bcf" 1782819199 109428 72a4eb991cf39bdb9c6f3b9c99a0a84f "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1782731043.72463 "c:/Proyectos/TFG_Iker/Latex/main.tex" "main.pdf" "main" 1782731054.89286 0
+["pdflatex"] 1782819188.65208 "c:/Proyectos/TFG_Iker/Latex/main.tex" "main.pdf" "main" 1782819199.92189 0
   "C:/Users/ikerp/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1782656440 82507 a9eef8696c92627b87e9975edea03b2a ""
   "C:/Users/ikerp/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1777033701 13333487 5016a4544e4ea8d40684304b3e5a7920 ""
   "C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -351,20 +351,20 @@
   "configuracion/estilos.tex" 1781348255 591 18ec8f5ed9d577914581d1958ff01595 ""
   "configuracion/paquetes.tex" 1782656594 1632 b0513219e6a6e7841c7c8d94848e1f21 ""
   "figuras/marca-UniversidadSalamanca-color.pdf" 1781348255 240155 4596af47809b72fc7ad692a75f91c32c ""
-  "main.aux" 1782731054 26271 04e47f0a0028844247c1e6a74c468f3c "pdflatex"
-  "main.bbl" 1782730414 34420 dd236ae67aef0f1d3e5bf52a1508c6f5 "biber main"
-  "main.out" 1782731054 8197 949b3683c2810c13fc93d4df00faeee5 "pdflatex"
-  "main.run.xml" 1782731054 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
+  "main.aux" 1782819199 28075 687348ac772529e60ab049f9f7276d02 "pdflatex"
+  "main.bbl" 1782819089 35725 ea4968c781c8046e107d141b25ea6fca "biber main"
+  "main.out" 1782819199 8818 f0f2846cf358def8f839b8cb7122c330 "pdflatex"
+  "main.run.xml" 1782819199 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
   "main.tex" 1782505615 2066 e9ec11cf4298109fa7ec73951b09c759 ""
-  "main.toc" 1782731054 6833 c6674dd7bd65d21fa8b817f43075a786 "pdflatex"
+  "main.toc" 1782819199 7129 3e0c82e95f91b921ba2e5add2f807a15 "pdflatex"
   "secciones/01_cubierta.tex" 1781348255 1108 35ec6f17d5eb5efb4c3147984be05158 ""
   "secciones/02_portada.tex" 1781348255 1156 ff28ac147bd804d603a78370160810bf ""
   "secciones/03_firmatutor.tex" 1781348255 127 9597e838173580ce956eeb7cf708fa77 ""
   "secciones/04_resumen.tex" 1782729314 3250 6904d193d0f3634d94751ce8a0d12b2e ""
   "secciones/11_introduccion.tex" 1782729845 2361 b5ac5af91464cd0041670d0599f224b2 ""
-  "secciones/12_fundamentoteorico.tex" 1782730453 41196 7a0fe29a5795fbb41e4a7504c088aed1 ""
-  "secciones/13_metodologia.tex" 1782729560 26545 b498d157a839bca16b8fbd92a5e037a6 ""
-  "secciones/14_resultados.tex" 1782731043 23732 5333f6e03007caf0779d050f85f79129 ""
+  "secciones/12_fundamentoteorico.tex" 1782816032 45251 46adb85538608f4760f8d54b17fb3594 ""
+  "secciones/13_metodologia.tex" 1782819182 27038 3ff75d40ef9df8c764951d4d3abe38d1 ""
+  "secciones/14_resultados.tex" 1782771137 23730 6bb53b6045da4db8652c08bd47461fa1 ""
   "secciones/21_conclusiones.tex" 1782727703 1364 5dd4970706cf6739063a76a7a3253066 ""
   "secciones/22_conclusions.tex" 1782727693 1336 167191a47cb7198bf43dbcb15169635e ""
   "secciones/31_anexos.tex" 1782594148 7274 ee07481ef1a43455c69f92134b7ba481 ""

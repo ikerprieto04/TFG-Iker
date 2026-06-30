@@ -6,40 +6,271 @@
 La ecuación de Schrödinger dependiente del tiempo (ESDT) es una ecuación en derivadas parciales (EDP) de segundo orden para la componente espacial y de primer orden para la componente temporal, cuya expresión es:
 
 \begin{equation}
-    i\hbar\frac{\partial \Psi(x,t)}{\partial t}=-\frac{\hbar^2}{2m}\frac{\partial^2 \Psi(x,t)}{\partial x^2}+V\Psi(x,t)
+    i\hbar\frac{\partial \Psi(x,t)}{\partial t}=H\Psi(x,t).
     \label{eq:21}
 \end{equation}
-
-Dichas EDPs se denominan parabólicas (la más conocida de este tipo es la ecuación del calor).
-
-\section{Ecuación de continuidad y corriente de probabilidad}
-
-Para garantizar la interpretación estadística de la mecánica cuántica, la norma de la función de onda debe conservarse en el tiempo, lo que implica que la probabilidad total de encontrar la partícula en todo el espacio es constante ($d/dt \int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx = 0$). Esta conservación se expresa mediante la ecuación de continuidad:
+donde $H$ es el operador Hamiltoniano, cuya expresión es:
 \begin{equation}
-\frac{\partial \rho(x,t)}{\partial t}+ \frac{\partial j(x,t)}{\partial x}=0 \label{eq:ec_cont}
+    H=-\frac{\hbar^2}{2m}\frac{\partial^2 }{\partial x^2}+V.
+    \label{eq:h_operador}
+\end{equation}
+siendo el primer término el asociado a la parte cinética y $V$ el potencial.
+
+\section{Ecuación de Schrödinger independiente del tiempo} \label{sec:esit}
+
+Supongamos que el potencial de \ref{eq:21} es independiente del tiempo y únicamente de la posición, es decir, $V=V(x)$. Entonces \ref{eq:21} se convierte en:
+\begin{equation}
+    i\hbar\frac{\partial \Psi(x)}{\partial t}=-\frac{\hbar^2}{2m}\frac{\partial^2 \Psi(x)}{\partial x^2}+V\Psi(x). \label{eq:esit}
+\end{equation}
+Se cumple la siguiente ecuación de autovalores:
+\begin{equation}
+    H\Psi=E\Psi. \label{eq:autovalores}
+\end{equation}
+donde $E$ es la energía del estado. Para llegar a la expresión de \ref{eq:esit} se puede llegar a partir de \ref{eq:21}. Podríamos recurrir a la resolución de dicha EDP mediante el método de separación de variables, de modo que la solución tendrá la siguiente forma:
+
+\begin{equation}
+    \Psi(x,t)=\psi(x)\phi(t). \label{eq:22}
 \end{equation}
 
-donde $\rho(x,t) = |\Psi(x,t)|^2 = \Psi^*(x,t)\Psi(x,t)$ es la densidad de probabilidad espacial, y $j(x,t)$ representa la \textbf{densidad de corriente de probabilidad}, que mide el flujo de probabilidad por unidad de tiempo.
+Sustituyendo en \ref{eq:21} y operando se llega a que (demostración completa en \cite{bransden2000quantum}):
+
+\begin{equation}
+    \phi(t)=e^{-\frac{i}{\hbar}Et}\equiv U(t). \label{eq:23}
+\end{equation}
+
+siendo $U(t)$ el conocido como operador evolución temporal.
+
+Las soluciones de la ecuación de Schrödinger independiente del tiempo (ESIT) son las funciones espaciales $\psi(x)$ que describen los estados estacionarios de un sistema cuántico. En estos estados, la densidad de probabilidad no cambia con el tiempo, es decir, $|\psi(x,t)|^2=|\psi(x)|^2$. Además, son autofunciones del Hamiltoniano ya que cumplen \ref{eq:autovalores}.
+
+
+\section{Interpretación probabilística} \label{sec:interpretacion_prob}
+La interpretación probabilística en la mecánica cuántica establece que la función de onda $\Psi(x,t)$ no representa una magnitud física observable directamente, sino una amplitud de probabilidad. La cantidad físicamente significativa es su módulo al cuadrado:
+\begin{equation}
+    \rho(x,t) = |\Psi(x,t)|^2 = \Psi^*(x,t)\Psi(x,t).
+\end{equation}
+donde $\rho(x,t)$ es la densidad de probabilidad. Al tratarse de una probabilidad debe cumplirse la condición de normalización, es decir, que la probabilidad de encontrar a la partícula en cualquier punto del espacio debe ser igual a 1:
+\begin{equation}
+    \int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx =1.
+\end{equation}
+También se puede definir la corriente de probabilidad, que mide el flujo de probabilidad por unidad de tiempo:
+\begin{equation}
+j(x,t) = \frac{\hbar}{2mi} \left( \Psi^* \frac{\partial \Psi}{\partial x} - \Psi \frac{\partial \Psi^*}{\partial x} \right) = \frac{\hbar}{m} \text{Im} \left( \Psi^* \frac{\partial \Psi}{\partial x} \right). \label{eq:dens_corriente}
+\end{equation}
+
+Para garantizar la interpretación estadística de la mecánica cuántica, la norma de la función de onda debe conservarse en el tiempo, lo que implica que la probabilidad total de encontrar la partícula en todo el espacio es constante ($d/dt \int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx = 0$).
+\\
+A partir de la ESDT (demostración en \cite{bransden2000quantum}) se puede llegar a la denomina ecuación de continuidad, cuya expresión es:
+\begin{equation}
+\frac{\partial \rho(x,t)}{\partial t}+ \frac{\partial j(x,t)}{\partial x}=0. \label{eq:ec_cont}
+\end{equation}
+Por ejemplo, si $\frac{\partial \rho}{\partial t}$, la probabilidad aumenta porque entra más flujo del que sale; y viceversa.
 
 Para deducir la expresión de $j(x,t)$ multiplicamos la ESDT por $\Psi^*(x,t)$:
 \begin{equation}
-i\hbar \Psi^* \frac{\partial \Psi}{\partial t} = -\frac{\hbar^2}{2m} \Psi^* \frac{\partial^2 \Psi}{\partial x^2} + V(x)\Psi^*\Psi
+i\hbar \Psi^* \frac{\partial \Psi}{\partial t} = -\frac{\hbar^2}{2m} \Psi^* \frac{\partial^2 \Psi}{\partial x^2} + V(x)\Psi^*\Psi.
 \end{equation}
 
 Tomando el complejo conjugado de la ecuación de Schrödinger y multiplicando por $\Psi(x,t)$, obtenemos:
 \begin{equation}
--i\hbar \Psi \frac{\partial \Psi^*}{\partial t} = -\frac{\hbar^2}{2m} \Psi \frac{\partial^2 \Psi^*}{\partial x^2} + V(x)\Psi\Psi^*
+-i\hbar \Psi \frac{\partial \Psi^*}{\partial t} = -\frac{\hbar^2}{2m} \Psi \frac{\partial^2 \Psi^*}{\partial x^2} + V(x)\Psi\Psi^*.
 \end{equation}
 
 Restando ambas ecuaciones y aislando la derivada temporal, el término del potencial $V(x)$ (asumiendo que es real) se cancela, resultando en:
 \begin{equation}
-\frac{\partial}{\partial t}(\Psi^*\Psi) = \frac{i\hbar}{2m} \left( \Psi^* \frac{\partial^2 \Psi}{\partial x^2} - \Psi \frac{\partial^2 \Psi^*}{\partial x^2} \right) = -\frac{\partial}{\partial x} \left[ \frac{\hbar}{2m i} \left( \Psi^* \frac{\partial \Psi}{\partial x} - \Psi \frac{\partial \Psi^*}{\partial x} \right) \right]
+\frac{\partial}{\partial t}(\Psi^*\Psi) = \frac{i\hbar}{2m} \left( \Psi^* \frac{\partial^2 \Psi}{\partial x^2} - \Psi \frac{\partial^2 \Psi^*}{\partial x^2} \right) = -\frac{\partial}{\partial x} \left[ \frac{\hbar}{2m i} \left( \Psi^* \frac{\partial \Psi}{\partial x} - \Psi \frac{\partial \Psi^*}{\partial x} \right) \right].
 \end{equation}
 
 Comparando directamente con la ecuación de continuidad, identificamos la densidad de corriente de probabilidad en 1D como:
+$$
+j(x,t) = \frac{\hbar}{2mi} \left( \Psi^* \frac{\partial \Psi}{\partial x} - \Psi \frac{\partial \Psi^*}{\partial x} \right) = \frac{\hbar}{m} \text{Im} \left( \Psi^* \frac{\partial \Psi}{\partial x} \right). 
+$$
+
+obteniendo \ref{eq:dens_corriente}
+
+
+
+
+
+
+
+\section{Paquetes de onda} \label{sec:paquetesdeonda}
+Una onda plana del estilo $\psi(x,t)= A e^{i(kx-\omega t)}$ no es normalizable. Por lo que construimos un paquete de ondas mediante la superposición de ondas planas con distintos números de onda $k$.\newline
+El estado inicial de referencia será el \textbf{paquete de ondas gaussiano}, definido en $t=0$ como:
+\[
+\Psi(x,0) = \frac{1}{(2\pi \sigma_0^2)^{1/4}} \exp\left( -\frac{(x-x_0)^2}{2\sigma_0^2} \right) \exp(ik_0 x).
+\]
+donde $x_0$ es la posición inicial, $\sigma_0$ es la anchura inicial y $p_0 = \hbar k_0$ es el momento medio inicial (si $k_0>0$ el paquete viaja hacia la derecha y si $k_0<0$ viaja hacia la izquierda). El estudio de su evolución nos permite establecer parámetros que serán analizados mediante simulación numérica posteriormente.
+\subsection{Función de onda en el espacio de momentos}
+La función de onda en el espacio de momentos $\Phi(k,0)$ se obtiene mediante la transformada de Fourier de la función de onda en el espacio de posiciones $\Psi(x,0)$.
 \begin{equation}
-j(x,t) = \frac{\hbar}{2mi} \left( \Psi^* \frac{\partial \Psi}{\partial x} - \Psi \frac{\partial \Psi^*}{\partial x} \right) = \frac{\hbar}{m} \text{Im} \left( \Psi^* \frac{\partial \Psi}{\partial x} \right) \label{dens_corriente}
+\Phi(p,0) = \frac{1}{\sqrt{2\pi\hbar}} \int_{-\infty}^{\infty} \Psi(x,0) e^{-\frac{ipx}{\hbar}} dx. \label{eq:funconda_esp_mom_0}
 \end{equation}
+La resolución detallada de las expresiones se encuentra en \ref{eqanexo:fourier}
+La expresión para el paquete gaussiano es:
+\begin{equation}
+\Phi(p,0) = \left( \frac{\sigma_0^2}{\pi\hbar^2} \right)^{1/4} e^{-\frac{\sigma_0^2(p-p_0)^2}{2\hbar^2}} e^{-\frac{i(p-p_0)x_0}{\hbar}}. \label{eq:expresion_phi_0}
+\end{equation}
+Sabiendo que $p=\hbar k$:
+\begin{equation}
+    \Phi(k,0) = \left( \frac{\sigma_0^2}{\pi} \right)^{1/4} e^{-\frac{\sigma_0^2 (k-k_0)^2}{2}} e^{-i(k-k_0)x_0}.
+\end{equation}
+la densidad de probabilidad en el espacio de momentos es:
+\begin{equation}
+|\Phi(p,0)|^2 = \sqrt{\frac{\sigma_0^2}{\pi\hbar^2}} e^{-\frac{\sigma_0^2(p-p_0)^2}{\hbar^2}}. \label{eq:funconda_p}
+\end{equation}
+o equivalentemente:
+\begin{equation}
+|\Phi(k,0)|^2 = \sqrt{\frac{\sigma_0^2}{\pi}} e^{-{\sigma_0^2(k-k_0)^2}}.
+\end{equation}
+
+Esta ecuación representa una distribución normalizada respecto a la variable $p$, centrada en el momento lineal medio $p_0$. Comparando con la forma estándar de una gaussiana estadística, la desviación estándar del paquete en el espacio de momentos ($\sigma_p$) es exactamente:
+\begin{equation}
+\sigma_p = \frac{\hbar}{\sigma_0},\qquad \sigma_k = \frac{1}{\sigma_0}.
+\end{equation}
+
+\subsection{Evolución temporal de la función de onda}
+Podemos hallar la expresión de la función de onda evolucionada en el tiempo integrando en el espacio de momentos. A partir de \ref{eq:funconda_esp_mom_0}:
+\begin{equation}
+    \Psi(x,t) =\frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}e^{\frac{ipx}{\hbar}}\phi(p,0)e^{-\frac{iEt}{\hbar}}dp.
+\end{equation}
+Sustiuyendo $\phi(p,0)$ (obtenida en \ref{eq:expresion_phi_0}) y teniendo en cuenta que $E=\frac{p^2}{2m}$:
+$$\Psi(x,t) = \frac{1}{\sqrt{2\pi\hbar}}\left(\frac{\sigma_0^{2}}{\pi\hbar^{2}}\right)^{1/4}\int_{-\infty}^{\infty}dpe^{-\frac{\sigma_0^{2}}{2\hbar^{2}}(p_{0}-p)^{2}}e^{-\frac{i(p-p_0)x_0}{\hbar}}e^{\frac{i}{\hbar}\left(px-\frac{p^{2}}{2m}t\right)}.$$
+La integral se puede reescribir como:
+$$\Psi(x,t) = \frac{1}{\sqrt{2\pi\hbar}}\left(\frac{\sigma_0^{2}}{\pi\hbar^{2}}\right)^{1/4}\int_{-\infty}^{\infty}dpe^{-\frac{\sigma_0^{2}}{2\hbar^{2}}\left(1+i\frac{\hbar t}{m\sigma_0^{2}}\right)p^{2} + \left(\frac{i(x-x_0)+\sigma_0^{2}k_{0}}{\hbar}\right)p - \frac{\sigma_0^{2}k_{0}^{2}}{2} + ik_0x_0}.$$
+Definimos la constante compleja $\gamma = \sqrt{1+i\frac{\hbar t}{m\sigma_0^{2}}} \implies \gamma^{2} = \left(1+i\frac{\hbar t}{m\sigma_0^{2}}\right)$, cuyo módulo al cuadrado es: $|\gamma|^{2} = \gamma\gamma^{*} = \sqrt{1+\frac{\hbar^{2}t^{2}}{m^{2}\sigma_0^{4}}}$. Nuevamente, sustituyendo:
+$$\Psi(x,t) = \frac{1}{\sqrt{2\pi\hbar}}\left(\frac{\sigma_0^{2}}{\pi\hbar^{2}}\right)^{1/4}\int_{-\infty}^{\infty}dpe^{-\frac{\sigma_0^{2}\gamma^{2}}{2\hbar^{2}}p^{2} + \left(\frac{i(x-x_0)+\sigma_0^{2}k_{0}}{\hbar}\right)p - \frac{\sigma_0^{2}k_{0}^{2}}{2} + ik_0x_0}.$$
+Resolviendo la integral gaussiana llegamos finalmente a:
+\begin{equation}
+\Psi(x,t) = \left(\frac{1}{\pi \sigma_0^{2}}\right)^{1/4}\frac{1}{\gamma}e^{\left( ik_0x_0 -\frac{1}{\gamma^{2}}\left[\frac{(x-x_0)^{2}}{2\sigma_0^{2}}-ik_{0}(x-x_0)+i\frac{t\hbar k_{0}^{2}}{2m}\right]\right)}.
+\end{equation}
+También podemos hallar $\Phi(p,t) = \Phi(p,0) e^{-\frac{iEt}{\hbar}} = \Phi(p,0) e^{-i\frac{p^2 t}{2m\hbar}}$:
+\begin{equation}
+    \Phi(p,t) = \left( \frac{\sigma_0^2}{\pi\hbar^2} \right)^{1/4} e^{\left( -\frac{\sigma_0^2(p-p_0)^2}{2\hbar^2} - \frac{i(p-p_0)x_0}{\hbar} - i\frac{p^2t}{2m\hbar} \right)}.
+\end{equation}
+
+
+\subsection{Conservación de la energía}
+El valor esperado de la energía es:
+\begin{equation}
+\begin{split}
+\langle E \rangle & =\frac{(-i\hbar)^2}{2m}\int_{-\infty}^{\infty} \Psi^*(x,0)\,\frac{d^2}{dx^2}\Psi(x,0)\ dx \\
+ & = \frac{-\hbar^{2}|A|^{2}}{2m}\int_{-\infty}^{\infty}e^{-\frac{x^{2}}{2\sigma_0^{2}}-ik_{0}x} e^{-\frac{x^{2}}{2\sigma_0^{2}}+ik_{0}x} \left[\left(ik_{0}-\frac{x}{\sigma_0^{2}}\right)^{2}-\frac{1}{\sigma_0^{2}}\right]dx \\
+ & = -\frac{\hbar^2 |A|^2}{2m}\int_{-\infty}^{\infty}e^{-\frac{x^2}{\sigma_0^2}}\left(-k_0^2 + \frac{x^2}{\sigma_0^4}- \frac{1}{\sigma_0^2}+ \frac{2ik_0 x}{\sigma_0}\right) dx \\
+ & =-\frac{\hbar^2 |A|^2}{2m}\left\{\frac{\sqrt{\pi}}{2\sigma_0}\left( \frac{1}{\sigma_0^2} + k_0^2 \right)\sigma_0\sqrt{\pi}\right\}\\
+ & = \frac{\hbar^2}{4m\sigma_0^2} + \frac{\hbar^2 k_0^2}{2m}. \label{eq:valesp_energia_continua}
+\end{split}
+\end{equation}
+donde el término $\frac{\hbar^2 k_0^2}{2m}$ representa la energía libre de una onda y el término $\frac{\hbar^2}{4ma^2}$ es el término asociado a la dispersión del paquete gaussiano.
+
+\subsection{Conservación de la norma / Unitaridad}
+Como se ha explicado en \ref{sec:interpretacion_prob}, la probabilidad de encontrar a la partícula en todo el espacio debe ser siempre igual a 1. Dado que el Hamiltoniano es un operador hermítico, la evolución temporal de la Ecuación de Schrödinger es unitaria, lo que provoca que:
+\[
+\int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx = 1 \quad \forall t.
+\]
+
+
+\subsection{Posición y Teorema de Ehrenfest}
+El centro del paquete de ondas representa el valor esperado de la posición de la partícula $\langle \hat{x} \rangle$. Según el Teorema de Ehrenfest:
+\[
+\frac{d\langle \hat{x} \rangle}{dt} = \frac{\langle \hat{p} \rangle}{m}.
+\]
+Para una partícula libre o bajo un potencial constante, el momento se conserva ($\langle p \rangle = \hbar k$), por lo que el centro del paquete se desplaza con una velocidad constante, conocida como velocidad de grupo ($v_g$):
+\begin{equation} 
+    \langle x \rangle (t) = x_0 + v_g t = x_0 + \frac{\hbar k_0}{m} t. \label{eq:ehrenfest}
+\end{equation}
+
+
+\subsection{Anchura}
+A diferencia de una partícula clásica, un paquete de ondas cuántico libre no mantiene su forma. Debido a que la relación de dispersión para una partícula libre es cuadrática ($E = \frac{\hbar^2 k^2}{2m}$) las componentes de onda con mayor $k$ viajan más rápido que las de menor $k$. Esto provoca un ensanchamiento del paquete.
+Para conocer como la anchura varía con el tiempo podemos aplicar el principio de incertidumbre (sección \ref{sec:heisenberg}) y álgebra de conmutadores.
+$$\Delta x^2(t) = \langle x(t)^2 \rangle - \langle x(t) \rangle^2.$$
+Elevando al cuadrado la ecuación \ref{eq:ehrenfest}:
+$$x(t)^2= \left( x_0 + \frac{p}{m}t \right)^2 = x_0^2 + \frac{p^2}{m^2}t^2 + \frac{t}{m} \big( x_0 p + p x_0 \big).$$
+$$\langle x(t)^2 \rangle= \langle \left( x_0 +  \frac{p}{m}t  \right)^2 \rangle= \langle x_0^2 \rangle + \langle \frac{p^2}{m^2} \rangle t^2 + \frac{t}{m} \langle x_0 p + p x_0 \rangle.$$
+Pero $\langle x_0p + p x_0 \rangle = 0$ (demostración en \ref{eqanexo:x0p}). En $t=0$ asumimos que el paquete está en el origen ($\langle x_0 \rangle = 0$ ) y en el reposo ($\langle p_0 \rangle = 0$). Teniendo en cuenta que para cualquier operador $A$ la incertidumbre es:
+\begin{equation}
+    \Delta A^2= \langle A^2 \rangle - \langle A \rangle^2.
+\end{equation}
+Aplicado a este caso:
+\begin{equation}
+    \Delta x^2(t) = \Delta x_0^2 + \frac{\Delta p_0^2}{m^2}t^2. \label{eq:anchura1}
+\end{equation}
+En el caso de mínima incertidumbre: $$\Delta x_0 \Delta p_0 = \frac{\hbar}{2} \implies \Delta p_0^2 = \frac{\hbar^2}{4\Delta x_0^2}.$$
+Por lo que podemos rescribir la ecuación \ref{eq:anchura1} como:
+\begin{equation}
+    \Delta x^2(t) = \Delta x_0^2 +\frac{\hbar^2 t^2}{4m^2 \Delta x_0^2} = \Delta x_0^2 \left[1 +\left( \frac{\hbar t}{2m\Delta x_0^2}\right)^2\right]. \label{eq:anchura2}
+\end{equation}
+En una distribucón gaussiana la probabilidad viene dada por: $$P(x) =\frac{1}{\sqrt{2\pi}\Delta x} e^{-\frac{1}{2}\left( \frac{x - x_0}{\Delta x} \right)^2 }.$$
+siendo $\Delta x$ la incertidumbre que coincide con la desviación estándar. La densidad de probabilidad para nuestro paquete gaussiano toma la siguiente forma:
+\begin{equation}
+    |\Psi(x,0)|^2 =\frac{1}{\sqrt{\pi}\sigma} e^{ -\left( \frac{x - x_0}{\sigma} \right)^2 }.
+\end{equation}
+Entonces:
+\begin{equation}
+    \Delta x^2 = \frac{\sigma^2}{2} \implies \Delta x = \frac{\sigma}{\sqrt{2}}. \label{eq:anchura3}
+\end{equation}
+Teniendo en cuenta \ref{eq:anchura3}:
+$$\frac{\sigma(t)^2}{2} = \frac{\sigma_0^2}{2} \left[ 1 + \left( \frac{\hbar t}{2m (\sigma_0^2 / 2)} \right)^2 \right].$$
+Entonces la anchura en función del tiempo dada por:
+\begin{equation}
+\sigma(t) = \sigma_0 \sqrt{1 + \left( \frac{\hbar t}{2m\sigma_0^2} \right)^2}.
+\end{equation}
+Esta expresión muestra que el paquete se ensancha más rápido cuanto más estrecho sea inicialmente.
+\subsection{Altura}
+Como consecuencia de la conservación de la norma (el área bajo la curva de probabilidad $|\Psi|^2$ debe ser constante), si el paquete aumenta su anchura, su amplitud máxima debe disminuir. La altura máxima se encuentra exactamente en su centro ($x = \langle x \rangle$).\\
+La altura máxima en $t=0$ y por lo tanto en $x=x_0$ es directamente el factor de normalización, luego:
+\begin{equation}
+    |\Psi_{\text{max}}(t=0)|^2 = \frac{1}{\sqrt{\pi}\sigma_0}.
+\end{equation}
+Luego la altura máxima evolucionará como:
+\begin{equation}
+    |\Psi_{\text{max}}(t)|^2 = \frac{1}{\sqrt{\pi}\sigma(t)}.
+\end{equation}
+
+Por lo tanto, la amplitud de la función de onda decae como $1/\sqrt{\sigma(t)}$.
+
+\subsection{Principio de incertidumbre de Heisenberg} \label{sec:heisenberg}
+Una de las razones por las que hemos escogido el paquete gaussiano es porque minimiza la incertidumbre.
+No podemos conocer simultáneamente el par de variables posición y momento. Matemáticamente:
+$$\Delta x\Delta p \geq \frac{\hbar}{2}.$$
+Para nuestro paquete gaussiano sabemos que se cumple la igualdad \ref{eq:anchura3} y si comparamos \ref{eq:funconda_p} con una distribución gaussiana obtenemos $\Delta p=\frac{\hbar}{\sqrt{2}\sigma}$. Por lo que:
+\begin{equation}
+    \Delta x_0\Delta p_0=\frac{\sigma_0}{\sqrt{2}}\frac{\hbar}{\sqrt{2}\sigma_0}=\frac{\hbar}{2}.
+\end{equation}
+\\
+En una partícula libre $p$ conmuta con $H=\frac{p^2}{2m}$, es decir, $[p,H]=0$ (demostración en \ref{eqanexo:pH}). Por lo que $p$ es una constante del movimiento y su valor es constante respecto al tiempo: $p(t)=p_0\implies \Delta p(t)=\Delta p_0$\\
+Entonces sustituyendo \ref{eq:anchura2} en el producto de incertidumbres:
+$$\Delta x(t)\Delta p(t)=\left[ \Delta x_0\sqrt{1+\left(\frac{\hbar t}{2m(\Delta x_0)^2}\right)^2} \right] \Delta p_0.$$
+Si estamos en mínima incertidumbre: $\Delta x_0\Delta p_0 = \frac{\hbar}{2}$. Sustituyendo dicha relación:
+\begin{equation}
+\Delta x(t)\Delta p(t)=\frac{\hbar}{2}\sqrt{1+\left(\frac{\hbar t}{2m(\Delta x_0)^2}\right)^2}.
+\end{equation}
+
+
+
+
+
+
+
+
+
+
+
+\section{Potenciales unidimensionales} \label{sec:potenciales1D}
+
+La forma matemática de estas soluciones y de sus energías dependen del potencial $V(x)$, por lo que las ecuaciones diferenciales a resolver y sus condiciones de contorno también dependerán de él.
+\subsubsection{Comportamiento local de la función de onda}
+\begin{itemize}
+    \item En regiones donde $E>V(x)$, la solución es de tipo oscilatorio.
+    \item En regiones donde $E<V(x)$, la solución es de tipo exponencial.
+\end{itemize}
+\subsubsection{Estados ligados y de dispersión}
+\begin{itemize}
+    \item \textbf{Estados ligados}. Ocurren cuando $E<V(-\infty)$ y $E<V(+\infty)$. La partícula queda confinada espacialmente. Las condiciones de contorno exigen que $\psi(x)\rightarrow0$ cuando $x\rightarrow\pm\infty$, lo que provoca que el espectro de energía sea discreto (cuantizado).
+    \item \textbf{Estados de dispersión}. También llamados estados de scattering. En ellos la energía supera al potencial en al menos uno de los límites ($x\rightarrow\pm\infty$). La partícula puede escapar o venir desde el exterior. En estos casos, la partícula puede adoptar cualquier valor de energía, por lo que el espectro de energía es continuo.
+\end{itemize}
+
+Nos limitaremos a estudiar los estados de dispersión.
 
 \subsection{Coeficientes de reflexión y transmisión en problemas de dispersión}
 
@@ -63,172 +294,6 @@ En las simulaciones numéricas del Capítulo \ref{cap:resultados}, estos coefici
 \begin{equation}
     T = \int_{x_{der}}^{\infty} |\psi(x, t_{final})|^2 dx \label{eq:coef_t}
 \end{equation}
-
-
-\section{Paquetes de onda} \label{sec:paquetesdeonda}
-Una onda plana del estilo $\psi(x,t)= A e^{i(kx-\omega t)}$ no es normalizable. Por lo que construimos un paquete de ondas mediante la superposición de ondas planas con distintos números de onda $k$.\newline
-El estado inicial de referencia será el \textbf{paquete de ondas gaussiano}, definido en $t=0$ como:
-\[
-\Psi(x,0) = \frac{1}{(2\pi \sigma_0^2)^{1/4}} \exp\left( -\frac{(x-x_0)^2}{2\sigma_0^2} \right) \exp(ik_0 x)
-\]
-donde $x_0$ es la posición inicial, $\sigma_0$ es la anchura inicial y $p_0 = \hbar k_0$ es el momento medio inicial (si $k_0>0$ el paquete viaja hacia la derecha y si $k_0<0$ viaja hacia la izquierda). El estudio de su evolución nos permite establecer parámetros que serán analizados mediante simulación numérica posteriormente.
-\subsection{Función de onda en el espacio de momentos}
-La función de onda en el espacio de momentos $\Phi(k,0)$ se obtiene mediante la transformada de Fourier de la función de onda en el espacio de posiciones $\Psi(x,0)$.
-\begin{equation}
-\Phi(p,0) = \frac{1}{\sqrt{2\pi\hbar}} \int_{-\infty}^{\infty} \Psi(x,0) e^{-\frac{ipx}{\hbar}} dx
-\end{equation}
-La resolución detallada de las expresiones se encuentra en \ref{eqanexo:fourier}
-La expresión para el paquete gaussiano es:
-\begin{equation}
-\Phi(p,0) = \left( \frac{\sigma_0^2}{\pi\hbar^2} \right)^{1/4} e^{-\frac{\sigma_0^2(p-p_0)^2}{2\hbar^2}} e^{-i(p-p_0)x_0/\hbar}
-\end{equation}
-Sabiendo que $p=\hbar k$:
-\begin{equation}
-    \Phi(k,0) = \left( \frac{\sigma_0^2}{\pi} \right)^{1/4} e^{-\frac{\sigma_0^2 (k-k_0)^2}{2}} e^{-i(k-k_0)x_0}
-\end{equation}
-la densidad de probabilidad en el espacio de momentos es:
-\begin{equation}
-|\Phi(p,0)|^2 = \sqrt{\frac{\sigma_0^2}{\pi\hbar^2}} e^{-\frac{\sigma_0^2(p-p_0)^2}{\hbar^2}} \label{eq:funconda_p}
-\end{equation}
-o equivalentemente:
-\begin{equation}
-|\Phi(k,0)|^2 = \sqrt{\frac{\sigma_0^2}{\pi}} e^{-{\sigma_0^2(k-k_0)^2}}
-\end{equation}
-
-Esta ecuación representa una distribución normalizada respecto a la variable $p$, centrada en el momento lineal medio $p_0$. Comparando con la forma estándar de una gaussiana estadística, la desviación estándar del paquete en el espacio de momentos ($\sigma_p$) es exactamente:
-\begin{equation}
-\sigma_p = \frac{\hbar}{2\sigma_0},\qquad \sigma_k = \frac{1}{2\sigma_0}
-\end{equation}
-
-\subsection{Conservación de la energía}
-El valor esperado de la energía es:
-\begin{equation}
-\begin{split}
-\langle E \rangle & =\frac{(-i\hbar)^2}{2m}\int_{-\infty}^{\infty} \Psi^*(x,0)\,\frac{d^2}{dx^2}\Psi(x,0)\ dx \\
- & = -\frac{\hbar^2 |A|^2}{2m}\int_{-\infty}^{\infty}e^{-\frac{x^2}{\sigma_0^2}}\left(-k_0^2 + \frac{x^2}{\sigma_0^4}- \frac{1}{\sigma_0^2}+ \frac{2ik_0 x}{\sigma_0}\right) dx \\
- & =-\frac{\hbar^2 |A|^2}{2m}\left\{\frac{\sqrt{\pi}}{2\sigma_0}\left( \frac{1}{\sigma_0^2} + k_0^2 \right)\sigma_0\sqrt{\pi}\right\}\\
- & = \frac{\hbar^2}{4m\sigma_0^2} + \frac{\hbar^2 k_0^2}{2m} \label{eq:valesp_energia_continua}
-\end{split}
-\end{equation}
-donde el término $\frac{\hbar^2 k_0^2}{2m}$ representa la energía libre de una onda y el término $\frac{\hbar^2}{4ma^2}$ es el término asociado a la dispersión del paquete gaussiano.
-
-\subsection{Conservación de la norma / Unitaridad}
-La probabilidad de encontrar a la partícula en todo el espacio debe ser siempre igual a 1. Dado que el Hamiltoniano es un operador hermítico, la evolución temporal de la Ecuación de Schrödinger es unitaria, lo que provoca que:
-\[
-\int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx = 1 \quad \forall t
-\]
-
-
-\subsection{Posición y Teorema de Ehrenfest}
-El centro del paquete de ondas representa el valor esperado de la posición de la partícula $\langle \hat{x} \rangle$. Según el Teorema de Ehrenfest:
-\[
-\frac{d\langle \hat{x} \rangle}{dt} = \frac{\langle \hat{p} \rangle}{m}
-\]
-Para una partícula libre o bajo un potencial constante, el momento se conserva ($\langle p \rangle = \hbar k$), por lo que el centro del paquete se desplaza con una velocidad constante, conocida como velocidad de grupo ($v_g$):
-\begin{equation} 
-    \langle x \rangle (t) = x_0 + v_g t = x_0 + \frac{\hbar k_0}{m} t \label{eq:ehrenfest}
-\end{equation}
-
-
-\subsection{Anchura}
-A diferencia de una partícula clásica, un paquete de ondas cuántico libre no mantiene su forma. Debido a que la relación de dispersión para una partícula libre es cuadrática ($E = \frac{\hbar^2 k^2}{2m}$) las componentes de onda con mayor $k$ viajan más rápido que las de menor $k$. Esto provoca un ensanchamiento del paquete.
-Para conocer como la anchura varía con el tiempo podemos aplicar el principio de incertidumbre (sección \ref{sec:heisenberg}) y álgebra de conmutadores.
-$$\Delta x^2(t) = \langle x(t)^2 \rangle - \langle x(t) \rangle^2$$
-Elevando al cuadrado la ecuación \ref{eq:ehrenfest}:
-$$x(t)^2= \left( x_0 + \frac{p}{m}t \right)^2 = x_0^2 + \frac{p^2}{m^2}t^2 + \frac{t}{m} \big( x_0 p + p x_0 \big)$$
-$$\langle x(t)^2 \rangle= \langle \left( x_0 +  \frac{p}{m}t  \right)^2 \rangle= \langle x_0^2 \rangle + \langle \frac{p^2}{m^2} \rangle t^2 + \frac{t}{m} \langle x_0 p + p x_0 \rangle$$
-Pero $\langle x_0p + p x_0 \rangle = 0$ (demostración en \ref{eqanexo:x0p}). En $t=0$ asumimos que el paquete está en el origen ($\langle x_0 \rangle = 0$ ) y en el reposo ($\langle p_0 \rangle = 0$). Teniendo en cuenta que para cualquier operador $A$ la incertidumbre es:
-\begin{equation}
-    \Delta A^2= \langle A^2 \rangle - \langle A \rangle^2
-\end{equation}
-Aplicado a este caso:
-\begin{equation}
-    \Delta x^2(t) = \Delta x_0^2 + \frac{\Delta p_0^2}{m^2}t^2 \label{eq:anchura1}
-\end{equation}
-En el caso de mínima incertidumbre: $$\Delta x_0 \Delta p_0 = \frac{\hbar}{2} \implies \Delta p_0^2 = \frac{\hbar^2}{4\Delta x_0^2}$$
-Por lo que podemos rescribir la ecuación \ref{eq:anchura1} como:
-\begin{equation}
-    \Delta x^2(t) = \Delta x_0^2 +\frac{\hbar^2 t^2}{4m^2 \Delta x_0^2} = \Delta x_0^2 \left[1 +\left( \frac{\hbar t}{2m\Delta x_0^2}\right)^2\right] \label{eq:anchura2}
-\end{equation}
-En una distribucón gaussiana la probabilidad viene dada por: $$P(x) =\frac{1}{\sqrt{2\pi}\Delta x} e^{-\frac{1}{2}\left( \frac{x - x_0}{\Delta x} \right)^2 }$$
-siendo $\Delta x$ la incertidumbre que coincide con la desviación estándar. La densidad de probabilidad para nuestro paquete gaussiano toma la siguiente forma:
-\begin{equation}
-    |\Psi(x,0)|^2 =\frac{1}{\sqrt{\pi}\sigma} e^{ -\left( \frac{x - x_0}{\sigma} \right)^2 }
-\end{equation}
-Entonces:
-\begin{equation}
-    \Delta x^2 = \frac{\sigma^2}{2} \implies \Delta x = \frac{\sigma}{\sqrt{2}} \label{eq:anchura3}
-\end{equation}
-Teniendo en cuenta \ref{eq:anchura3}:
-$$\frac{\sigma(t)^2}{2} = \frac{\sigma_0^2}{2} \left[ 1 + \left( \frac{\hbar t}{2m (\sigma_0^2 / 2)} \right)^2 \right]$$
-Entonces la anchura en función del tiempo dada por:
-\begin{equation}
-\sigma(t) = \sigma_0 \sqrt{1 + \left( \frac{\hbar t}{2m\sigma_0^2} \right)^2}
-\end{equation}
-Esta expresión muestra que el paquete se ensancha más rápido cuanto más estrecho sea inicialmente.
-\subsection{Altura}
-Como consecuencia de la conservación de la norma (el área bajo la curva de probabilidad $|\Psi|^2$ debe ser constante), si el paquete aumenta su anchura, su amplitud máxima debe disminuir. La altura máxima se encuentra exactamente en su centro ($x = \langle x \rangle$).\\
-La altura máxima en $t=0$ y por lo tanto en $x=x_0$ es directamente el factor de normalización, luego:
-\begin{equation}
-    |\Psi_{\text{max}}(t=0)|^2 = \frac{1}{\sqrt{\pi}\sigma_0}
-\end{equation}
-Luego la altura máxima evolucionará como:
-\begin{equation}
-    |\Psi_{\text{max}}(t)|^2 = \frac{1}{\sqrt{\pi}\sigma(t)}
-\end{equation}
-
-Por lo tanto, la amplitud de la función de onda decae como $1/\sqrt{\sigma(t)}$.
-
-\subsection{Principio de incertidumbre de Heisenberg} \label{sec:heisenberg}
-Una de las razones por las que hemos escogido el paquete gaussiano es porque minimiza la incertidumbre.
-No podemos conocer simultáneamente el par de variables posición y momento. Matemáticamente:
-$$\Delta x\Delta p \geq \frac{\hbar}{2}$$
-Para nuestro paquete gaussiano sabemos que se cumple la igualdad \ref{eq:anchura3} y si comparamos \ref{eq:funconda_p} con una distribución gaussiana obtenemos $\Delta p=\frac{\hbar}{\sqrt{2}\sigma}$. Por lo que:
-\begin{equation}
-    \Delta x_0\Delta p_0=\frac{\sigma_0}{\sqrt{2}}\frac{\hbar}{\sqrt{2}\sigma_0}=\frac{\hbar}{2}
-\end{equation}
-\\
-En una partícula libre $p$ conmuta con $H=\frac{p^2}{2m}$, es decir, $[p,H]=0$ (demostración en \ref{eqanexo:pH}). Por lo que $p$ es una constante del movimiento y su valor es constante respecto al tiempo: $p(t)=p_0\implies \Delta p(t)=\Delta p_0$\\
-Entonces sustituyendo \ref{eq:anchura2} en el producto de incertidumbres:
-$$\Delta x(t)\Delta p(t)=\left[ \Delta x_0\sqrt{1+\left(\frac{\hbar t}{2m(\Delta x_0)^2}\right)^2} \right] \Delta p_0$$
-Si estamos en mínima incertidumbre: $\Delta x_0\Delta p_0 = \frac{\hbar}{2}$. Sustituyendo dicha relación:
-\begin{equation}
-\Delta x(t)\Delta p(t)=\frac{\hbar}{2}\sqrt{1+\left(\frac{\hbar t}{2m(\Delta x_0)^2}\right)^2}
-\end{equation}
-
-
-
-\section{Ecuación de Schrödinger independiente del tiempo} \label{sec:esit}
-Estudiar las soluciones analíticas de la ESIT porque los coeficientes de dispersión $R$ y $T$ servirán para validar la precisión de las simulaciones numéricas del Capítulo \ref{cap:resultados}.\\
-Supongamos que el potencial de \ref{eq:21} es independiente del tiempo y únicamente de la posición, es decir, $V=V(x)$. En este caso podríamos recurrir a la resolución de dicha EDP mediante el método de separación de variables, de modo que la solución tendrá la siguiente forma:
-
-\begin{equation}
-    \Psi(x,t)=\psi(x)\phi(t) \label{eq:22}
-\end{equation}
-
-Sustituyendo en \ref{eq:21} y operando se llega a que (demostración completa en \cite{bransden2000quantum}):
-
-\begin{equation}
-    \phi(t)=e^{-\frac{i}{\hbar}Et}\equiv U(t) \label{eq:23}
-\end{equation}
-
-siendo $U(t)$ el conocido como operador evolución temporal.
-
-Las soluciones de la ecuación de Schrödinger independiente del tiempo (ESIT) son las funciones espaciales $\psi(x)$ que describen los estados estacionarios de un sistema cuántico. En estos estados, la densidad de probabilidad no cambia con el tiempo, es decir, $|\psi(x,t)|^2=|\psi(x)|^2$. Además, son estados con energía bien definida ($H\psi=E\psi$), por lo que son autofunciones del Hamiltoniano.
-
-La forma matemática de estas soluciones y de sus energías dependen del potencial $V(x)$, por lo que las ecuaciones diferenciales a resolver y sus condiciones de contorno también dependerán de él.
-\subsubsection{Comportamiento local de la función de onda}
-\begin{itemize}
-    \item En regiones donde $E>V(x)$, la solución es de tipo oscilatorio.
-    \item En regiones donde $E<V(x)$, la solución es de tipo exponencial.
-\end{itemize}
-\subsubsection{Estados ligados y de dispersión}
-\begin{itemize}
-    \item \textbf{Estados ligados}. Ocurren cuando $E<V(-\infty)$ y $E<V(+\infty)$. La partícula queda confinada espacialmente. Las condiciones de contorno exigen que $\psi(x)\rightarrow0$ cuando $x\rightarrow\pm\infty$, lo que provoca que el espectro de energía sea discreto (cuantizado).
-    \item \textbf{Estados de dispersión}. También llamados estados de scattering. En ellos la energía supera al potencial en al menos uno de los límites ($x\rightarrow\pm\infty$). La partícula puede escapar o venir desde el exterior. En estos casos, la partícula puede adoptar cualquier valor de energía, por lo que el espectro de energía es continuo.
-\end{itemize}
-
-Nos limitaremos a estudiar los estados de dispersión.
 
 \subsection{Partícula libre}
 
@@ -955,4 +1020,7 @@ Ahora no se pueden calcular $R$ y $T$ de la misma manera que en \ref{eq:coef_r} 
 \begin{equation}
     T=\int_{0}^{t_{final}} j(x_{der},t) dt
 \end{equation}
-donde la expresión de $j$ es \ref{dens_corriente}.
+donde la expresión de $j$ es \ref{eq:dens_corriente}.
+
+
+
