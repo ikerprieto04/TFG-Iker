@@ -23,8 +23,8 @@ hbar=1
 m=1
 
 #Dominio espacial
-nx=8001 #número de puntos espaciales
-L=400
+nx=2001 #número de puntos espaciales
+L=100
 x=np.linspace(-L,L,nx)
 dx=x[1]-x[0] #interespaciado de puntos espaciales
 
@@ -34,7 +34,7 @@ nt=10000 #Número de puntos temporales
 dt=0.01 #Interespaciado de puntos temporales
 
 #Potencial
-potencial='barrera'
+potencial='delta_atractiva'
 V_0=2
 V=seleccion_potencial(x,potencial,V_0)
 
@@ -63,7 +63,7 @@ B=diags([B_lat,B_diag,B_lat],[-1,0,1],format='csc',dtype='complex')
 #Factorización de A
 A_resolver=factorized(A)
 
-k_valores=np.linspace(0.5,3.0,300)
+k_valores=np.linspace(0.5,3.0,100)
 E_valores=(hbar*k_valores)**2/(2*m)
 
 R_sim=[]
@@ -71,15 +71,15 @@ T_sim=[]
 
 #Zona de "integración"
 x_R_potencial=-1
-x_T_potencial=11
+x_T_potencial=1
 
 #Bucle principal
 for i in range(len(k_valores)):
     k=k_valores[i]
     E=E_valores[i]
 
-    x0=-160 #Posición inicial
-    sigma=60 #Ancho del paquete
+    x0=-30 #Posición inicial
+    sigma=10 #Ancho del paquete
     psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k*x)
     norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
     psi=psi/norma #Normalización

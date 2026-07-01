@@ -23,21 +23,21 @@
 \contentsline {subsection}{\numberline {2.4.4}Escalón de bajada}{14}{subsection.2.4.4}%
 \contentsline {subsubsection}{Caso \bm {$E>0$}}{14}{section*.13}%
 \contentsline {subsubsection}{Caso \bm {$0>E>-V_0$}}{15}{section*.14}%
-\contentsline {subsection}{\numberline {2.4.5}Barrera de potencial}{15}{subsection.2.4.5}%
+\contentsline {subsection}{\numberline {2.4.5}Barrera de potencial}{16}{subsection.2.4.5}%
 \contentsline {subsubsection}{Caso \bm {$E>V_0$}}{16}{section*.16}%
-\contentsline {subsubsection}{Caso \bm {$E<V_0$}}{16}{section*.17}%
-\contentsline {subsection}{\numberline {2.4.6}Pozo finito}{17}{subsection.2.4.6}%
+\contentsline {subsubsection}{Caso \bm {$E<V_0$}}{17}{section*.17}%
+\contentsline {subsection}{\numberline {2.4.6}Pozo finito}{18}{subsection.2.4.6}%
 \contentsline {subsection}{\numberline {2.4.7}Delta}{19}{subsection.2.4.7}%
 \contentsline {subsubsection}{Caso Delta repulsiva (\bm {$\alpha >0,\ E>0$})}{19}{section*.20}%
 \contentsline {subsubsection}{Caso Delta atractiva (\bm {$\alpha <0,\ E>0$})}{20}{section*.21}%
 \contentsline {subsection}{\numberline {2.4.8}Otros}{20}{subsection.2.4.8}%
 \contentsline {subsubsection}{Doble barrera}{20}{section*.22}%
-\contentsline {subsubsection}{Doble delta}{21}{section*.23}%
+\contentsline {subsubsection}{Doble delta}{22}{section*.23}%
 \contentsline {subsubsection}{$N$ deltas}{22}{section*.24}%
-\contentsline {subsection}{\numberline {2.4.9}Método WKB}{22}{subsection.2.4.9}%
+\contentsline {subsection}{\numberline {2.4.9}Método WKB}{23}{subsection.2.4.9}%
 \contentsline {subsubsection}{Barrera rectangular}{23}{section*.25}%
 \contentsline {subsubsection}{Barrera suave}{23}{section*.26}%
-\contentsline {subsection}{\numberline {2.4.10}Potenciales absorbentes complejos (CAPs)}{23}{subsection.2.4.10}%
+\contentsline {subsection}{\numberline {2.4.10}Potenciales absorbentes complejos (CAPs)}{24}{subsection.2.4.10}%
 \contentsline {chapter}{\numberline {3}Metodología computacional}{25}{chapter.3}%
 \contentsline {section}{\numberline {3.1}Discretización de $H$ y $\Psi $}{25}{section.3.1}%
 \contentsline {section}{\numberline {3.2}Construcción de $H$}{26}{section.3.2}%
@@ -84,8 +84,8 @@
 \contentsline {subsubsection}{4 deltas}{57}{section*.82}%
 \contentsline {subsubsection}{CAP}{58}{section*.84}%
 \contentsline {subsubsection}{Barrera con CAP}{58}{section*.86}%
-\contentsline {chapter}{\numberline {5}Conclusiones}{59}{chapter.5}%
-\contentsline {chapter}{Conclusions}{60}{chapter*.88}%
-\contentsline {chapter}{Anexos}{62}{section*.90}%
-\contentsline {chapter}{\numberline {A}Demostraciones}{64}{appendix.Alph1}%
-\contentsline {chapter}{\numberline {B}Códigos}{68}{appendix.Alph2}%
+\contentsline {chapter}{\numberline {5}Conclusiones}{60}{chapter.5}%
+\contentsline {chapter}{Conclusions}{61}{chapter*.88}%
+\contentsline {chapter}{Anexos}{63}{section*.90}%
+\contentsline {chapter}{\numberline {A}Demostraciones}{65}{appendix.Alph1}%
+\contentsline {chapter}{\numberline {B}Códigos}{69}{appendix.Alph2}%

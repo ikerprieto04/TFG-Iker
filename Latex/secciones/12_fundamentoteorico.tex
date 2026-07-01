@@ -44,7 +44,7 @@ Las soluciones de la ecuación de Schrödinger independiente del tiempo (ESIT) s
 
 
 \section{Interpretación probabilística} \label{sec:interpretacion_prob}
-La interpretación probabilística en la mecánica cuántica establece que la función de onda $\Psi(x,t)$ no representa una magnitud física observable directamente, sino una amplitud de probabilidad. La cantidad físicamente significativa es su módulo al cuadrado:
+La interpretación probabilística en la mecánica cuántica establece que la función de onda $\Psi(x,t)$ no representa una magnitud física observable directamente, sino una amplitud de probabilidad (\cite{sakurai2020modern}). La cantidad físicamente significativa es su módulo al cuadrado:
 \begin{equation}
     \rho(x,t) = |\Psi(x,t)|^2 = \Psi^*(x,t)\Psi(x,t).
 \end{equation}
@@ -279,20 +279,20 @@ En un experimento de dispersión unidimensional, un paquete de ondas o una onda 
 Los coeficientes de reflexión ($R$) y transmisión ($T$) se definen como la razón entre las magnitudes de los flujos de corriente de probabilidad reflejada y transmitida respecto a la incidente:
 
 \begin{equation}
-R = \left| \frac{j_{\text{r}}}{j_{\text{i}}} \right|, \quad T = \left| \frac{j_{\text{t}}}{j_{\text{i}}} \right|
+R = \left| \frac{j_{\text{r}}}{j_{\text{i}}} \right|, \quad T = \left| \frac{j_{\text{t}}}{j_{\text{i}}} \right|.
 \end{equation}
 
 Debido a la conservación global de la probabilidad  se debe cumplir que:
 \begin{equation}
-R + T = 1
+R + T = 1.
 \end{equation}
 
 En las simulaciones numéricas del Capítulo \ref{cap:resultados}, estos coeficientes se calcularán integrando la densidad de probabilidad $|\Psi(x,t)|^2$ en las regiones correspondientes tras la colisión del paquete de ondas. Para cualquier potencial se puede definir una frontera izquierda y una frontera derecha en las que el potencial esté dentro de estas fronteras. De esta manera los coeficientes de refelxión y transmisión se pueden escribir como:
 \begin{equation}
-    R = \int_{-\infty}^{x_{izq}} |\psi(x, t_{final})|^2 dx \label{eq:coef_r}
+    R = \int_{-\infty}^{x_{izq}} |\psi(x, t_{final})|^2 dx. \label{eq:coef_r}
 \end{equation}
 \begin{equation}
-    T = \int_{x_{der}}^{\infty} |\psi(x, t_{final})|^2 dx \label{eq:coef_t}
+    T = \int_{x_{der}}^{\infty} |\psi(x, t_{final})|^2 dx. \label{eq:coef_t}
 \end{equation}
 
 \subsection{Partícula libre}
@@ -303,7 +303,7 @@ En las simulaciones numéricas del Capítulo \ref{cap:resultados}, estos coefici
 \centering
 \[
 V(x) = 
-0\ \  \forall x
+0\ \  \forall x.
 \]
 \end{minipage}
 \begin{minipage}{0.5\textwidth}
@@ -322,18 +322,19 @@ V(x) =
 \end{tikzpicture}
 \shorthandon{>}\shorthandon{<}  % Reactivar después
 \caption{Partícula libre}
+\label{fig:particula_libre}
 \end{minipage}
 \end{figure}
 
-Al ser el potencial igual a 0, la partícula no experimentará ninguna fuerza ($F=-\frac{dV}{dx}$).
+Tal como se muestra en la Figura \ref{fig:particula_libre} para una partícula libre el potencial es igual a 0, por lo que la partícula no experimentará ninguna fuerza ($F=-\frac{dV}{dx}$).
 La ESIT se convierte en:
-$$\frac{d^2\psi}{dx^2}=-\frac{2mE}{\hbar^2}\psi=-k^2\psi$$
+$$\frac{d^2\psi}{dx^2}=-\frac{2mE}{\hbar^2}\psi=-k^2\psi.$$
 cuya solución es:
-$$\psi(x)=Ae^{ikx}+Be^{-ikx}$$
+$$\psi(x)=Ae^{ikx}+Be^{-ikx}.$$
 Aplicando el operador evolución temporal (\ref{eq:23}):
-$$\Psi(x,t)=Ae^{i(kx-\frac{\hbar k^2}{2m}t)}+Be^{-i(kx+\frac{\hbar k^2}{2m}t)}$$
+$$\Psi(x,t)=Ae^{i(kx-\frac{\hbar k^2}{2m}t)}+Be^{-i(kx+\frac{\hbar k^2}{2m}t)}.$$
 Ambos términos difieren en el signo, por lo que también podemos escribir la solución de la siguiente manera:
-$$\Psi(x,t)=Ae^{i(kx-\frac{\hbar k^2}{2m}t)}$$
+$$\Psi(x,t)=Ae^{i(kx-\frac{\hbar k^2}{2m}t)}.$$
 donde si $k>0$ se trata de una onda viajando hacia la derecha y si $k<0$ está viajando a la izquierda.
 El espectro es un continuo. \newline
 Al extenderse por todo el espacio, estas soluciones ideales no son normalizables, por lo que requiere integrarlas en \textit{paquetes de ondas} localizados.
@@ -347,8 +348,8 @@ Al extenderse por todo el espacio, estas soluciones ideales no son normalizables
 \[
 V(x) = 
 \begin{cases}
-0 & x < 0 \\[8pt]
-V_0 & x > 0
+0 & x < 0. \\[8pt]
+V_0 & x > 0.
 \end{cases}
 \]
 \end{minipage}
@@ -374,34 +375,36 @@ V_0 & x > 0
 \end{tikzpicture}
 \shorthandon{>}\shorthandon{<}  % Reactivar después
 \caption{Potencial escalón}
+\label{fig:potencial_escalon}
 \end{minipage}
 \end{figure}
+El potencial escalón representa una discontinuidad abrupta de energía en el origen, cuyo esquema se muestra en la Figura \ref{fig:potencial_escalon}.
 \subsubsection{Caso $\bm{0<E<V_0}$}
 \begin{itemize}
     \item Región $x<0$ ($V=0$):
     \[
-    \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}
+    \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
     \]
     
     \item Región $x>0$ ($V=V_0$):
     \[
-    \frac{d^2\psi_{II}}{dx^2}-\kappa^2\psi_{II}=0,\quad\text{donde}\quad \kappa^2=\frac{2m(V_0-E)}{\hbar^2}
+    \frac{d^2\psi_{II}}{dx^2}-\kappa^2\psi_{II}=0,\quad\text{donde}\quad \kappa^2=\frac{2m(V_0-E)}{\hbar^2}.
     \]
 \end{itemize}
 Las soluciones generales para cada intervalo son:
 \[
-\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0
+\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
 \]
 \[
-\psi_{II}(x)=Ce^{\kappa x}+De^{-\kappa x}\quad\text{para }x>0
+\psi_{II}(x)=Ce^{\kappa x}+De^{-\kappa x}\quad\text{para }x>0.
 \]
 En la región $x>0$, el término exponencial $e^{\kappa x}$ diverge. Por lo que imponemos que $C=0$.\newline
 De este modo, la solución del sistema se reduce a:
 \[
 \psi(x)=
 \begin{cases}
-Ae^{ikx}+Be^{-ikx} & x<0 \\[4pt]
-De^{-\kappa x} & x>0
+Ae^{ikx}+Be^{-ikx} & x<0. \\[4pt]
+De^{-\kappa x} & x>0.
 \end{cases}
 \]
 Físicamente, $A$ es la amplitud de la onda incidente, $B$ es la amplitud de la onda reflejada, y $D$ corresponde a la onda en la región prohibida.\newline
@@ -409,38 +412,38 @@ Imponemos continuidad de la función de onda y de la primera derivada en $x=0$.
 \begin{itemize}
     \item $\psi_I(0)=\psi_{II}(0)$:
     \[
-    A+B=D
+    A+B=D.
     \]
     
     \item $\psi'_I(0)=\psi'_{II}(0)$:
     \[
-    ikA-ikB=-\kappa D
+    ikA-ikB=-\kappa D.
     \]
 \end{itemize}
 Despejamos $A$ y $B$:
 \[
 \begin{cases}
-A=\frac{1+i\kappa/k}{2}D \\[4pt]
-B=\frac{1-i\kappa/k}{2}D 
+A=\frac{1+i\kappa/k}{2}D. \\[4pt]
+B=\frac{1-i\kappa/k}{2}D.
 \end{cases}
-\Longrightarrow\frac{B}{A}=\frac{1-i\kappa/k}{1+i\kappa/k}=\frac{1-i\sqrt{\frac{V_0}{E}-1}}{1+i\sqrt{\frac{V_0}{E}-1}}
+\Longrightarrow\frac{B}{A}=\frac{1-i\kappa/k}{1+i\kappa/k}=\frac{1-i\sqrt{\frac{V_0}{E}-1}}{1+i\sqrt{\frac{V_0}{E}-1}}.
 \]
 El coeficiente de reflexión ($R$) se define como el cociente entre el flujo de probabilidad reflejado y el incidente.
 \begin{equation}
-R=\frac{v|B|^2}{v|A|^2}=\frac{|B|^2}{|A|^2}
+R=\frac{v|B|^2}{v|A|^2}=\frac{|B|^2}{|A|^2}.
 \end{equation}
 Observando la relación de $B/A$ hallada en el paso anterior, el numerador $(1-i\kappa/k)$ es exactamente el complejo conjugado del denominador $(1+iN/k)$. Por lo tanto,
 \[
-R=1
+R=1.
 \]
 Este resultado indica que ocurre una reflexión total de la partícula.\newline
 El coeficiente de transmisión ($T$) se define como el cociente entre el flujo de probabilidad transmitido y el incidente.
 \begin{equation}
-T=\frac{v'|C|^2}{v|A|^2}
+T=\frac{v'|C|^2}{v|A|^2}.
 \end{equation}
 Puesto que la probabilidad total de las corrientes se debe conservar ($R+T=1$), entonces:
 \[
-T=0
+T=0.
 \]
 
 \subsubsection{Caso \bm{$E>V_0$}}
@@ -448,54 +451,54 @@ T=0
 \begin{itemize}
     \item Región $x<0$ ($V=0$):
     \[
-    \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}
+    \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
     \]
     \item Región $x>0$ ($V=V_0$):
     \[
-    \frac{d^2\psi_{II}}{dx^2}+k'^2\psi_{II}=0,\quad\text{donde}\quad k'^2=\frac{2m(E-V_0)}{\hbar^2}
+    \frac{d^2\psi_{II}}{dx^2}+k'^2\psi_{II}=0,\quad\text{donde}\quad k'^2=\frac{2m(E-V_0)}{\hbar^2}.
     \]
 \end{itemize}
 Las soluciones generales para cada intervalo son:
 \[
-\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0
+\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
 \]
 \[
-\psi_{II}(x)=Ce^{ik'x}+De^{-ik'x}\quad\text{para }x>0
+\psi_{II}(x)=Ce^{ik'x}+De^{-ik'x}\quad\text{para }x>0.
 \]
 Asumiendo que la partícula incide únicamente desde la izquierda, la condición de contorno física exige descartar el último término, por lo que $D=0$.
 De este modo, la solución del sistema se reduce a:
 \[
 \psi(x)=
 \begin{cases}
-Ae^{ikx}+Be^{-ikx} & x<0 \\[4pt]
-Ce^{ik' x} & x>0
+Ae^{ikx}+Be^{-ikx} & x<0. \\[4pt]
+Ce^{ik' x} & x>0.
 \end{cases}
 \]
 Imponemos continuidad de la función de onda y de la primera derivada en $x=0$.
 \begin{itemize}
     \item $\psi_I(0)=\psi_{II}(0)$:
     \[
-    A+B=C
+    A+B=C.
     \]
     
     \item $\psi'_I(0)=\psi'_{II}(0)$:
     \[
-    k(A-B)=k'C
+    k(A-B)=k'C.
     \]
 \end{itemize}
 Podemos expresar las amplitudes $B$ y $C$ en función de $A$. Operando algebraicamente se llega a:
 \[
-\frac{B}{A}=\frac{k-k'}{k+k'}
+\frac{B}{A}=\frac{k-k'}{k+k'}.
 \]
 \[
-\frac{C}{A}=\frac{2k}{k+k'}
+\frac{C}{A}=\frac{2k}{k+k'}.
 \]
 Y los coeficientes de reflexión y de transmisión adquieren la siguiente forma:
 \[
-R=\frac{|B|^2}{|A|^2}=\frac{(k-k')^2}{(k+k')^2}=\left[\frac{1-\sqrt{1-V_0/E}}{1+\sqrt{1-V_0/E}}\right]^2
+R=\frac{|B|^2}{|A|^2}=\frac{(k-k')^2}{(k+k')^2}=\left[\frac{1-\sqrt{1-V_0/E}}{1+\sqrt{1-V_0/E}}\right]^2.
 \]
 \[
-T=\frac{v'|C|^2}{v|A|^2}=\frac{4kk'}{(k+k')^2}=\frac{4\sqrt{1-V_0/E}}{\left[1+\sqrt{1-V_0/E}\right]^2}
+T=\frac{v'|C|^2}{v|A|^2}=\frac{4kk'}{(k+k')^2}=\frac{4\sqrt{1-V_0/E}}{\left[1+\sqrt{1-V_0/E}\right]^2}.
 \]
 \subsection{Escalón de bajada}
 
@@ -506,8 +509,8 @@ T=\frac{v'|C|^2}{v|A|^2}=\frac{4kk'}{(k+k')^2}=\frac{4\sqrt{1-V_0/E}}{\left[1+\s
 \[
 V(x) = 
 \begin{cases}
-0 & x < 0 \\[4pt]
--V_0 & x > 0
+0 & x < 0. \\[4pt]
+-V_0 & x > 0.
 \end{cases}
 \]
 \end{minipage}
@@ -533,64 +536,66 @@ V(x) =
 \end{tikzpicture}
 \shorthandon{>}\shorthandon{<}  % Reactivar después
 \caption{Escalón de bajada}
+\label{fig:escalon_bajada}
 \end{minipage}
 \end{figure}
+De manera inversa al caso anterior, el escalón de bajada describe una caída repentina en el potencial en $x=0$, tal como se representa en la Figura \ref{fig:escalon_bajada}:
 \subsubsection{Caso \bm{$E>0$}}
 \begin{itemize}
     \item Región $x<0$:
     \[
-    \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0
+    \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0.
     \]
     donde el número de onda incidente es
     \[
     k=\frac{\sqrt{2mE}}{\hbar}
-    ,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}
+    ,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
     \]   
     \item Región $x>0$
     \[
     \frac{d^2\psi_{II}}{dx^2}+q^2\psi_{II}=0
     ,\quad\text{donde}\quad
-    q=\frac{\sqrt{2m(E+V_0)}}{\hbar}
+    q=\frac{\sqrt{2m(E+V_0)}}{\hbar}.
     \]
 \end{itemize}
 Las soluciones generales a estas ecuaciones diferenciales son combinaciones de ondas planas complejas:
 \[
-\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0
+\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
 \]
 \[
-\psi_{II}(x)=Ce^{iqx}+De^{-iqx}\quad\text{para }x>0
+\psi_{II}(x)=Ce^{iqx}+De^{-iqx}\quad\text{para }x>0.
 \]
 Como no hay ninguna fuente de partículas viniendo desde $+\infty$ hacia la izquierda en la región $II$, la condición de contorno exige que la constante $D=0$. Por lo tanto, las funciones quedan como:
 \[
 \psi(x)=
 \begin{cases}
-Ae^{ikx}+Be^{-ikx} & x<0 \\[4pt]
-Ce^{iqx} & x>0
+Ae^{ikx}+Be^{-ikx} & x<0. \\[4pt]
+Ce^{iqx} & x>0.
 \end{cases}
 \]
 Imponemos continuidad:
 \begin{itemize}
     \item $\psi_{I}(0)=\psi_{II}(0)$:
     \[
-    A+B=C
+    A+B=C.
     \]
     \item $\psi_{I}'(0)=\psi_{II}(0)$:
     \[
-    k(A-B)=qC
+    k(A-B)=qC.
     \]
 \end{itemize}
 Al igual que en \ref{sec:potencial_escalon}, expresamos las amplitudes reflejada y transmitida ($B$ y $C$) en función de la incidente ($A$):
 \[
-\frac{B}{A}=\frac{k-q}{k+q}
+\frac{B}{A}=\frac{k-q}{k+q}.
 \]
 \[
-\frac{C}{A}=\frac{2k}{k+q}
+\frac{C}{A}=\frac{2k}{k+q}.
 \]
 \[
-R=\frac{|B|^2}{|A|^2}=\left(\frac{k-q}{k+q}\right)^2=\left[\frac{\sqrt{E}-\sqrt{E+V_0}}{\sqrt{E}+\sqrt{E+V_0}}\right]^2
+R=\frac{|B|^2}{|A|^2}=\left(\frac{k-q}{k+q}\right)^2=\left[\frac{\sqrt{E}-\sqrt{E+V_0}}{\sqrt{E}+\sqrt{E+V_0}}\right]^2.
 \]
 \[
-T=\frac{q}{k}\frac{|C|^2}{|A|^2}=\frac{q}{k}\left(\frac{2k}{k+q}\right)^2=\frac{4kq}{(k+q)^2}=\frac{4\sqrt{E(E+V_0)}}{\left(\sqrt{E}+\sqrt{E+V_0}\right)^2}
+T=\frac{q}{k}\frac{|C|^2}{|A|^2}=\frac{q}{k}\left(\frac{2k}{k+q}\right)^2=\frac{4kq}{(k+q)^2}=\frac{4\sqrt{E(E+V_0)}}{\left(\sqrt{E}+\sqrt{E+V_0}\right)^2}.
 \]
 \subsubsection{Caso \bm{$0>E>-V_0$}}
 En este caso, no tiene sentido definir coeficientes de reflexión y transmisión debido a que para $x<0$ no hay onda incidente ni flujo entrante y no existe el concepto de onda incidente, reflejada o transmitida.
@@ -602,8 +607,8 @@ En este caso, no tiene sentido definir coeficientes de reflexión y transmisión
 \[
 V(x) = 
 \begin{cases}
-0 & x < 0,\ x>a \\[4pt]
-V_0 & 0<x < a
+0 & x < 0,\ x>a. \\[4pt]
+V_0 & 0<x < a.
 \end{cases}
 \]
 \end{minipage}
@@ -633,84 +638,86 @@ V_0 & 0<x < a
 \end{tikzpicture}
 \shorthandon{>}\shorthandon{<}  % Reactivar después
 \caption{Barrera de potencial}
+\label{fig:barrera_potencial}
 \end{minipage}
 \end{figure}
+La barrera de potencial rectangular constituye una región confinada de altura $V_0$ y anchura $a$, cuyo perfil se esquematiza en la Figura \ref{fig:barrera_potencial}:
 \subsubsection{Caso \bm{$E>V_0$}}
 En las regiones $I$ ($x<0$) y $III$ ($x>a$) la ESIT es:
 \[
-\frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}
+\frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
 \]
 En la región $II$ ($0<x<a$):
 \[
-\frac{d^2\psi_{II}}{dx^2}+k'^2\psi_{II}=0,\quad\text{donde}\quad k'^2=\frac{2m(E-V_0)}{\hbar^2}
+\frac{d^2\psi_{II}}{dx^2}+k'^2\psi_{II}=0,\quad\text{donde}\quad k'^2=\frac{2m(E-V_0)}{\hbar^2}.
 \]
 Las soluciones generales para cada intervalo son ondas oscilatorias:
 \[
-\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0
+\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
 \]
 \[
-\psi_{II}(x)=Ce^{ik'x}+De^{-ik'x}\quad\text{para }0<x<a
+\psi_{II}(x)=Ce^{ik'x}+De^{-ik'x}\quad\text{para }0<x<a.
 \]
 \[
-\psi_{III}(x)=Fe^{ikx}+Ge^{-ikx}\quad\text{para }x>a
+\psi_{III}(x)=Fe^{ikx}+Ge^{-ikx}\quad\text{para }x>a.
 \]
 La condición de contorno impone que $G=0$.
 Imponemos continuidad:
 \begin{itemize}
     \item $\psi_{I}(0)=\psi_{II}(0)$:
     \[
-    A+B=C+D \qquad ik(A-B)=ik'(C-D)
+    A+B=C+D \qquad ik(A-B)=ik'(C-D).
     \]
     \item $\psi_{II}(a)=\psi_{III}(a)$:
     \[
-    Ce^{ik'a}+De^{-ik'a}=Fe^{ika} \qquad ik'(Ce^{ik'a}-De^{-ik'a})=ikFe^{ika}
+    Ce^{ik'a}+De^{-ik'a}=Fe^{ika} \qquad ik'(Ce^{ik'a}-De^{-ik'a})=ikFe^{ika}.
     \]
 \end{itemize}
 Se obtienen las proporciones de las amplitudes $B/A$ y $C/A$ y los coeficientes de dispersión:
 \[
-R=\left[1+\frac{4E(E-V_0)}{V_0^2\sin^2(k'a)}\right]^{-1}
+R=\left[1+\frac{4E(E-V_0)}{V_0^2\sin^2(k'a)}\right]^{-1}.
 \]
 \[
-T=\left[1+\frac{V_0^2\sin^2(k'a)}{4E(E-V_0)}\right]^{-1}
+T=\left[1+\frac{V_0^2\sin^2(k'a)}{4E(E-V_0)}\right]^{-1}.
 \]
 La transmisión solo será perfecta ($T=1$) cuando ocurra una resonancia de interferencia destructiva en las reflexiones, es decir, cuando $k'a=n\pi$ para $n=1,2,3,\dots$
 \subsubsection{Caso \bm{$E<V_0$}}
 En las regiones exteriores el comportamiento es el mismo:
 \[
-\frac{d^2\psi}{dx^2}+k^2\psi=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}
+\frac{d^2\psi}{dx^2}+k^2\psi=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
 \]
 Sin embargo, dentro de la barrera ($0<x<a$), la ecuación se reescribe como:
 \[
-\frac{d^2\psi}{dx^2}-\kappa^2\psi=0,\quad\text{donde}\quad \kappa=\frac{\sqrt{2m(V_0-E)}}{\hbar}
+\frac{d^2\psi}{dx^2}-\kappa^2\psi=0,\quad\text{donde}\quad \kappa=\frac{\sqrt{2m(V_0-E)}}{\hbar}.
 \]
 Las soluciones para las regiones son:
 \[
-\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0
+\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
 \]
 \[
-\psi_{II}(x)=Ce^{\kappa x}+De^{-\kappa x}\quad\text{para }0<x<a
+\psi_{II}(x)=Ce^{\kappa x}+De^{-\kappa x}\quad\text{para }0<x<a.
 \]
 \[
-\psi_{III}(x)=Fe^{ikx}\quad\text{para }x>a
+\psi_{III}(x)=Fe^{ikx}\quad\text{para }x>a.
 \]
 donde ya hemos impuesto $G=0$.
 \begin{itemize}
     \item $\psi_{I}(0)=\psi_{II}(0)$, $\psi'_{I}(0)=\psi'_{II}(0)$:
     \[
-    A+B=C+D \qquad ik(A-B)=\kappa(C-D)
+    A+B=C+D, \qquad ik(A-B)=\kappa(C-D).
     \]
     \item $\psi_{II}(a)=\psi_{III}(a)$, $\psi'_{II}(a)=\psi'_{III}(a)$:
     \[
-    Ce^{\kappa a}+De^{-\kappa a}=Fe^{ika} \qquad \kappa(Ce^{\kappa a}-De^{-\kappa a})=ikFe^{ika}
+    Ce^{\kappa a}+De^{-\kappa a}=Fe^{ika}, \qquad \kappa(Ce^{\kappa a}-De^{-\kappa a})=ikFe^{ika}.
     \]
 \end{itemize}
 Existe una probabilidad finita de que la partícula aparezca en $x>a$ a través de un fenómeno conocido como \textit{efecto túnel}.\newline
 Resolviendo el sistema se determinan los coeficientes:
 \[
-R=\left[1+\frac{4E(V_0-E)}{V_0^2\sinh^2(\kappa a)}\right]^{-1}
+R=\left[1+\frac{4E(V_0-E)}{V_0^2\sinh^2(\kappa a)}\right]^{-1}.
 \]
 \[
-T=\left[1+\frac{V_0^2\sinh^2(\kappa a)}{4E(V_0-E)}\right]^{-1}
+T=\left[1+\frac{V_0^2\sinh^2(\kappa a)}{4E(V_0-E)}\right]^{-1}.
 \]
 A medida que se incrementa la anchura $a$ o la altura del potencial $V_0$, el término $\sinh^2(\kappa a)$ crece exponencialmente, lo que reduce la probabilidad de que ocurra el efecto túnel.
 \subsection{Pozo finito}
@@ -758,55 +765,57 @@ V(x) =
 \end{tikzpicture}
 \shorthandon{>}\shorthandon{<}  % Reactivar después
 \caption{Pozo finito}
+\label{fig:pozo_finito}
 \end{minipage}
 \end{figure}
+Ahora pasamos al estudio de un pozo de potencial finito y simétrico de anchura $2a$, representado gráficamente en la Figura \ref{fig:pozo_finito}.\\
 En las regiones $I$ ($x<-a$) y $III$ ($x>a$) la ESIT es:
 \[
-\frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}
+\frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
 \]
 En la región $II$ ($-a<x<a$):
 \[
-\frac{d^2\psi_{II}}{dx^2}+q^2\psi_{II}=0,\quad\text{donde}\quad q=\frac{\sqrt{2m(E+V_0)}}{\hbar}
+\frac{d^2\psi_{II}}{dx^2}+q^2\psi_{II}=0,\quad\text{donde}\quad q=\frac{\sqrt{2m(E+V_0)}}{\hbar}.
 \]
 Las soluciones son:
 \[
-\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<-a
+\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<-a.
 \]
 \[
-\psi_{II}(x)=Ce^{iqx}+De^{-iqx}\quad\text{para }-a<x<a
+\psi_{II}(x)=Ce^{iqx}+De^{-iqx}\quad\text{para }-a<x<a.
 \]
 \[
-\psi_{III}(x)=Fe^{ikx}\quad\text{para }x>a
+\psi_{III}(x)=Fe^{ikx}\quad\text{para }x>a.
 \]
 donde hemos impuesto la condición de contorno para $G=0$. Nuevamente:
 \begin{itemize}
     \item $\psi_{I}(-a)=\psi_{II}(-a)$:
     \[
-    Ae^{-ika}+Be^{ika}=Ce^{-iqa}+De^{iqa}
+    Ae^{-ika}+Be^{ika}=Ce^{-iqa}+De^{iqa}.
     \]
     \item $\psi'_{I}(-a)=\psi'_{II}(-a)$:
     \[
-    ik(Ae^{-ika}-Be^{ika})=iq(Ce^{-iqa}-De^{iqa})
+    ik(Ae^{-ika}-Be^{ika})=iq(Ce^{-iqa}-De^{iqa}).
     \]
     \item $\psi_{II}(a)=\psi_{III}(a)$:
     \[
-    Ce^{iqa}+De^{-iqa}=Fe^{ika}
+    Ce^{iqa}+De^{-iqa}=Fe^{ika}.
     \]
     \item $\psi'_{II}(a)=\psi'_{III}(a)$:
     \[
-    iq(Ce^{iqa}-De^{-iqa})=ikFe^{ika}
+    iq(Ce^{iqa}-De^{-iqa})=ikFe^{ika}.
     \]
 \end{itemize}
 Obtenemos $R$ y $T$.
 \[
-R=\left[1+\frac{4E(E+V_0)}{V_0^2\sin^2(2qa)}\right]^{-1}
+R=\left[1+\frac{4E(E+V_0)}{V_0^2\sin^2(2qa)}\right]^{-1}.
 \]
 \[
-T=\left[1+\frac{V_0^2\sin^2(2qa)}{4E(E+V_0)}\right]^{-1}
+T=\left[1+\frac{V_0^2\sin^2(2qa)}{4E(E+V_0)}\right]^{-1}.
 \]
 La transmisión es perfecta ($T=1$) siempre que se cumpla la condición $\sin(2qa)=0$. Esto ocurre cuando $2qa=n\pi$ siendo $n$ un número entero. Es decir, ocurre para ciertas energías, las cuales son:
 \[
-E_n+V_0=\frac{n^2\pi^2\hbar^2}{2m(2a)^2}
+E_n+V_0=\frac{n^2\pi^2\hbar^2}{2m(2a)^2}.
 \]
 A estas energías  la partícula no rebota hacia atrás.
 
@@ -841,31 +850,33 @@ V(x) = \alpha\delta(x)
 \end{tikzpicture}
 \shorthandon{>}\shorthandon{<}  % Reactivar después
 \caption{Delta de Dirac}
+\label{fig:delta_dirac}
 \end{minipage}
 \end{figure}
+El potencial modelado mediante una función delta de Dirac se encuentra localizado en el origen, tal como se muestra en la Figura \ref{fig:delta_dirac}:
 \subsubsection{Caso Delta repulsiva (\bm{$\alpha>0,\ E>0$})}
 Para $x\neq 0$, el potencial es nulo, por lo que la ecuación se reduce a
 \[
 \frac{d^2\psi}{dx^2}+k^2\psi=0, \quad\text{donde}\quad
-k=\frac{\sqrt{2mE}}{\hbar}
+k=\frac{\sqrt{2mE}}{\hbar}.
 \]
 \[
-\psi_{I}(x) = A e^{ikx} + B e^{-ikx}
+\psi_{I}(x) = A e^{ikx} + B e^{-ikx}.
 \]
 \[
-\psi_{II}(x) = C e^{ikx} + D e^{-ikx}
+\psi_{II}(x) = C e^{ikx} + D e^{-ikx}.
 \]
 Imponemos $D = 0$, de forma que la función de onda queda de la siguiente manera:
 \[
 \psi(x)=
 \begin{cases}
-A e^{ikx} + B e^{-ikx} & x<0\\
-C e^{ikx} & x>0
+A e^{ikx} + B e^{-ikx} & x<0.\\
+C e^{ikx} & x>0.
 \end{cases}
 \]
 \begin{itemize}
     \item $\psi_I(0)=\psi_{II}(0)$: \[
-A + B = C
+A + B = C.
 \]
 \end{itemize}
 La derivada presenta un salto debido al potencial delta. Integrando la ecuación de Schrödinger en un intervalo $[-\epsilon,\epsilon]$ y tomando $\epsilon\to 0$ se obtiene:
@@ -876,31 +887,31 @@ La derivada presenta un salto debido al potencial delta. Integrando la ecuación
 -
 \left.\frac{d\psi}{dx}\right|_{0^-}
 =
--\frac{2m\alpha}{\hbar^2}\,\psi(0)
+-\frac{2m\alpha}{\hbar^2}\ \psi(0).
 \]
 
 Calculando las derivadas y sustituyendo se obtiene
 \[
 ikC - ik(A-B)
-= -\frac{2m\alpha}{\hbar^2}(A+B)
+= -\frac{2m\alpha}{\hbar^2}(A+B).
 \]
 Definiendo la constante adimensional
 $\beta \equiv \frac{m\alpha}{\hbar^2 k}$
 se obtiene finalmente:
 \[
-\frac{B}{A} = \frac{i\beta}{1-i\beta}\
+\frac{B}{A} = \frac{i\beta}{1-i\beta},\
 \qquad
-\frac{C}{A}= \frac{1}{1-i\beta}
+\frac{C}{A}= \frac{1}{1-i\beta}.
 \]
 y, por lo tanto:
 \[
 R
-= \frac{1+\beta^2}{\beta^2}=\frac{1}{1 + \dfrac{2\hbar^2 E}{m\alpha^2}}
+= \frac{1+\beta^2}{\beta^2}=\frac{1}{1 + \dfrac{2\hbar^2 E}{m\alpha^2}}.
 \]
 \[
 T 
 = \frac{1}{1+\beta^2}
-= \frac{1}{1 + \dfrac{m\alpha^2}{2\hbar^2 E}}
+= \frac{1}{1 + \dfrac{m\alpha^2}{2\hbar^2 E}}.
 \]
 
 \subsubsection{Caso Delta atractiva (\bm{$\alpha<0,\ E>0$})}
@@ -912,115 +923,115 @@ Al igual que en el caso anterior, $E>0$ para que las soluciones sean de scatteri
 \subsubsection{Doble barrera}
 Tendremos 5 regiones: I ($x<0$), II ($0<x<a$), III ($a<x<2a$), IV ($2a<x<3a$) y V ($x>3a$), donde las barreras se encuentran en las regiones II y IV con altura $V_0$. Resolviendo de la misma manera que los potenciales anteriores obtendremos un sistema de 8 ecuaciones con 8 incógnitas.\\
 La manera más eficiente de resolver la doble barrera es mediante el método de las matrices de transferencia.
-$$\begin{pmatrix} A_{\text{izq}} \\ B_{\text{izq}} \end{pmatrix} = M_{\text{barrera}} \begin{pmatrix} A_{\text{der}} \\ B_{\text{der}} \end{pmatrix}$$
-donde $T=|t|^2=\frac{1}{|\alpha|^2}$\\
+$$\begin{pmatrix} A_{\text{izq}} \\ B_{\text{izq}} \end{pmatrix} = M_{\text{barrera}} \begin{pmatrix} A_{\text{der}} \\ B_{\text{der}} \end{pmatrix}.$$
+donde $T=|t|^2=\frac{1}{|\alpha|^2}$.\\
 La matriz de transferencia de una barrera simple es:
 $$M_{\text{barrera}}=\begin{pmatrix}
   \cosh(\kappa a) + i \frac{\kappa^2 - k^2}{2k\kappa} \sinh(\kappa a) & -i \frac{\kappa^2 + k^2}{2k\kappa} \sinh(\kappa a) \\
   i \frac{\kappa^2 + k^2}{2k\kappa} \sinh(\kappa a) & \cosh(\kappa a) - i \frac{\kappa^2 - k^2}{2k\kappa} \sinh(\kappa a)
-\end{pmatrix}$$
+\end{pmatrix}.$$
 Luego los elementos de matriz son:
-$$M_{11} = M_{22}^* = \cosh(\kappa a) + i \frac{\kappa^2 - k^2}{2k\kappa} \sinh(\kappa a)$$
-$$M_{12} = M_{21}^* = -i \frac{\kappa^2 + k^2}{2k\kappa} \sinh(\kappa a)$$
-donde $k = \frac{\sqrt{2mE}}{\hbar}$ y $\kappa = \frac{\sqrt{2m(V_0 - E)}}{\hbar}$\\
+$$M_{11} = M_{22}^* = \cosh(\kappa a) + i \frac{\kappa^2 - k^2}{2k\kappa} \sinh(\kappa a).$$
+$$M_{12} = M_{21}^* = -i \frac{\kappa^2 + k^2}{2k\kappa} \sinh(\kappa a).$$
+donde $k = \frac{\sqrt{2mE}}{\hbar}$ y $\kappa = \frac{\sqrt{2m(V_0 - E)}}{\hbar}$.\\
 La matriz de transferencia de un pozo es:
-$$M_{\text{pozo}} = \begin{pmatrix} e^{-ika} & 0 \\ 0 & e^{ika} \end{pmatrix}$$
+$$M_{\text{pozo}} = \begin{pmatrix} e^{-ika} & 0 \\ 0 & e^{ika} \end{pmatrix}.$$
 La matriz de transferencia total será el producto de la matriz de la primera barrera, el pozo intermedio y la segunda barrera, respectivamente:
-$${M}_{\text{total}} = {M}_{\text{barrera}} \cdot {M}_{\text{pozo}} \cdot {M}_{\text{barrera}}$$
+$${M}_{\text{total}} = {M}_{\text{barrera}} \cdot {M}_{\text{pozo}} \cdot {M}_{\text{barrera}}.$$
 cuyos elementos serán:
-$${M}_{\text{total}} = \begin{pmatrix} T_{11} & T_{12} \\ T_{21} & T_{22} \end{pmatrix}$$
+$${M}_{\text{total}} = \begin{pmatrix} T_{11} & T_{12} \\ T_{21} & T_{22} \end{pmatrix}.$$
 El coeficiente de transmisión será:
-$$t = \frac{1}{T_{11}}$$ $${T} = |t|^2 = \frac{1}{|T_{11}|^2}$$
+$$t = \frac{1}{T_{11}}$$ $${T} = |t|^2 = \frac{1}{|T_{11}|^2}.$$
 sustituyendo la expresión general para $|T_{11}|$:
-$$T = \frac{1}{1 + \frac{(\kappa^2+k^2)^2}{k^2\kappa^2} \sinh^2(\kappa a) \left[ \cosh(\kappa a)\cos(ka) + \left(\frac{\kappa^2-k^2}{2k\kappa}\right)\sinh(\kappa a)\sin(ka) \right]^2}$$
+$$T = \frac{1}{1 + \frac{(\kappa^2+k^2)^2}{k^2\kappa^2} \sinh^2(\kappa a) \left[ \cosh(\kappa a)\cos(ka) + \left(\frac{\kappa^2-k^2}{2k\kappa}\right)\sinh(\kappa a)\sin(ka) \right]^2}.$$
 Las resonancias ocurrirán cuando $T=1$, es decir:
-$$\cosh(\kappa a)\cos(ka) + \left(\frac{\kappa^2-k^2}{2k\kappa}\right)\sinh(\kappa a)\sin(ka) = 0 \implies \tan(ka) = -\frac{2k\kappa}{\kappa^2 - k^2} \coth(\kappa a)$$
+$$\cosh(\kappa a)\cos(ka) + \left(\frac{\kappa^2-k^2}{2k\kappa}\right)\sinh(\kappa a)\sin(ka) = 0 \implies \tan(ka) = -\frac{2k\kappa}{\kappa^2 - k^2} \coth(\kappa a).$$
 
 \subsubsection{Doble delta}
-$$V(x)=\alpha[\delta(x)+\delta(x-a)]$$
+$$V(x)=\alpha[\delta(x)+\delta(x-a)].$$
 Las soluciones son:
 \[
-\psi_{I}(x) = A e^{ikx} + B e^{-ikx}
+\psi_{I}(x) = A e^{ikx} + B e^{-ikx}.
 \]
 \[
-\psi_{II}(x) = C e^{ikx} + D e^{-ikx}
+\psi_{II}(x) = C e^{ikx} + D e^{-ikx}.
 \]
 \[
-\psi_{III}(x) = F e^{ikx}
+\psi_{III}(x) = F e^{ikx}.
 \]
 Aplicando continuidad de la función y de su derivada:
-$$\psi_{I}(0)=\psi_{II}(0)\qquad \psi_{II}(a)=\psi_{III}(a)$$
-$$\psi'_{II}(0)-\psi'_{I}(0)=\frac{2m\alpha}{\hbar^2}\psi(0)\qquad \psi'_{III}(a)-\psi'_{II}(a)=\frac{2m\alpha}{\hbar^2}\psi(a)$$
+$$\psi_{I}(0)=\psi_{II}(0)\qquad \psi_{II}(a)=\psi_{III}(a).$$
+$$\psi'_{II}(0)-\psi'_{I}(0)=\frac{2m\alpha}{\hbar^2}\psi(0)\qquad \psi'_{III}(a)-\psi'_{II}(a)=\frac{2m\alpha}{\hbar^2}\psi(a).$$
 El coeficiente de transmisión será:
-$$T=\frac{|F|^2}{|A|^2}=\frac{1}{1+4\beta^2[\cos{(ka)}+\beta \sin{(ka)}]^2}$$
+$$T=\frac{|F|^2}{|A|^2}=\frac{1}{1+4\beta^2[\cos{(ka)}+\beta \sin{(ka)}]^2}.$$
 La transferencia total ocurre cuando:
-$$\cos(ka) + \beta\sin(ka) = 0 \implies \tan(ka) = -\frac{1}{\beta} = -\frac{\hbar^2 k}{m\alpha}$$
+$$\cos(ka) + \beta\sin(ka) = 0 \implies \tan(ka) = -\frac{1}{\beta} = -\frac{\hbar^2 k}{m\alpha}.$$
 \subsubsection{$N$ deltas}
 La resolución de este potencial está detallado en \cite{Griffiths2001Waves}.\\
 Para un 'peine' de $N$ deltas, las deltas estarán en $x = 0, a, 2a, \dots, (N-1)a$, luego el potencial tendrá la forma $V(x)=\alpha \sum_{n=0}^{N-1}\delta(x-na)$. \\ Al ser un potencial periódico ($V(x)=V(x+a)$) podemos aplicar el teorema de Bloch. La solución será: $\psi(x+a)=e^{-iqa}\psi(x)$
 \\
 La matriz de transferencia de una de esas deltas es:
-$${M} = \begin{pmatrix} e^{-ika} & 0 \\ 0 & e^{ika} \end{pmatrix} \cdot {M}_\delta = \begin{pmatrix} (1+i\beta)e^{-ika} & i\beta e^{-ika} \\ -i\beta e^{ika} & (1-i\beta)e^{ika} \end{pmatrix}$$
+$${M} = \begin{pmatrix} e^{-ika} & 0 \\ 0 & e^{ika} \end{pmatrix} \cdot {M}_\delta = \begin{pmatrix} (1+i\beta)e^{-ika} & i\beta e^{-ika} \\ -i\beta e^{ika} & (1-i\beta)e^{ika} \end{pmatrix}.$$
 Entonces si hay $N$ deltas, la matriz total será $M_{\text{total}}=M^N$. $T$ dependerá de $N$:
-$$T_N = \frac{1}{1 + \beta^2 \left( \frac{\sin(N qa)}{\sin(qa)} \right)^2}$$
+$$T_N = \frac{1}{1 + \beta^2 \left( \frac{\sin(N qa)}{\sin(qa)} \right)^2}.$$
 
 
 \subsection{Método WKB} \label{sec:wkb}
 El método WKB es una técnica utilizada para obtener soluciones aproximadas a la ESIT.
-$$\frac{d^{2}\psi(x)}{dx^{2}} = -\frac{p^2(x)}{\hbar^2}\psi(x)$$
+$$\frac{d^{2}\psi(x)}{dx^{2}} = -\frac{p^2(x)}{\hbar^2}\psi(x).$$
 donde $p(x) = \sqrt{2m(E-V(x))}$.\\
 Este método está ampliamente desarrollado en \cite{griffiths2018introduction} y de forma más resumida en \cite{apuntes_mec_cuantica}.\\
 La solución general es:
-$$\psi(x) \approx \frac{1}{\sqrt{|p(x)|}} \left[C_+e^{\frac{1}{\hbar}\int|p(x)|dx}+C_-e^{-\frac{1}{\hbar}\int|p(x)|dx} \right]$$
+$$\psi(x) \approx \frac{1}{\sqrt{|p(x)|}} \left[C_+e^{\frac{1}{\hbar}\int|p(x)|dx}+C_-e^{-\frac{1}{\hbar}\int|p(x)|dx} \right].$$
 Para una barrera de potencial suave de anchura $a$ donde la barrera sea alta o ancha, la componente exponencial creciente dentro de la zona prohibida (Región II) es despreciable, de forma que:
-$$\frac{|F|}{|A|}\approx e^{-\frac{1}{\hbar}\int_{0}^{a}|p(x)|dx}$$
+$$\frac{|F|}{|A|}\approx e^{-\frac{1}{\hbar}\int_{0}^{a}|p(x)|dx}.$$
 De este modo el coeficiente de transmisión es:
 \begin{equation}
-    T=\frac{|F|^2}{|A|^2}\approx e^{-\frac{2}{\hbar}\int_{0}^{a}\sqrt{2m(V(x)-E)}\ dx} = e^{-2\gamma}
+    T=\frac{|F|^2}{|A|^2}\approx e^{-\frac{2}{\hbar}\int_{0}^{a}\sqrt{2m(V(x)-E)}\ dx} = e^{-2\gamma}.
 \end{equation}
 donde $\gamma=\frac{1}{\hbar}\int_{0}^{a}\sqrt{2m(V(x)-E)}\ dx$. Pero se puede generalizar a cualquier potencial con puntos de retorno $x_1$ y $x_2$ (son los puntos donde $V(x)=E$):
-$$\gamma = \frac{1}{\hbar}\int_{x_1}^{x_2} \sqrt{2m(V(x)-E)}dx$$
+$$\gamma = \frac{1}{\hbar}\int_{x_1}^{x_2} \sqrt{2m(V(x)-E)}dx.$$
 \subsubsection{Barrera rectangular}
 Para la barrera de altura $V_0$ y anchura $a$:
-$$\gamma=\frac{\sqrt{2m(V_0-E)}}{\hbar}a$$
+$$\gamma=\frac{\sqrt{2m(V_0-E)}}{\hbar}a.$$
 De forma que:
-$$T_{\text{WKB}}=e^{-2\gamma}=e^{-\frac{2a}{\hbar}\sqrt{2m(V_0-E)}}$$
+$$T_{\text{WKB}}=e^{-2\gamma}=e^{-\frac{2a}{\hbar}\sqrt{2m(V_0-E)}}.$$
 \subsubsection{Barrera suave}
 El potencial sigue un comportamiento gaussiano:$V(x)=V_0e^{-\frac{x^2}{a^2}}$.
 El parámetro $\gamma$ para este potencial es (demostración en \ref{eqanexo:wkb}):
-$$\gamma=\frac{\sqrt{2m}}{\hbar}\int_{-a\sqrt{\ln(V_0/E)}}^{+a\sqrt{\ln(V_0/E)}}\sqrt{V_0 e^{-\frac{x^2}{a^2}}-E}\ dx$$
+$$\gamma=\frac{\sqrt{2m}}{\hbar}\int_{-a\sqrt{\ln(V_0/E)}}^{+a\sqrt{\ln(V_0/E)}}\sqrt{V_0 e^{-\frac{x^2}{a^2}}-E}\ dx.$$
 Dicha integral no se puede resolver mediante tablas u otros métodos de resolución de integrales en el que aparezcan funciones básicas. Sin embargo, se puede calcular numéricamente la integral sobre el mallado espacial.
 
 
 \subsection{Potenciales absorbentes complejos (CAPs)}
-Los CAPs (por sus siglas en inglés) son potenciales complejos que se utilizan para evitar las reflexiones que se producen en los límites del mallado espacial al imponer las condiciones de frontera de Dirichlet. Ahora el potencial será:
+Los CAPs (por sus siglas en inglés) son potenciales complejos que se utilizan para evitar las reflexiones que se producen en los límites del mallado espacial al imponer las condiciones de frontera de Dirichlet. La forma más general de escribir el nuevo potencial es (\cite{Riss1993}):
 \begin{equation}
-    V(x) \rightarrow V(x)-i\eta W(x)
+    V(x) \rightarrow V(x)-i\eta W(x).
 \end{equation}
 donde $W(x)\geq 0$ y $\eta>0$ mide la intensidad del potencial complejo. Ahora el nuevo Hamiltoniano es:
 \begin{equation}
-    H=H_0-i\eta W
+    H=H_0-i\eta W.
 \end{equation}
 donde $H_0=\frac{p^2}{2m}+V$. Calculando el adjunto:
-$$H^\dagger=(H_0-i\eta W)^\dagger=H_0+i\eta W\neq H$$
+$$H^\dagger=(H_0-i\eta W)^\dagger=H_0+i\eta W\neq H.$$
 Es decir, $H$ ya no es hermítico, luego la evolución temporal no es unitaria, la probabilidad total no se conserva y tampoco la norma.
 \\
 La ecuación de continuidad para un CAP (demostración en \ref{eqanexo:ec_cont_cap}) es:
-$$\frac{\partial\rho(x,t)}{\partial t}+\frac{\partial j(x,t)}{\partial x}=-\frac{2}{\hbar}\eta W(x)\rho(x,t)\neq 0$$
+$$\frac{\partial\rho(x,t)}{\partial t}+\frac{\partial j(x,t)}{\partial x}=-\frac{2}{\hbar}\eta W(x)\rho(x,t)\neq 0.$$
 Por lo que la norma disminuye en el tiempo en la región donde se encuentre el CAP.\\
-Si $W(x)$ es intenso actuará como una barrera y el paquete de ondas se reflejará y si $W(x)$ es débil el paquete llegará al límite del mallado. Una de las expresiones más utilizadas para $W(x)$ es la que tiene forma de polinomio:
+Si $W(x)$ es intenso actuará como una barrera y el paquete de ondas se reflejará y si $W(x)$ es débil el paquete llegará al límite del mallado. Una de las expresiones más utilizadas para $W(x)$ es la que tiene forma de polinomio (\cite{Gyamfi_2024}, \cite{Vibok_1992}):
 \begin{equation}
-W(x)=\begin{cases} 0 & \text{si } x < x_W \\ (x-x_W)^m &\text{si } x_W \le x \le L \end{cases} \label{eq:cap}
+W(x)=\begin{cases} 0 & \text{si } x < x_W \\ (x-x_W)^m &\text{si } x_W \le x \le L \end{cases}. \label{eq:cap}
 \end{equation}
 donde a partir de $x_W$ actúa el CAP y $m$ es un número entero.\\
 Ahora no se pueden calcular $R$ y $T$ de la misma manera que en \ref{eq:coef_r} y \ref{eq:coef_t} puesto que la norma no se conserva, pero se pueden hallar mediante el flujo de probabilidad.
 \begin{equation}
-    R=-\int_{0}^{t_{final}} j(x_{izq},t) dt
+    R=-\int_{0}^{t_{final}} j(x_{izq},t) dt.
 \end{equation}
 \begin{equation}
-    T=\int_{0}^{t_{final}} j(x_{der},t) dt
+    T=\int_{0}^{t_{final}} j(x_{der},t) dt.
 \end{equation}
-donde la expresión de $j$ es \ref{eq:dens_corriente}.
+donde la expresión de $j$ es \ref{eq:dens_corriente}. Para desarrollos teóricos más avanzados acerca de este tipo de potenciaels se puede consultar en \cite{burth2025complex} y en \cite{Muga_2004}.
 
 
 

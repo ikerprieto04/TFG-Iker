@@ -5,115 +5,115 @@
 \chapter{Demostraciones} \label{apendice1}
 Demostración de:
 \begin{gather}
-    \Phi(k)\\
-    \Phi(p)  \label{eqanexo:fourier}
+    \Phi(k).\\
+    \Phi(p).  \label{eqanexo:fourier}
 \end{gather}
 \\
 Aplicaremos transformada de Fourier:
 \begin{equation*}
     \begin{split}
         \Phi(k) & = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} \Psi(x,0) e^{-ikx} \ dx \\
-         & = \frac{1}{\sqrt{2\pi}} \frac{1}{(\pi \sigma_0^2)^{1/4}} \int_{-\infty}^{\infty} e^{-\frac{(x-x_0)^2}{2\sigma_0^2}} e^{ik_0 x} e^{-ikx} \ dx
+         & = \frac{1}{\sqrt{2\pi}} \frac{1}{(\pi \sigma_0^2)^{1/4}} \int_{-\infty}^{\infty} e^{-\frac{(x-x_0)^2}{2\sigma_0^2}} e^{ik_0 x} e^{-ikx} \ dx.
     \end{split}
 \end{equation*}
 Hacemos el cambio de variable $u=x-x_0\implies x = u + x_0,\ dx=du$:
 \begin{equation*}
     \begin{split}
         \Phi(k) & = \frac{1}{\sqrt{2\pi}(\pi \sigma_0^2)^{1/4}} \int_{-\infty}^{\infty} e^{-\frac{u^2}{2\sigma_0^2} }e^{-i(k-k_0)(u+x_0)} \ du \\
-         & = \frac{e^{-i(k-k_0)x_0}}{\sqrt{2\pi}(\pi \sigma_0^2)^{1/4}} \int_{-\infty}^{\infty} e^{-\frac{u^2}{2\sigma_0^2} - i(k-k_0)u} \ du
+         & = \frac{e^{-i(k-k_0)x_0}}{\sqrt{2\pi}(\pi \sigma_0^2)^{1/4}} \int_{-\infty}^{\infty} e^{-\frac{u^2}{2\sigma_0^2} - i(k-k_0)u} \ du.
     \end{split}
 \end{equation*}
 La integral es del tipo $\int_{-\infty}^{\infty} e^{-Au^2 -Bu}du =\sqrt{\frac{\pi}{A}}e^{\frac{B^2}{4A}}$, donde en este caso $A=\frac{1}{2\sigma_0^2}$ y $B=i(k-k_0)$:
 \begin{equation*}
     \begin{split}
         \Phi(k) & = \frac{e^{-i(k-k_0)x_0}}{\sqrt{2\pi}(\pi \sigma_0^2)^{1/4}} \cdot \left(\sqrt{2\pi}\sigma_0 e^{-\frac{\sigma_0^2(k-k_0)^2}{2}}\right) \\
-         & = \left( \frac{\sigma_0^2}{\pi} \right)^{1/4} e^{-i(k-k_0)x_0} e^{-\frac{\sigma_0^2(k-k_0)^2}{2}}
+         & = \left( \frac{\sigma_0^2}{\pi} \right)^{1/4} e^{-i(k-k_0)x_0} e^{-\frac{\sigma_0^2(k-k_0)^2}{2}}.
     \end{split}
 \end{equation*}
 Teniendo en cuenta que $p=\hbar k$ y $p_0=\hbar k_0$:
-$$\Psi(p) = \left( \frac{\sigma_0^2}{\pi \hbar^2} \right)^{1/4} e^{-i(p-p_0)x_0/\hbar} e^{-\frac{\sigma_0^2(p-p_0)^2}{2\hbar^2}}$$
+$$\Psi(p) = \left( \frac{\sigma_0^2}{\pi \hbar^2} \right)^{1/4} e^{-i(p-p_0)x_0/\hbar} e^{-\frac{\sigma_0^2(p-p_0)^2}{2\hbar^2}}.$$
 Demostración de:
 \begin{equation}
-    \langle xp + px \rangle = 0 \label{eqanexo:x0p}
+    \langle xp + px \rangle = 0. \label{eqanexo:x0p}
 \end{equation}
 Partimos de:
-$$\langle xp + px \rangle=\langle xp  \rangle + \langle px \rangle$$
+$$\langle xp + px \rangle=\langle xp  \rangle + \langle px \rangle.$$
 Desarrollamos el primer término:
-$$\langle xp  \rangle= \int_{-\infty}^{\infty}\Psi^*(x)\ x \left(-i\hbar\frac{d\Psi(x)}{dx}\right) dx$$
+$$\langle xp  \rangle= \int_{-\infty}^{\infty}\Psi^*(x)\ x \left(-i\hbar\frac{d\Psi(x)}{dx}\right) dx.$$
 Como $\Psi(x)$ es real, $\Psi^*(x)=\Psi(x)$
-$$\langle xp  \rangle= -i\hbar\int_{-\infty}^{\infty}\Psi(x)\ x \frac{d\Psi(x)}{dx} dx$$
+$$\langle xp  \rangle= -i\hbar\int_{-\infty}^{\infty}\Psi(x)\ x \frac{d\Psi(x)}{dx} dx.$$
 Usamos regla de la cadena: $2\Psi\frac{d\Psi}{dx}=\frac{d}{dx}(\Psi^2)$.
-$$\langle xp  \rangle = -\frac{i\hbar}{2}\int_{-\infty}^{\infty}x \frac{d}{dx}(\Psi^2)\ dx$$
+$$\langle xp  \rangle = -\frac{i\hbar}{2}\int_{-\infty}^{\infty}x \frac{d}{dx}(\Psi^2)\ dx.$$
 Integramos por partes: $u=x\implies du=dx$, $dv=\frac{d}{dx}(\Psi^2)dx\implies v=\Psi^2$
-$$\langle xp  \rangle = -\frac{i\hbar}{2}\left[\underbrace{{x \Psi^2} |_{-\infty}^{\infty}}_{0}-\underbrace{\int_{-\infty}^{\infty}\Psi^2 \ dx}_{1} \right]=\frac{i\hbar}{2}$$
+$$\langle xp  \rangle = -\frac{i\hbar}{2}\left[\underbrace{{x \Psi^2} |_{-\infty}^{\infty}}_{0}-\underbrace{\int_{-\infty}^{\infty}\Psi^2 \ dx}_{1} \right]=\frac{i\hbar}{2}.$$
 ya que una función impar integrada en un intervalo par es 0.\\
 Ahora desarrollamos el segundo término:
-$$\langle px \rangle= \int_{-\infty}^{\infty} \Psi(x) \left(-i\hbar\frac{d}{dx}\big(x\Psi(x)\big)\right) dx$$
-$$\langle px \rangle= -i\hbar\int_{-\infty}^{\infty}\Psi \left(\Psi+x\frac{d\Psi}{dx} \right) dx= -i\hbar\underbrace{\int_{-\infty}^{\infty}\Psi^2 \ dx}_{1} - i\hbar\underbrace{\int_{-\infty}^{\infty}x\Psi \frac{d\Psi}{dx}\ dx}_{-1/2}=-\frac{i\hbar}{2}$$
+$$\langle px \rangle= \int_{-\infty}^{\infty} \Psi(x) \left(-i\hbar\frac{d}{dx}\big(x\Psi(x)\big)\right) dx.$$
+$$\langle px \rangle= -i\hbar\int_{-\infty}^{\infty}\Psi \left(\Psi+x\frac{d\Psi}{dx} \right) dx= -i\hbar\underbrace{\int_{-\infty}^{\infty}\Psi^2 \ dx}_{1} - i\hbar\underbrace{\int_{-\infty}^{\infty}x\Psi \frac{d\Psi}{dx}\ dx}_{-1/2}=-\frac{i\hbar}{2}.$$
 De forma que:
-$$\langle xp  \rangle + \langle px \rangle=0$$
+$$\langle xp  \rangle + \langle px \rangle=0.$$
 Demostración de:
 \begin{equation}
-    [p,H]=0 \label{eqanexo:pH}
+    [p,H]=0. \label{eqanexo:pH}
 \end{equation}
 para $V=0$.\\
 Dado que $H=\frac{p^2}{2m}$ sustituimos en \ref{eqanexo:pH}:
-$$[p,\frac{p^2}{2m}]=\frac{1}{2m}[p,p^2]=\frac{1}{2m}[p,pp]=\frac{1}{2m}([p,p]p+p[p,p])$$
+$$[p,\frac{p^2}{2m}]=\frac{1}{2m}[p,p^2]=\frac{1}{2m}[p,pp]=\frac{1}{2m}([p,p]p+p[p,p]).$$
 Como cualquier operador conmuta consigo mismo entonces $[p,p]=0$ y:
-$$[p,\frac{p^2}{2m}]=0$$
+$$[p,\frac{p^2}{2m}]=0.$$
 
 Demostración de:
 \begin{equation}
-    \gamma = \frac{\sqrt{2m}}{\hbar} \int_{-a\sqrt{\ln(V_0/E)}}^{+a\sqrt{\ln(V_0/E)}} \sqrt{V_0e^{-\frac{x^2}{a^2}}-E} \ dx \label{eqanexo:wkb}
+    \gamma = \frac{\sqrt{2m}}{\hbar} \int_{-a\sqrt{\ln(V_0/E)}}^{+a\sqrt{\ln(V_0/E)}} \sqrt{V_0e^{-\frac{x^2}{a^2}}-E} \ dx. \label{eqanexo:wkb}
 \end{equation}
 El potencial de barrera suave es:
-$$V(x) = V_0 e^{-\frac{x^2}{a^2}}$$
+$$V(x) = V_0 e^{-\frac{x^2}{a^2}}.$$
 Localizamos los puntos de retorno, es decir, los puntos donde $p(x)=0\implies V(x)=E$
 Para una partícula que incide con energía $E < V_0$:
-$$V_0 e^{-\frac{x^2}{a^2}} = E \implies e^{-\frac{x^2}{a^2}} = \frac{E}{V_0} \implies -\frac{x^2}{a^2} = \ln\left(\frac{E}{V_0}\right)$$
+$$V_0 e^{-\frac{x^2}{a^2}} = E \implies e^{-\frac{x^2}{a^2}} = \frac{E}{V_0} \implies -\frac{x^2}{a^2} = \ln\left(\frac{E}{V_0}\right).$$
 Despejando $x^2$ obtenemos las soluciones:
-$$x^2 = a^2 \ln\left(\frac{V_0}{E}\right) \implies \begin{cases} x_1 = -a\sqrt{\ln\left(\frac{V_0}{E}\right)} \\ x_2 = +a\sqrt{\ln\left(\frac{V_0}{E}\right)} \end{cases}$$
+$$x^2 = a^2 \ln\left(\frac{V_0}{E}\right) \implies \begin{cases} x_1 = -a\sqrt{\ln\left(\frac{V_0}{E}\right)}. \\ x_2 = +a\sqrt{\ln\left(\frac{V_0}{E}\right)}. \end{cases}$$
 El exponente $\gamma$ se halla integrando entre estos dos puntos:
-$$\gamma = \frac{\sqrt{2m}}{\hbar} \int_{-a\sqrt{\ln(V_0/E)}}^{+a\sqrt{\ln(V_0/E)}} \sqrt{V_0e^{-\frac{x^2}{a^2}}-E} \ dx$$
+$$\gamma = \frac{\sqrt{2m}}{\hbar} \int_{-a\sqrt{\ln(V_0/E)}}^{+a\sqrt{\ln(V_0/E)}} \sqrt{V_0e^{-\frac{x^2}{a^2}}-E} \ dx.$$
 Demostración de:
 \begin{equation}
-    \frac{\partial\rho(x,t)}{\partial t}+\frac{\partial j(x,t)}{\partial x}=-\frac{2}{\hbar}\eta W(x)\rho(x,t) \label{eqanexo:ec_cont_cap}
+    \frac{\partial\rho(x,t)}{\partial t}+\frac{\partial j(x,t)}{\partial x}=-\frac{2}{\hbar}\eta W(x)\rho(x,t). \label{eqanexo:ec_cont_cap}
 \end{equation}
 El procedimiento es análogo al \ref{eq:ec_cont}. La ESDT para el CAP es:
-$$i\hbar\frac{\partial\Psi(x,t)}{\partial t} =H_0\Psi(x,t)-i\eta W(x)\Psi(x,t)$$
+$$i\hbar\frac{\partial\Psi(x,t)}{\partial t} =H_0\Psi(x,t)-i\eta W(x)\Psi(x,t).$$
 Tomando el complejo conjugado:
-$$-i\hbar\frac{\partial\Psi^*(x,t)}{\partial t}=H_0\Psi^*(x,t)+i\eta W(x)\Psi^*(x,t)$$
+$$-i\hbar\frac{\partial\Psi^*(x,t)}{\partial t}=H_0\Psi^*(x,t)+i\eta W(x)\Psi^*(x,t).$$
 Multiplicamos la primera por $\Psi^*(x,t)$ y la segunda por $\Psi(x,t)$ y las restamos.
-$$\frac{\partial}{\partial t}\left(\Psi^*\Psi\right)=\frac{i\hbar}{2m}\left(\Psi^*\frac{\partial^2\Psi}{\partial x^2}-\Psi\frac{\partial^2\Psi^*}{\partial x^2}\right)-\frac{2}{\hbar}\eta W(x)\Psi^*\Psi$$
+$$\frac{\partial}{\partial t}\left(\Psi^*\Psi\right)=\frac{i\hbar}{2m}\left(\Psi^*\frac{\partial^2\Psi}{\partial x^2}-\Psi\frac{\partial^2\Psi^*}{\partial x^2}\right)-\frac{2}{\hbar}\eta W(x)\Psi^*\Psi.$$
 De forma que
-$$\frac{\partial\rho(x,t)}{\partial t}+\frac{\partial j(x,t)}{\partial x}=-\frac{2}{\hbar}\eta W(x)\rho(x,t)$$
+$$\frac{\partial\rho(x,t)}{\partial t}+\frac{\partial j(x,t)}{\partial x}=-\frac{2}{\hbar}\eta W(x)\rho(x,t).$$
 
 Demostración de:
 \begin{equation}
-    \langle E \rangle_{\text{discreto}} = \frac{1}{\Delta x^2} \left[1-\cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right]                  \label{eqanexo:ediscreta}
+    \langle E \rangle_{\text{discreto}} = \frac{1}{\Delta x^2} \left[1-\cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right] .                 \label{eqanexo:ediscreta}
 \end{equation}
 La resolución de:
-$$\int_{-\infty}^{\infty} e^{-\sigma_0^2 (k-k_0)^2} \cos(k \Delta x)\ dk$$ se puede calcular mediante \textit{Wolfram Mathematica} mediante el siguiente script:
+$$\int_{-\infty}^{\infty} e^{-\sigma_0^2 (k-k_0)^2} \cos(k \Delta x)\ dk.$$ se puede calcular mediante \textit{Wolfram Mathematica} mediante el siguiente script:
 \begin{lstlisting}[language=Mathematica]
     Integrate[Exp[-\[Sigma]^2*(k-k0)^2]*Cos[k*\[CapitalDelta]x], {k,-Infinity,Infinity}]
 \end{lstlisting}
 El resultado es directamente 
-$$\frac{e^{-\frac{\Delta x^2}{4 \sigma^2}} \sqrt{\pi}}{\sqrt{\sigma^2}}\cos(k_0\Delta x)$$
+$$\frac{e^{-\frac{\Delta x^2}{4 \sigma^2}} \sqrt{\pi}}{\sqrt{\sigma^2}}\cos(k_0\Delta x).$$
 Sustituyendo:
-$$\langle E \rangle_{\text{discreto}} =\frac{1}{\Delta x^2} \left[1- \frac{\sigma_0}{\sqrt{\pi}}\frac{e^{-\frac{\Delta x^2}{4 \sigma^2}} \sqrt{\pi}}\sigma \cos(k_0\Delta x) \right]$$
-$$\langle E \rangle_{\text{discreto}} = \frac{1}{\Delta x^2} \left[1-\cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right]$$
+$$\langle E \rangle_{\text{discreto}} =\frac{1}{\Delta x^2} \left[1- \frac{\sigma_0}{\sqrt{\pi}}\frac{e^{-\frac{\Delta x^2}{4 \sigma^2}} \sqrt{\pi}}\sigma \cos(k_0\Delta x) \right].$$
+$$\langle E \rangle_{\text{discreto}} = \frac{1}{\Delta x^2} \left[1-\cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right].$$
 Demotración de:
 \begin{equation}
-    \langle (k-k_0)^2 \rangle = \frac{1}{2\sigma^2} \label{eqanexo:kk0}
+    \langle (k-k_0)^2 \rangle = \frac{1}{2\sigma^2}. \label{eqanexo:kk0}
 \end{equation}
-$$\langle (k-k_0)^2 \rangle=\int_{-\infty}^{\infty}\Psi^*(x)(k-k_0)^2\Psi(x)\ dx=\int_{-\infty}^{\infty}(k-k_0)^2|\Psi(x)|^2\ dx$$
+$$\langle (k-k_0)^2 \rangle=\int_{-\infty}^{\infty}\Psi^*(x)(k-k_0)^2\Psi(x)\ dx=\int_{-\infty}^{\infty}(k-k_0)^2|\Psi(x)|^2\ dx.$$
 Sabemos que $p=-i\hbar \frac{d}{dx}$. Como $p=\hbar k$ entonces $k=-i \frac{d}{dx}$. Hallamos $k\Psi(x)$:
-$$k\Psi(x) = -i \left(-\frac{2x}{2\sigma^2}+ik_0 \right) \frac{1}{(2\pi\sigma_0^2)^{1/4}}e^{-\frac{(x-x_0)^2}{2\sigma^2}} e^{ik_0 x} = -i \left( -\frac{x}{\sigma^2} + ik_0 \right) \Psi(x) = \left( i\frac{x}{\sigma^2} + k_0 \right) \Psi(x)$$
+$$k\Psi(x) = -i \left(-\frac{2x}{2\sigma^2}+ik_0 \right) \frac{1}{(2\pi\sigma_0^2)^{1/4}}e^{-\frac{(x-x_0)^2}{2\sigma^2}} e^{ik_0 x} = -i \left( -\frac{x}{\sigma^2} + ik_0 \right) \Psi(x) = \left( i\frac{x}{\sigma^2} + k_0 \right) \Psi(x).$$
 Entonces:
-$$(k-k_0)\Psi(x) =i\frac{x}{\sigma^2}\Psi(x)$$
-$$\langle (k-k_0)^2 \rangle =\int_{-\infty}^{\infty} \left|i\frac{x}{\sigma^2}\Psi(x) \right|^2 \ dx=\frac{1}{\sigma^4}\int_{-\infty}^{\infty}x^2|\Psi(x)|^2 \ dx=\frac{1}{\sigma^4}\langle x^2 \rangle $$
+$$(k-k_0)\Psi(x) =i\frac{x}{\sigma^2}\Psi(x).$$
+$$\langle (k-k_0)^2 \rangle =\int_{-\infty}^{\infty} \left|i\frac{x}{\sigma^2}\Psi(x) \right|^2 \ dx=\frac{1}{\sigma^4}\int_{-\infty}^{\infty}x^2|\Psi(x)|^2 \ dx=\frac{1}{\sigma^4}\langle x^2 \rangle .$$
 Sabemos que $\Delta x$ y $\sigma$ están relacionadas por \ref{eq:anchura3}. Sustituyendo:
-$$\langle (k-k_0)^2 \rangle=\frac{1}{2\sigma^2}$$
+$$\langle (k-k_0)^2 \rangle=\frac{1}{2\sigma^2}.$$
 
 \chapter{Códigos} \label{apendice2}
 
