@@ -1,3 +1,4 @@
+#coeficientes_energias_cap.py
 #Coeficientes de reflexión y transmisión
 #Barrido de energías
 #CAP
@@ -8,14 +9,13 @@ import numpy as np
 
 from scipy.integrate import simpson
 from scipy.sparse import diags
-from scipy.sparse.linalg import spsolve
 from scipy.sparse.linalg import factorized
 
 import matplotlib.pyplot as plt
 
 from potenciales import seleccion_potencial
 
-from coeficientes import calcular_coeficientes,RT_teorica
+from coeficientes import RT_teorica
 
 t0=time.perf_counter() #tiempo inicial
 
@@ -52,8 +52,6 @@ V_complejo=V-1j*W
 
 #Parámetros
 alpha=1j*hbar*dt/(4*m*dx**2)
-beta=hbar**2/(2*m*dx**2)
-cte_p=(-1j*hbar)/(2*dx)
 
 #Diagonal de A principal
 A_diag=1+2*alpha+0.5*1j*dt*V_complejo
@@ -116,6 +114,7 @@ for i in range(len(k_valores)):
         psi[0]=0.0 #Imponemos condiciones de frontera
         psi[-1]=0.0
 
+        #Cálculo de la densidad de corriente
         dpsi_izq=(psi[idx_izq+1]-psi[idx_izq-1])/(2*dx)
         j_izq=np.imag(np.conj(psi[idx_izq])*dpsi_izq)
         R_corriente=R_corriente-j_izq*dt
@@ -123,8 +122,6 @@ for i in range(len(k_valores)):
         dpsi_der=(psi[idx_der+1]-psi[idx_der-1])/(2*dx)
         j_der=np.imag(np.conj(psi[idx_der])*dpsi_der)
         T_corriente=T_corriente+j_der*dt
-
-    R_valor,T_valor=calcular_coeficientes(x,psi,x_R_potencial,x_T_potencial)    
 
     R_sim.append(R_corriente)
     T_sim.append(T_corriente)
@@ -158,8 +155,8 @@ ax2.grid(True, linestyle='--')
 fig2.tight_layout()
 fig2.savefig('T_CAP.png')
 
-R_sim = np.array(R_sim)
-T_sim = np.array(T_sim)
+R_sim=np.array(R_sim)
+T_sim=np.array(T_sim)
 
 fig3, ax3 = plt.subplots(figsize=(8, 4))
 ax3.plot(E_valores,(R_sim+T_sim), color='red', lw=1.5, label='R+T Simulación')

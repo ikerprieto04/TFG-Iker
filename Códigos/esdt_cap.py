@@ -1,4 +1,5 @@
 #MÉTODO CRANK-NICOLSON CON CAP
+#Evolución temporal del paquete
 
 import time
 

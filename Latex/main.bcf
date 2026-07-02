@@ -2396,6 +2396,8 @@
     <bcf:citekey order="21" intorder="1">manassaldi_thomas</bcf:citekey>
     <bcf:citekey order="22" intorder="1">adamopoulos2024time</bcf:citekey>
     <bcf:citekey order="23" intorder="1" nocite="1">*</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">bransden2000quantum</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">griffiths2018introduction</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nty">

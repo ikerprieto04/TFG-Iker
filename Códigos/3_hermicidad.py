@@ -1,4 +1,4 @@
-#3.2.1 Hermiticidad
+#3.3.1 Hermiticidad
 
 import numpy as np
 

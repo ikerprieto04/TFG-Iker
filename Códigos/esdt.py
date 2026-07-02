@@ -1,4 +1,7 @@
+#esdt.py
 #MÉTODO CRANK-NICOLSON
+#Evolución temporal del paquete
+#Animación
 
 import numpy as np
 
@@ -104,10 +107,6 @@ ax1.set_ylabel('$|\psi|^2$, Re($\psi$), Im($\psi$)', fontsize=12)
 ax1.set_title('Evolución de la ESDT', fontsize=14)
 ax1.legend()
 
-#Texto que muestra el tiempo y la energía
-texto_tiempo = ax1.text(0.05, 0.80, '', transform=ax1.transAxes, fontsize=12)
-texto_energia = ax1.text(0.05, 0.70, '', transform=ax1.transAxes, fontsize=12)
-
 h_inicial=H @ psi
 E_inicial=np.real(np.vdot(psi,h_inicial))*dx
 
@@ -131,6 +130,7 @@ lista_delta_x=[delta_x_inicial]
 lista_incertidumbres=[xp_inicial]
 lista_altura=[np.max(np.abs(psi)**2)]
 
+#Textos que muestran el tiempo, energia y norma
 texto_tiempo = ax1.text(0.05, 0.80, '', transform=ax1.transAxes, fontsize=12)
 texto_energia = ax1.text(0.05, 0.70, '', transform=ax1.transAxes, fontsize=12)
 texto_norma = ax1.text(0.05, 0.60, '', transform=ax1.transAxes, fontsize=12)
@@ -243,12 +243,10 @@ fig7.savefig('conservacion_norma.png')
 
 if potencial=='libre':
     #Gráfica de incertidumbre
-    tiempos=np.array(tiempos)
-    incertidumbres=np.array(lista_incertidumbres)
 
     fig3, ax3 = plt.subplots(figsize=(8, 4))
     ax3.plot(tiempos, incertidumbres_teo, lw=1, color='purple', label='Teórico')
-    ax3.plot(tiempos, incertidumbres, lw=1, color='green', linestyle='--',label='Simulación')
+    ax3.plot(tiempos, lista_incertidumbres, lw=1, color='green', linestyle='--',label='Simulación')
     ax3.set_title('Principio de incertidumbre')
     ax3.set_xlabel('Tiempo (s)')
     ax3.set_ylabel('$\Delta x \Delta p$')
@@ -306,15 +304,3 @@ if potencial=='libre':
     fig6.tight_layout()
     fig6.savefig('altura.png')
 
-
-x_R_potencial=-1
-x_T_potencial=1
-
-R_sim,T_sim=calcular_coeficientes(x,psi,x_R_potencial,x_T_potencial)
-
-suma_RT=R_sim+T_sim
-
-print(f'Energía inicial: {E_libre:.4f}')
-print(f'R: {R_sim:.4f}')
-print(f'T: {T_sim:.4f}')
-print(f'suma_RT: {suma_RT:.4f}')

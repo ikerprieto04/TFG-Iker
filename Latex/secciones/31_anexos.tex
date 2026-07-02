@@ -3,6 +3,403 @@
 \appendixpage
 
 \chapter{Demostraciones} \label{apendice1}
+\section{Resolución analítica de potenciales unidimensionales} \label{secanexo:resolucion}
+Para realizar las demostraciones que llevan a las soluciones de los potenciales de la Sección \ref{sec:potenciales1D} (en concreto de las subsecciones \ref{sec:potencial_escalon}, \ref{sec:bajada}, \ref{sec:barrera}, \ref{sec:pozo} y \ref{sec:delta}) nos apoyaremos en \cite{bransden2000quantum} y \cite{griffiths2018introduction}.
+\subsection{Potencial escalón} \label{secanexo:escalon}
+\subsubsection{Caso $\bm{0<E<V_0}$}
+\begin{itemize}
+    \item Región $x<0$ ($V=0$):
+    \[
+    \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
+    \]
+    
+    \item Región $x>0$ ($V=V_0$):
+    \[
+    \frac{d^2\psi_{II}}{dx^2}-\kappa^2\psi_{II}=0,\quad\text{donde}\quad \kappa^2=\frac{2m(V_0-E)}{\hbar^2}.
+    \]
+\end{itemize}
+
+Las soluciones generales para cada intervalo son:
+\[
+\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
+\]
+\[
+\psi_{II}(x)=Ce^{\kappa x}+De^{-\kappa x}\quad\text{para }x>0.
+\]
+En la región $x>0$, el término exponencial $e^{\kappa x}$ diverge. Por lo que imponemos que $C=0$.\newline
+De este modo, la solución del sistema se reduce a:
+\[
+\psi(x)=
+\begin{cases}
+Ae^{ikx}+Be^{-ikx} & x<0. \\[4pt]
+De^{-\kappa x} & x>0.
+\end{cases}
+\]
+Físicamente, $A$ es la amplitud de la onda incidente, $B$ es la amplitud de la onda reflejada, y $D$ corresponde a la onda en la región prohibida.\newline
+Imponemos continuidad de la función de onda y de la primera derivada en $x=0$.
+\begin{itemize}
+    \item $\psi_I(0)=\psi_{II}(0)$:
+    \[
+    A+B=D.
+    \]
+    
+    \item $\psi'_I(0)=\psi'_{II}(0)$:
+    \[
+    ikA-ikB=-\kappa D.
+    \]
+\end{itemize}
+Despejamos $A$ y $B$:
+\[
+\begin{cases}
+A=\frac{1+i\kappa/k}{2}D. \\[4pt]
+B=\frac{1-i\kappa/k}{2}D.
+\end{cases}
+\Longrightarrow\frac{B}{A}=\frac{1-i\kappa/k}{1+i\kappa/k}=\frac{1-i\sqrt{\frac{V_0}{E}-1}}{1+i\sqrt{\frac{V_0}{E}-1}}.
+\]
+El coeficiente de reflexión ($R$) se define como el cociente entre el flujo de probabilidad reflejado y el incidente.
+\begin{equation}
+R=\frac{v|B|^2}{v|A|^2}=\frac{|B|^2}{|A|^2}.
+\end{equation}
+Observando la relación de $B/A$ hallada en el paso anterior, el numerador $(1-i\kappa/k)$ es exactamente el complejo conjugado del denominador $(1+iN/k)$. Por lo tanto,
+\[
+R=1.
+\]
+Este resultado indica que ocurre una reflexión total de la partícula.\newline
+El coeficiente de transmisión ($T$) se define como el cociente entre el flujo de probabilidad transmitido y el incidente.
+\begin{equation}
+T=\frac{v'|C|^2}{v|A|^2}.
+\end{equation}
+Puesto que la probabilidad total de las corrientes se debe conservar ($R+T=1$), entonces:
+\[
+T=0.
+\]
+
+\subsubsection{Caso \bm{$E>V_0$}}
+ 
+\begin{itemize}
+    \item Región $x<0$ ($V=0$):
+    \[
+    \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
+    \]
+    \item Región $x>0$ ($V=V_0$):
+    \[
+    \frac{d^2\psi_{II}}{dx^2}+k'^2\psi_{II}=0,\quad\text{donde}\quad k'^2=\frac{2m(E-V_0)}{\hbar^2}.
+    \]
+\end{itemize}
+Las soluciones generales para cada intervalo son:
+\[
+\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
+\]
+\[
+\psi_{II}(x)=Ce^{ik'x}+De^{-ik'x}\quad\text{para }x>0.
+\]
+Asumiendo que la partícula incide únicamente desde la izquierda, la condición de contorno física exige descartar el último término, por lo que $D=0$.
+De este modo, la solución del sistema se reduce a:
+\[
+\psi(x)=
+\begin{cases}
+Ae^{ikx}+Be^{-ikx} & x<0. \\[4pt]
+Ce^{ik' x} & x>0.
+\end{cases}
+\]
+Imponemos continuidad de la función de onda y de la primera derivada en $x=0$.
+\begin{itemize}
+    \item $\psi_I(0)=\psi_{II}(0)$:
+    \[
+    A+B=C.
+    \]
+    
+    \item $\psi'_I(0)=\psi'_{II}(0)$:
+    \[
+    k(A-B)=k'C.
+    \]
+\end{itemize}
+Podemos expresar las amplitudes $B$ y $C$ en función de $A$. Operando algebraicamente se llega a:
+\[
+\frac{B}{A}=\frac{k-k'}{k+k'}.
+\]
+\[
+\frac{C}{A}=\frac{2k}{k+k'}.
+\]
+Y los coeficientes de reflexión y de transmisión adquieren la siguiente forma:
+\[
+R=\frac{|B|^2}{|A|^2}=\frac{(k-k')^2}{(k+k')^2}=\left[\frac{1-\sqrt{1-V_0/E}}{1+\sqrt{1-V_0/E}}\right]^2.
+\]
+\[
+T=\frac{v'|C|^2}{v|A|^2}=\frac{4kk'}{(k+k')^2}=\frac{4\sqrt{1-V_0/E}}{\left[1+\sqrt{1-V_0/E}\right]^2}.
+\]
+
+\subsection{Escalón de bajada} \label{secanexo:bajada}
+
+\subsubsection{Caso \bm{$E>0$}}
+\begin{itemize}
+    \item Región $x<0$:
+    \[
+    \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0.
+    \]
+    donde el número de onda incidente es
+    \[
+    k=\frac{\sqrt{2mE}}{\hbar}
+    ,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
+    \]   
+    \item Región $x>0$
+    \[
+    \frac{d^2\psi_{II}}{dx^2}+q^2\psi_{II}=0
+    ,\quad\text{donde}\quad
+    q=\frac{\sqrt{2m(E+V_0)}}{\hbar}.
+    \]
+\end{itemize}
+Las soluciones generales a estas ecuaciones diferenciales son combinaciones de ondas planas complejas:
+\[
+\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
+\]
+\[
+\psi_{II}(x)=Ce^{iqx}+De^{-iqx}\quad\text{para }x>0.
+\]
+Como no hay ninguna fuente de partículas viniendo desde $+\infty$ hacia la izquierda en la región $II$, la condición de contorno exige que la constante $D=0$. Por lo tanto, las funciones quedan como:
+\[
+\psi(x)=
+\begin{cases}
+Ae^{ikx}+Be^{-ikx} & x<0. \\[4pt]
+Ce^{iqx} & x>0.
+\end{cases}
+\]
+Imponemos continuidad:
+\begin{itemize}
+    \item $\psi_{I}(0)=\psi_{II}(0)$:
+    \[
+    A+B=C.
+    \]
+    \item $\psi_{I}'(0)=\psi_{II}(0)$:
+    \[
+    k(A-B)=qC.
+    \]
+\end{itemize}
+Al igual que en \ref{sec:potencial_escalon}, expresamos las amplitudes reflejada y transmitida ($B$ y $C$) en función de la incidente ($A$):
+\[
+\frac{B}{A}=\frac{k-q}{k+q}.
+\]
+\[
+\frac{C}{A}=\frac{2k}{k+q}.
+\]
+\[
+R=\frac{|B|^2}{|A|^2}=\left(\frac{k-q}{k+q}\right)^2=\left[\frac{\sqrt{E}-\sqrt{E+V_0}}{\sqrt{E}+\sqrt{E+V_0}}\right]^2.
+\]
+\[
+T=\frac{q}{k}\frac{|C|^2}{|A|^2}=\frac{q}{k}\left(\frac{2k}{k+q}\right)^2=\frac{4kq}{(k+q)^2}=\frac{4\sqrt{E(E+V_0)}}{\left(\sqrt{E}+\sqrt{E+V_0}\right)^2}.
+\]
+\subsubsection{Caso \bm{$0>E>-V_0$}}
+En este caso, no tiene sentido definir coeficientes de reflexión y transmisión debido a que para $x<0$ no hay onda incidente ni flujo entrante y no existe el concepto de onda incidente, reflejada o transmitida.
+
+
+\subsection{Barrera de potencial} \label{secanexo:barrera}
+\subsubsection{Caso \bm{$E>V_0$}}
+En las regiones $I$ ($x<0$) y $III$ ($x>a$) la ESIT es:
+\[
+\frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
+\]
+En la región $II$ ($0<x<a$):
+\[
+\frac{d^2\psi_{II}}{dx^2}+k'^2\psi_{II}=0,\quad\text{donde}\quad k'^2=\frac{2m(E-V_0)}{\hbar^2}.
+\]
+Las soluciones generales para cada intervalo son ondas oscilatorias:
+\[
+\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
+\]
+\[
+\psi_{II}(x)=Ce^{ik'x}+De^{-ik'x}\quad\text{para }0<x<a.
+\]
+\[
+\psi_{III}(x)=Fe^{ikx}+Ge^{-ikx}\quad\text{para }x>a.
+\]
+La condición de contorno impone que $G=0$.
+Imponemos continuidad:
+\begin{itemize}
+    \item $\psi_{I}(0)=\psi_{II}(0)$:
+    \[
+    A+B=C+D \qquad ik(A-B)=ik'(C-D).
+    \]
+    \item $\psi_{II}(a)=\psi_{III}(a)$:
+    \[
+    Ce^{ik'a}+De^{-ik'a}=Fe^{ika} \qquad ik'(Ce^{ik'a}-De^{-ik'a})=ikFe^{ika}.
+    \]
+\end{itemize}
+Se obtienen las proporciones de las amplitudes $B/A$ y $C/A$ y los coeficientes de dispersión:
+\[
+R=\left[1+\frac{4E(E-V_0)}{V_0^2\sin^2(k'a)}\right]^{-1}.
+\]
+\[
+T=\left[1+\frac{V_0^2\sin^2(k'a)}{4E(E-V_0)}\right]^{-1}.
+\]
+La transmisión solo será perfecta ($T=1$) cuando ocurra una resonancia de interferencia destructiva en las reflexiones, es decir, cuando $k'a=n\pi$ para $n=1,2,3,\dots$
+\subsubsection{Caso \bm{$E<V_0$}}
+En las regiones exteriores el comportamiento es el mismo:
+\[
+\frac{d^2\psi}{dx^2}+k^2\psi=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
+\]
+Sin embargo, dentro de la barrera ($0<x<a$), la ecuación se reescribe como:
+\[
+\frac{d^2\psi}{dx^2}-\kappa^2\psi=0,\quad\text{donde}\quad \kappa=\frac{\sqrt{2m(V_0-E)}}{\hbar}.
+\]
+Las soluciones para las regiones son:
+\[
+\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
+\]
+\[
+\psi_{II}(x)=Ce^{\kappa x}+De^{-\kappa x}\quad\text{para }0<x<a.
+\]
+\[
+\psi_{III}(x)=Fe^{ikx}\quad\text{para }x>a.
+\]
+donde ya hemos impuesto $G=0$.
+\begin{itemize}
+    \item $\psi_{I}(0)=\psi_{II}(0)$, $\psi'_{I}(0)=\psi'_{II}(0)$:
+    \[
+    A+B=C+D, \qquad ik(A-B)=\kappa(C-D).
+    \]
+    \item $\psi_{II}(a)=\psi_{III}(a)$, $\psi'_{II}(a)=\psi'_{III}(a)$:
+    \[
+    Ce^{\kappa a}+De^{-\kappa a}=Fe^{ika}, \qquad \kappa(Ce^{\kappa a}-De^{-\kappa a})=ikFe^{ika}.
+    \]
+\end{itemize}
+Existe una probabilidad finita de que la partícula aparezca en $x>a$ a través de un fenómeno conocido como \textit{efecto túnel}.\newline
+Resolviendo el sistema se determinan los coeficientes:
+\[
+R=\left[1+\frac{4E(V_0-E)}{V_0^2\sinh^2(\kappa a)}\right]^{-1}.
+\]
+\[
+T=\left[1+\frac{V_0^2\sinh^2(\kappa a)}{4E(V_0-E)}\right]^{-1}.
+\]
+A medida que se incrementa la anchura $a$ o la altura del potencial $V_0$, el término $\sinh^2(\kappa a)$ crece exponencialmente, lo que reduce la probabilidad de que ocurra el efecto túnel.
+
+\subsection{Pozo finito} \label{secanexo:pozo}
+En las regiones $I$ ($x<-a$) y $III$ ($x>a$) la ESIT es:
+\[
+\frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
+\]
+En la región $II$ ($-a<x<a$):
+\[
+\frac{d^2\psi_{II}}{dx^2}+q^2\psi_{II}=0,\quad\text{donde}\quad q=\frac{\sqrt{2m(E+V_0)}}{\hbar}.
+\]
+Las soluciones son:
+\[
+\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<-a.
+\]
+\[
+\psi_{II}(x)=Ce^{iqx}+De^{-iqx}\quad\text{para }-a<x<a.
+\]
+\[
+\psi_{III}(x)=Fe^{ikx}\quad\text{para }x>a.
+\]
+donde hemos impuesto la condición de contorno para $G=0$. Nuevamente:
+\begin{itemize}
+    \item $\psi_{I}(-a)=\psi_{II}(-a)$:
+    \[
+    Ae^{-ika}+Be^{ika}=Ce^{-iqa}+De^{iqa}.
+    \]
+    \item $\psi'_{I}(-a)=\psi'_{II}(-a)$:
+    \[
+    ik(Ae^{-ika}-Be^{ika})=iq(Ce^{-iqa}-De^{iqa}).
+    \]
+    \item $\psi_{II}(a)=\psi_{III}(a)$:
+    \[
+    Ce^{iqa}+De^{-iqa}=Fe^{ika}.
+    \]
+    \item $\psi'_{II}(a)=\psi'_{III}(a)$:
+    \[
+    iq(Ce^{iqa}-De^{-iqa})=ikFe^{ika}.
+    \]
+\end{itemize}
+Obtenemos $R$ y $T$.
+\[
+R=\left[1+\frac{4E(E+V_0)}{V_0^2\sin^2(2qa)}\right]^{-1}.
+\]
+\[
+T=\left[1+\frac{V_0^2\sin^2(2qa)}{4E(E+V_0)}\right]^{-1}.
+\]
+La transmisión es perfecta ($T=1$) siempre que se cumpla la condición $\sin(2qa)=0$. Esto ocurre cuando $2qa=n\pi$ siendo $n$ un número entero. Es decir, ocurre para ciertas energías, las cuales son:
+\[
+E_n+V_0=\frac{n^2\pi^2\hbar^2}{2m(2a)^2}.
+\]
+A estas energías  la partícula no rebota hacia atrás.
+
+
+\subsection{Delta} \label{secanexo:delta}
+\subsubsection{Caso Delta repulsiva (\bm{$\alpha>0,\ E>0$})}
+Para $x\neq 0$, el potencial es nulo, por lo que la ecuación se reduce a
+\[
+\frac{d^2\psi}{dx^2}+k^2\psi=0, \quad\text{donde}\quad
+k=\frac{\sqrt{2mE}}{\hbar}.
+\]
+\[
+\psi_{I}(x) = A e^{ikx} + B e^{-ikx}.
+\]
+\[
+\psi_{II}(x) = C e^{ikx} + D e^{-ikx}.
+\]
+Imponemos $D = 0$, de forma que la función de onda queda de la siguiente manera:
+\[
+\psi(x)=
+\begin{cases}
+A e^{ikx} + B e^{-ikx} & x<0.\\
+C e^{ikx} & x>0.
+\end{cases}
+\]
+\begin{itemize}
+    \item $\psi_I(0)=\psi_{II}(0)$: \[
+A + B = C.
+\]
+\end{itemize}
+La derivada presenta un salto debido al potencial delta. Integrando la ecuación de Schrödinger en un intervalo $[-\epsilon,\epsilon]$ y tomando $\epsilon\to 0$ se obtiene:
+\[
+\Delta\left(\frac{d\psi}{dx}\right)
+\equiv 
+\left.\frac{d\psi}{dx}\right|_{0^+}
+-
+\left.\frac{d\psi}{dx}\right|_{0^-}
+=
+-\frac{2m\alpha}{\hbar^2}\ \psi(0).
+\]
+
+Calculando las derivadas y sustituyendo se obtiene
+\[
+ikC - ik(A-B)
+= -\frac{2m\alpha}{\hbar^2}(A+B).
+\]
+Definiendo la constante adimensional
+$\beta \equiv \frac{m\alpha}{\hbar^2 k}$
+se obtiene finalmente:
+\[
+\frac{B}{A} = \frac{i\beta}{1-i\beta},\
+\qquad
+\frac{C}{A}= \frac{1}{1-i\beta}.
+\]
+y, por lo tanto:
+\[
+R
+= \frac{1+\beta^2}{\beta^2}=\frac{1}{1 + \dfrac{2\hbar^2 E}{m\alpha^2}}.
+\]
+\[
+T 
+= \frac{1}{1+\beta^2}
+= \frac{1}{1 + \dfrac{m\alpha^2}{2\hbar^2 E}}.
+\]
+
+\subsubsection{Caso Delta atractiva (\bm{$\alpha<0,\ E>0$})}
+Al igual que en el caso anterior, $E>0$ para que las soluciones sean de scattering. En este caso, el coeficiente $\beta$ es negativo, pero en los coeficientes de reflexión y de transmisión aparece como $\beta^2$, por lo que dichos coeficientes son iguales a los del caso de la delta repulsiva.
+
+
+
+
+
+
+
+
+
+
+
+
+\section{Otras demostraciones}
 Demostración de:
 \begin{gather}
     \Phi(k).\\
@@ -116,5 +513,1071 @@ Sabemos que $\Delta x$ y $\sigma$ están relacionadas por \ref{eq:anchura3}. Sus
 $$\langle (k-k_0)^2 \rangle=\frac{1}{2\sigma^2}.$$
 
 \chapter{Códigos} \label{apendice2}
+A continuación, se mostrarán los códigos utilizados en las simulaciones.\\
+\begin{lstlisting}
+    #metodologia_computacional.py
+
+import time
+
+import numpy as np
+
+from scipy.sparse import diags
+from scipy.sparse.linalg import norm
+from scipy.sparse.linalg import eigsh
+from scipy.sparse.linalg import spsolve
+
+import matplotlib.pyplot as plt
+
+#Constantes
+hbar=1
+m=1
+
+#3.3.1 Hermiticidad
+
+#Dominio espacial
+L_herm=100
+nx_herm=1000
+x_herm=np.linspace(-L_herm,L_herm,nx_herm)
+dx_herm=x_herm[1]-x_herm[0] #interespaciado de puntos espaciales
+beta_herm=hbar**2/(2*m*dx_herm**2)
+
+#Construcción de H
+H_diag=2*beta_herm*np.ones(nx_herm-2)
+H_lat=-beta_herm*np.ones(nx_herm-3)
+H=diags([H_lat,H_diag,H_lat],[-1,0,1],format='csc',dtype='float')
+
+H_traspuesta=H.T
+
+diferencia_herm=norm(H-H_traspuesta)
+
+print(f"||H - H^{daga}|| = {diferencia_herm:.10e}")
+
+#3.3.2. Comparación de autovalores
+
+L_auto=100
+nx_auto=1000
+x_auto=np.linspace(-L_auto,L_auto,nx_auto)
+dx_auto=x_auto[1]-x_auto[0] #interespaciado de puntos espaciales
+N_auto=nx_auto-2 #nodos internos (sin tener en cuenta los extremos)
+
+#Números cuánticos n
+n_auto=np.arange(1,N_auto+1)
+
+#Energías en espectro continuo
+E_continuo=(hbar*n_auto*np.pi)**2/(8*m*L_auto**2)
+
+#Energías en espectro discreto
+E_discreto=(1/dx_auto**2)*(1-np.cos((n_auto*np.pi)/(N_auto+1)))
+
+fig1, ax1 = plt.subplots(figsize=(8, 4))
+
+#Gráfica de espectros de energía
+ax1.plot(n_auto, E_continuo, 'b-', lw=2, label='Continuo (Teórico)')
+ax1.plot(n_auto, E_discreto, 'r--', lw=2, label='Discreto (Numérico)')
+ax1.set_xlabel('$n$')
+ax1.set_ylabel('$E_n$')
+ax1.legend()
+ax1.grid(True, linestyle=':')
+
+fig1.tight_layout()
+fig1.savefig('3_comparacion_autovalores.png')
+
+#Error relativo
+error_rel=np.abs(E_discreto-E_continuo)/E_continuo
+
+umbral_error=0.05
+indices_fuera_limite=np.where(error_rel>umbral_error)[0]
+
+#Hallar n_limite
+if len(indices_fuera_limite)>0:
+    n_limite=n_auto[indices_fuera_limite[0]]
+    porcentaje_limite=(n_limite/nx_auto)*100
+else:
+    n_limite=N_auto
+    porcentaje_limite=100.0
+
+print(f"n límite: {n_limite}")
+
+fig2, ax2 = plt.subplots(figsize=(8, 4))
+ax2.plot(n_auto,error_rel*100, color='darkorange', lw=2, label='Error relativo (%)')
+ax2.axhline(umbral_error*100, color='red', linestyle='--', alpha=0.7, label='Umbral del 5%')
+ax2.axvline(n_limite, color='gray', linestyle=':', alpha=0.7)
+
+ax2.set_title('Error Relativo vs n')
+ax2.set_xlabel('$n$')
+ax2.set_ylabel('Error Relativo (%)')
+ax2.set_yscale('log')
+ax2.legend()
+ax2.grid(True, which="both", linestyle=':')
+
+fig2.tight_layout()
+fig2.savefig('3_comparacion_autovalores_error.png')
+
+#3.3.3. Análisis de convergencia y error
+
+L_conv=100
+
+#Energía teórica del estado fundamental (n=1)
+E1_teo=(np.pi**2*hbar**2)/(8*m*L_conv**2)
+
+#Error para distintos nx
+nx_valores=[50,100,200,500,1000,2000,5000]
+dx_valores=[]
+errores=[]
+
+for nx in nx_valores:
+    x_conv=np.linspace(-L_conv,L_conv,nx)
+    dx_conv=x_conv[1]-x_conv[0] #interespaciado de puntos espaciales
+    dx_valores.append(dx_conv)
+
+    beta_conv=hbar**2/(2*m*dx_conv**2)
+
+    #Importante, ahora el tamaño es N-2 porque los bordes son cero
+    H_diag_conv=2*beta_conv*np.ones(nx-2)
+    H_lat_conv=-beta_conv*np.ones(nx-3)
+
+    H_conv=diags([H_lat_conv,H_diag_conv,H_lat_conv],[-1,0,1],format='csc',dtype='float')
+
+    #eigsh busca autovalores y autovectores para matrices con diagonales
+    #k=1 (un solo autovalor), which='SA' (smallest algebraic)
+    autovalores,autovectores=eigsh(H_conv,k=1,which='SA')
+
+    E1_num=autovalores[0]
+
+    error=abs(E1_num-E1_teo)
+    errores.append(error)
+
+dx_valores=np.array(dx_valores)
+errores=np.array(errores)
+
+log_dx=np.log(dx_valores)
+log_errores=np.log(errores)
+
+coef_ajuste=np.polyfit(log_dx,log_errores,1)
+pendiente=coef_ajuste[1]
+C=coef_ajuste[0]
+
+log_ajuste=np.polyval(coef_ajuste,log_dx)
+ajuste=np.exp(log_ajuste)
+
+#Cálculo de R^2
+ss_res=np.sum((log_errores-log_ajuste)**2)
+ss_tot=np.sum((log_errores-np.mean(log_errores))**2)
+r2=1-ss_res/ss_tot
+
+fig1,ax1=plt.subplots(figsize=(8, 4))
+ax1.loglog(dx_valores,errores,'o',label='Datos numéricos', markersize=3)
+ax1.loglog(dx_valores,ajuste, 'r-', linewidth=0.5, 
+           label=f'error = $C \cdot dx^{{{coef_ajuste[0]:.3f}}}$\nR^2 = {r2:.4f}')
+ax1.set_title('Convergencia del error')
+ax1.set_xlabel('$\Delta x$')
+ax1.set_ylabel(r'$|E_{\mathrm{num}}-E_n|$')
+ax1.legend()
+ax1.grid(True)
+fig1.tight_layout()
+fig1.savefig('3_analisis_convergencia.png')
+
+print(f"Coeficientes: {coef_ajuste}")
+print(f"R^2: {r2:.6f}")
+
+#3.5. Coste computacional
+
+nx_coste=2000 #número de puntos espaciales
+L_coste=200
+x_coste=np.linspace(-L_coste,L_coste,nx_coste)
+dx_coste=x_coste[1]-x_coste[0] #interespaciado de puntos espaciales
+dt_coste=0.01 #Interespaciado de puntos temporales
+
+# Definimos tamaños de malla decrecientes/crecientes para evaluar el coste
+N_valores = [50, 100, 200, 400, 600, 800, 1000, 1200, 1500, 2000, 3000, 5000]
+
+tiempos_densos = []
+tiempos_dispersos = []
+
+for N in N_valores:
+    #Matriz tridiagonal A
+    alpha_coste=1j*hbar*dt_coste/(4*m*dx_coste**2)
+    A_diag_coste=(1+2*alpha_coste)*np.ones(N)
+    A_lat_coste=-alpha_coste*np.ones(N - 1)
+    
+    #Vector b del lado derecho
+    b=np.ones(N,dtype=complex)
+    
+    #Solver disperso (rápido)
+    A_disperso=diags([A_lat_coste,A_diag_coste,A_lat_coste],[-1, 0, 1],format='csc')
+    
+    #Tiempos
+    t0=time.perf_counter()
+    x_disperso=spsolve(A_disperso,b)
+    t1=time.perf_counter()
+    t_disperso=t1- t0
+    tiempos_dispersos.append(t_disperso)
+    
+    #Solver denso (lento)
+    A_denso=A_disperso.toarray() # Convertimos la estructura dispersa a una matriz completa NxN
+    
+    t0=time.perf_counter()
+    x_dense=np.linalg.solve(A_denso, b)
+    t1=time.perf_counter()
+    t_denso=t1 - t0
+    tiempos_densos.append(t_denso)
+    
+    #Mostramos tiempos
+    print(f"Nx = {N} | Tiempo Denso: {t_denso:.5f} s | Tiempo Disperso: {t_disperso:.5f} s")
+
+#lineal
+fig1, ax1= plt.subplots(figsize=(8,4))
+
+ax1.plot(N_valores, tiempos_densos, 'ro-', lw=2, label='Solver Denso (O(N^3))')
+ax1.plot(N_valores, tiempos_dispersos, 'bo-', lw=2, label='Solver Disperso (O(N))')
+ax1.set_title('Coste computacional')
+ax1.set_xlabel('Tamaño de la malla (Nx)')
+ax1.set_ylabel('Tiempo de ejecución (s)')
+ax1.legend()
+ax1.grid(True, linestyle=':')
+
+fig1.tight_layout()
+fig1.savefig('3_coste_computacional_1.png')
+
+#log-log
+fig2, ax2= plt.subplots(figsize=(8, 4))
+ax2.loglog(N_valores, tiempos_densos, 'ro-', lw=2, label='Solver Denso')
+ax2.loglog(N_valores, tiempos_dispersos, 'bo-', lw=2, label='Solver Disperso')
+
+N_array = np.array(N_valores)
+linea_N3=(tiempos_densos[-1]/N_array[-1]**3)*N_array**3
+linea_N1=(tiempos_dispersos[-1]/N_array[-1])*N_array
+
+ax2.loglog(N_valores,linea_N3, 'k--', alpha=0.5, label='O(N^3)')
+ax2.loglog(N_valores,linea_N1, 'k:', alpha=0.5, label='O(N)')
+
+ax2.set_title('Análisis de algoritmos')
+ax2.set_xlabel('Tamaño de la malla (Nx)')
+ax2.set_ylabel('Tiempo de ejecución (s)')
+ax2.legend()
+ax2.grid(True, which="both", linestyle=':')
+
+fig2.tight_layout()
+fig2.savefig('3_coste_computacional_2.png')
+\end{lstlisting}
 
 
+\begin{lstlisting}
+    #coeficientes.py
+#Coeficientes de reflexión y transmisión
+
+import numpy as np
+from scipy.integrate import simpson
+
+def calcular_coeficientes(x,psi,x_R,x_T):
+    #Calcula los coeficientes R y T numéricos integrando la densidad de probabilidad
+    intervalo_R=x<x_R
+    intervalo_T=x>x_T
+    R_valor=simpson(np.abs(psi[intervalo_R])**2,x[intervalo_R])
+    T_valor=simpson(np.abs(psi[intervalo_T])**2,x[intervalo_T])
+
+    return R_valor,T_valor
+
+def RT_teorica(E_valores,tipo_potencial,V_0,m,hbar,a,alpha):
+    #Calcula las expresiones teóricas de R y T
+    R_teo=np.zeros_like(E_valores)
+    T_teo=np.zeros_like(E_valores)
+
+    for i in range(len(E_valores)):
+        e=E_valores[i]
+
+        if tipo_potencial=='escalón':
+            if e<=V_0:
+                R_teo[i]=1.0
+                T_teo[i]=0.0
+            else:
+                R_teo[i]=((1-np.sqrt(1-V_0/e))/(1+np.sqrt(1-V_0/e)))**2
+                T_teo[i]=(4*np.sqrt(1-V_0/e))/(1+np.sqrt(1-V_0/e))**2
+
+        if tipo_potencial=='bajada':
+            R_teo[i]=((np.sqrt(e)-np.sqrt(e+V_0))/(np.sqrt(e)+np.sqrt(e+V_0)))**2
+            T_teo[i]=(4*np.sqrt(e*(e+V_0)))/(np.sqrt(e)+np.sqrt(e+V_0))**2
+
+        if tipo_potencial=='barrera':
+            if e<V_0:
+                kappa=np.sqrt((2*m*(V_0-e))/hbar**2)
+                R_teo[i]=1/(1+((4*e*(e-V_0))/(V_0**2*np.sinh(kappa*a)**2)))
+                T_teo[i]=1/(1+(V_0**2*np.sinh(kappa*a)**2)/(4*e*(V_0-e)))
+            elif e>V_0:
+                k=np.sqrt(2*m*(e-V_0))/hbar
+                R_teo[i]=1/(1+((4*e*(e-V_0))/(V_0**2*np.sin(k*a)**2)))
+                T_teo[i]=1/(1+(V_0**2*np.sin(k*a)**2)/(4*e*(e-V_0)))
+            else:
+                T_teo[i]=1/(1+(m*V_0*a**2)/(2*hbar**2))
+                R_teo[i]=1.0-T_teo[i]
+    
+        if tipo_potencial=='pozo':
+            q=np.sqrt(2*m*(e+V_0))/hbar
+            R_teo[i]=1/(1+((4*e*(e+V_0))/(V_0**2*np.sin(2*q*a)**2)))
+            T_teo[i]=1/(1+(V_0**2*np.sin(2*q*a)**2)/(4*e*(e+V_0)))
+
+        if tipo_potencial=='delta_repulsiva' or tipo_potencial=='delta_atractiva':
+            R_teo[i]=1/(1+(2*hbar**2*e)/(m*alpha**2))
+            T_teo[i]=1/(1+(m*alpha**2)/((2*hbar**2*e)))
+
+        if tipo_potencial=='doble_delta':
+            k=np.sqrt(2*m*e)/hbar
+            beta=(m*alpha)/(hbar**2*k)
+            T_teo[i]=1/(1+4*(beta**2)*(np.cos(k*a)+beta*np.sin(k*a))**2)
+
+        if tipo_potencial=='doble_barrera':
+            k=np.sqrt(2*m*e)/hbar
+            if e<V_0:
+                kappa1=np.sqrt(2*m*(V_0-e))/hbar
+                parentesis=np.cosh(kappa1*a)*np.cos(k*a)+((kappa1**2-k**2)/(2*k*kappa1))*np.sinh(kappa1*a)*np.sin(k*a)
+                factor =((kappa1**2+k**2)**2)/((k*kappa1)**2)*(np.sinh(kappa1*a)**2)
+                T_teo[i] =1 /(1+factor*(parentesis**2))
+            elif e > V_0:
+                kappa2=np.sqrt(2*m*(e-V_0))/hbar
+                parentesis=np.cos(kappa2*a)*np.cos(k*a)-((kappa2**2+k**2)/(2*k*kappa2))*np.sin(kappa2*a)*np.sin(k*a)
+                factor=((kappa2**2-k**2)**2)/((k*kappa2)**2)*(np.sin(kappa2*a)**2)
+                T_teo[i] =1 /(1+factor*(parentesis**2))
+            else:
+                parentesis=np.cos(k*a)+(m*V_0*a/hbar**2)*(np.sin(k*a)/k)
+                factor=(m*V_0*a/hbar**2)**2
+                T_teo[i] =1/(1+factor*(parentesis**2))
+            R_teo[i]=1.0-T_teo[i]
+
+        if tipo_potencial=='n_deltas':
+            k=np.sqrt(2*m*e)/hbar
+            beta=(m*alpha)/(hbar**2*k)
+            cos_qa=np.cos(k*a)+beta*np.sin(k*a)
+            qa=np.arccos(cos_qa+0j) #para evitar errores
+            N=4
+            T_teo[i]=np.real(1/(1+(beta**2)*(np.sin(N*qa)/np.sin(qa))**2))
+            R_teo[i] = 1.0 - T_teo[i]
+
+        if tipo_potencial=='barrera_wkb':
+            if e<V_0:
+                gamma=(np.sqrt(2*m*(V_0-e))/hbar)*a
+                T_teo[i]=np.exp(-2*gamma)
+                R_teo[i]=1.0-T_teo[i]
+            else:
+                T_teo[i]=1.0
+                R_teo[i]=0.0
+
+        if tipo_potencial=='barrera_suave':
+            if e<V_0:
+                x_0=1
+                x_retorno=a*np.sqrt(np.log(V_0/e))
+                x1=x_0-x_retorno
+                x2=x_0+x_retorno
+
+                #Integración
+                x_int=np.linspace(x1,x2,500)
+                V_int=V_0*np.exp(-((x_int-x_0)/a)**2)
+                
+                kappa=np.sqrt(2*m*np.maximum(0,V_int-e))/hbar
+                gamma=simpson(kappa,x_int)  # Integral
+                
+                T_teo[i]=np.exp(-2*gamma)
+                R_teo[i]=1.0-T_teo[i]
+            else:
+                T_teo[i]=1.0
+                R_teo[i]=0.0
+
+
+    return R_teo,T_teo
+\end{lstlisting}
+
+\begin{lstlisting}
+    #coeficientes_energias.py
+#Coeficientes de reflexión y transmisión
+#Barrido de energías
+
+import time
+
+import numpy as np
+
+from scipy.integrate import simpson
+from scipy.sparse import diags
+from scipy.sparse.linalg import factorized
+
+import matplotlib.pyplot as plt
+
+from potenciales import seleccion_potencial
+
+from coeficientes import calcular_coeficientes,RT_teorica
+
+t0=time.perf_counter() #tiempo inicial
+
+#Constantes
+hbar=1
+m=1
+
+#Dominio espacial
+nx=2001 #número de puntos espaciales
+L=100
+x=np.linspace(-L,L,nx)
+dx=x[1]-x[0] #interespaciado de puntos espaciales
+
+
+#Dominio temporal
+nt=10000 #Número de puntos temporales
+dt=0.01 #Interespaciado de puntos temporales
+
+#Potencial
+potencial='delta_atractiva'
+V_0=2
+V=seleccion_potencial(x,potencial,V_0)
+
+#Parámetros
+alpha=1j*hbar*dt/(4*m*dx**2)
+
+#Diagonal de A principal
+A_diag=1+2*alpha+0.5*1j*dt*V
+
+#Diagonal de A superior e inferior a la principal
+A_lat=-alpha*np.ones(nx-1)
+
+#Diagonal de B principal
+B_diag=1-2*alpha-0.5*1j*dt*V
+
+#Diagonal de B superior e inferior a la principal
+B_lat=alpha*np.ones(nx-1)
+
+#Matrices A y B. Formato csc para guardar los elementos que no sean 0. Útil porque estas matrices tendrán 3 diagonales no nulas
+A=diags([A_lat,A_diag,A_lat],[-1,0,1],format='csc',dtype='complex')
+
+B=diags([B_lat,B_diag,B_lat],[-1,0,1],format='csc',dtype='complex')
+
+#Factorización de A
+A_resolver=factorized(A)
+
+k_valores=np.linspace(0.5,3.0,100)
+E_valores=(hbar*k_valores)**2/(2*m)
+
+R_sim=[]
+T_sim=[]
+
+#Zona de "integración"
+x_R_potencial=-1
+x_T_potencial=1
+
+#Bucle principal
+for i in range(len(k_valores)):
+    k=k_valores[i]
+    E=E_valores[i]
+
+    #Paquete gaussiano
+    x0=-30 #Posición inicial
+    sigma=10 #Ancho del paquete
+    psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k*x)
+    norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
+    psi=psi/norma #Normalización
+
+    eta=2 #factor que hace que la simulación ni se estanque ni que dure mucho
+    nt=int(eta*abs(x0)/(k*dt)) #Número de pasos temporales, debe ser entero
+    #el paquete de ondas debe tener tiempo suficiente para chocar contra el potencial y alejarse
+    
+    for step in range(nt):
+
+        b=B@psi #Vector b del lado derecho
+
+        psi=A_resolver(b) #Resolvemos el sistema
+
+        psi[0]=0.0 #Imponemos condiciones de frontera
+        psi[-1]=0.0
+
+    R_valor,T_valor=calcular_coeficientes(x,psi,x_R_potencial,x_T_potencial)
+
+    R_sim.append(R_valor)
+    T_sim.append(T_valor)
+
+fig1, ax1 = plt.subplots(figsize=(8, 4))
+ax1.plot(E_valores,T_sim, color='red', lw=1.5, label='Simulación T')
+ax1.plot(E_valores,R_sim, color='blue', lw=1.5, label='Simulación R')
+ax1.set_title('Coeficientes Simulación')
+ax1.set_xlabel('E')
+ax1.set_ylabel('R,T')
+ax1.legend()
+ax1.grid(True, linestyle='--')
+fig1.tight_layout()
+fig1.savefig('RT_simulacion.png')
+
+a=2
+alphadelta=3
+
+R_teo,T_teo=RT_teorica(E_valores,potencial,V_0,m,hbar,a,alphadelta)
+
+
+fig2, ax2 = plt.subplots(figsize=(8, 4))
+ax2.plot(E_valores,T_sim, color='red', lw=1.5, label='T Simulación')
+ax2.plot(E_valores,T_teo, color='blue',linestyle=':', lw=1.5, label='T Teórico')
+ax2.set_title('T vs E')
+ax2.set_xlabel('E')
+ax2.set_ylabel('T')
+ax2.legend()
+ax2.grid(True, linestyle='--')
+fig2.tight_layout()
+fig2.savefig('T.png')
+
+R_sim = np.array(R_sim)
+T_sim = np.array(T_sim)
+
+fig3, ax3 = plt.subplots(figsize=(8, 4))
+ax3.plot(E_valores,(R_sim+T_sim), color='red', lw=1.5, label='R+T Simulación')
+ax3.axhline(y=1,color='black',linestyle='--', linewidth=1, label='R+T=1')
+ax3.set_title('Suma de R y T')
+ax3.set_xlabel('E')
+ax3.set_ylabel('R+T')
+ax3.legend()
+ax3.grid(True, linestyle='--')
+fig3.tight_layout()
+fig3.savefig('sumaRT.png')
+
+plt.show()
+
+t1=time.perf_counter() #tiempo final
+
+print(f"Tiempo de simulación:{t1-t0:.3f} s")
+\end{lstlisting}
+
+\begin{lstlisting}
+    #coeficientes_energias_cap.py
+#Coeficientes de reflexión y transmisión
+#Barrido de energías
+#CAP
+
+import time
+
+import numpy as np
+
+from scipy.integrate import simpson
+from scipy.sparse import diags
+from scipy.sparse.linalg import factorized
+
+import matplotlib.pyplot as plt
+
+from potenciales import seleccion_potencial
+
+from coeficientes import RT_teorica
+
+t0=time.perf_counter() #tiempo inicial
+
+#Constantes
+hbar=1
+m=1
+
+#Dominio espacial
+nx=5001 #número de puntos espaciales
+L=250
+x=np.linspace(-L,L,nx)
+dx=x[1]-x[0] #interespaciado de puntos espaciales
+
+
+#Dominio temporal
+nt=10000 #Número de puntos temporales
+dt=0.01 #Interespaciado de puntos temporales
+
+#Potencial
+potencial='barrera'
+V_0=1
+V=seleccion_potencial(x,potencial,V_0)
+
+#Potencial complejo CAP
+x_W=200 #Aquí empieza el CAP
+m_cap=2 #orden del polinomio
+eta_cap=0.01 #intensidad
+
+W=np.zeros_like(x)
+W[x>x_W]=eta_cap*(x[x>x_W]-x_W)**m_cap #CAP en el borde derecho
+W[x<-x_W]=eta_cap*(-x[x<-x_W]-x_W)**m_cap #CAP en el borde izquierdo
+V_complejo=V-1j*W
+
+
+#Parámetros
+alpha=1j*hbar*dt/(4*m*dx**2)
+
+#Diagonal de A principal
+A_diag=1+2*alpha+0.5*1j*dt*V_complejo
+
+#Diagonal de A superior e inferior a la principal
+A_lat=-alpha*np.ones(nx-1)
+
+#Diagonal de B principal
+B_diag=1-2*alpha-0.5*1j*dt*V_complejo
+
+#Diagonal de B superior e inferior a la principal
+B_lat=alpha*np.ones(nx-1)
+
+#Matrices A y B. Formato csc para guardar los elementos que no sean 0. Útil porque estas matrices tendrán 3 diagonales no nulas
+A=diags([A_lat,A_diag,A_lat],[-1,0,1],format='csc',dtype='complex')
+
+B=diags([B_lat,B_diag,B_lat],[-1,0,1],format='csc',dtype='complex')
+
+#Factorización de A
+A_resolver=factorized(A)
+
+k_valores=np.linspace(0.5,3.0,100)
+E_valores=(hbar*k_valores)**2/(2*m)
+
+R_sim=[]
+T_sim=[]
+
+#Zona de "integración"
+x_R_potencial=-199
+x_T_potencial=3
+
+#Índices para medir el flujo
+idx_izq=np.argmin(np.abs(x-x_R_potencial))
+idx_der=np.argmin(np.abs(x-x_T_potencial))
+
+#Bucle principal
+for i in range(len(k_valores)):
+    k=k_valores[i]
+    E=E_valores[i]
+
+    x0=-120 #Posición inicial
+    sigma=40 #Ancho del paquete
+    psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k*x)
+    norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
+    psi=psi/norma #Normalización
+
+    eta=4 #factor que hace que la simulación ni se estanque ni que dure mucho
+    nt=int(eta*abs(x0)/(k*dt)) #Número de pasos temporales, debe ser entero
+    #el paquete de ondas debe tener tiempo suficiente para chocar contra el potencial y alejarse
+    
+    R_corriente=0
+    T_corriente=0
+
+    for step in range(nt):
+
+        b=B@psi #Vector b del lado derecho
+
+        psi=A_resolver(b) #Resolvemos el sistema
+
+        psi[0]=0.0 #Imponemos condiciones de frontera
+        psi[-1]=0.0
+
+        #Cálculo de la densidad de corriente
+        dpsi_izq=(psi[idx_izq+1]-psi[idx_izq-1])/(2*dx)
+        j_izq=np.imag(np.conj(psi[idx_izq])*dpsi_izq)
+        R_corriente=R_corriente-j_izq*dt
+
+        dpsi_der=(psi[idx_der+1]-psi[idx_der-1])/(2*dx)
+        j_der=np.imag(np.conj(psi[idx_der])*dpsi_der)
+        T_corriente=T_corriente+j_der*dt
+
+    R_sim.append(R_corriente)
+    T_sim.append(T_corriente)
+
+fig1, ax1 = plt.subplots(figsize=(8, 4))
+ax1.plot(E_valores,T_sim, color='red', lw=1.5, label='Simulación T')
+ax1.plot(E_valores,R_sim, color='blue', lw=1.5, label='Simulación R')
+ax1.set_title('Coeficientes Simulación')
+ax1.set_xlabel('E')
+ax1.set_ylabel('R,T')
+ax1.legend()
+ax1.grid(True, linestyle='--')
+fig1.tight_layout()
+fig1.savefig('RT_CAP.png')
+
+V_0=1
+a=2
+alphadelta=3
+
+R_teo,T_teo=RT_teorica(E_valores,potencial,V_0,m,hbar,a,alphadelta)
+
+
+fig2, ax2 = plt.subplots(figsize=(8, 4))
+ax2.plot(E_valores,T_sim, color='red', lw=1.5, label='T Simulación')
+ax2.plot(E_valores,T_teo, color='blue',linestyle=':', lw=1.5, label='T Teórico')
+ax2.set_title('T vs E')
+ax2.set_xlabel('E')
+ax2.set_ylabel('T')
+ax2.legend()
+ax2.grid(True, linestyle='--')
+fig2.tight_layout()
+fig2.savefig('T_CAP.png')
+
+R_sim=np.array(R_sim)
+T_sim=np.array(T_sim)
+
+fig3, ax3 = plt.subplots(figsize=(8, 4))
+ax3.plot(E_valores,(R_sim+T_sim), color='red', lw=1.5, label='R+T Simulación')
+ax3.axhline(y=1,color='black',linestyle='--', linewidth=1, label='R+T=1')
+ax3.set_title('Suma de R y T')
+ax3.set_xlabel('E')
+ax3.set_ylabel('R+T')
+ax3.legend()
+ax3.grid(True, linestyle='--')
+fig3.tight_layout()
+fig3.savefig('sumaRT_CAP.png')
+
+plt.show()
+
+t1=time.perf_counter() #tiempo final
+
+print(f"Tiempo de ejecución:{t1-t0:.3f} s")
+\end{lstlisting}
+
+\begin{lstlisting}
+    #esdt.py
+#MÉTODO CRANK-NICOLSON
+#Evolución temporal del paquete
+#Animación
+
+import numpy as np
+
+from scipy.integrate import simpson
+from scipy.sparse import diags
+from scipy.sparse.linalg import spsolve
+from scipy.sparse.linalg import factorized
+
+import matplotlib.pyplot as plt
+import matplotlib.animation as animation
+
+from potenciales import seleccion_potencial
+
+from coeficientes import calcular_coeficientes
+
+
+#Constantes
+hbar=1
+m=1
+
+#Dominio espacial
+nx=2001 #número de puntos espaciales
+L=400
+x=np.linspace(-L,L,nx)
+dx=x[1]-x[0] #interespaciado de puntos espaciales
+
+
+#Dominio temporal
+nt=10000 #Número de puntos temporales
+dt=0.01 #Interespaciado de puntos temporales
+dframe=20
+
+#Función de onda
+#Parámetros del paquete gaussiano
+x0=-30 #Posición inicial
+k0=1.5 #Frecuencia y velocidad de grupo
+sigma=2 #Ancho del paquete
+psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k0*x)
+norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
+psi=psi/norma #Normalización
+E_libre=(hbar*k0)**2/(2*m)+(hbar**2)/(4*m*sigma**2) #Energía
+
+#Potencial
+potencial='libre'
+V_0=0.5
+V=seleccion_potencial(x,potencial,V_0)
+
+#Parámetros
+alpha=1j*hbar*dt/(4*m*dx**2)
+beta=hbar**2/(2*m*dx**2)
+cte_p=(-1j*hbar)/(2*dx)
+
+#Diagonal de A principal
+A_diag=1+2*alpha+0.5*1j*dt*V
+
+#Diagonal de A superior e inferior a la principal
+A_lat=-alpha*np.ones(nx-1)
+
+#Diagonal de B principal
+B_diag=1-2*alpha-0.5*1j*dt*V
+
+#Diagonal de B superior e inferior a la principal
+B_lat=alpha*np.ones(nx-1)
+
+#Matrices A y B. Formato csc para guardar los elementos que no sean 0. Útil porque estas matrices tendrán 3 diagonales no nulas
+A=diags([A_lat,A_diag,A_lat],[-1,0,1],format='csc',dtype='complex')
+
+B=diags([B_lat,B_diag,B_lat],[-1,0,1],format='csc',dtype='complex')
+
+#Factorización de A
+A_resolver=factorized(A)
+
+#Diagonal de T y H principal
+T_diag=2*beta
+H_diag=T_diag+V
+
+#Diagonal de T y H superior e inferior a la diagonal
+P_lat=cte_p*np.ones(nx-1)
+T_lat=-beta*np.ones(nx-1)
+H_lat=T_lat
+
+#Matriz P (momento), T (energía cinética) y H (Hamiltoniano)
+P=diags([-P_lat,0,P_lat],[-1,0,1],format='csc',dtype='complex')
+T=diags([T_lat,T_diag,T_lat],[-1,0,1],format='csc',dtype='float')
+H=diags([H_lat,H_diag,H_lat],[-1,0,1],format='csc',dtype='float')
+
+#Representación de la función de onda
+fig, ax1 = plt.subplots(figsize=(10, 6))
+
+#Representación de la probabilidad, parte real y parte imaginaria
+line_prob, = ax1.plot(x, np.abs(psi)**2, color='blue', lw=1.5, label='$|\psi|^2$')
+line_real, = ax1.plot(x, np.real(psi), color='red', lw=1.5, label='$Re(\psi)$')
+line_imag, = ax1.plot(x, np.imag(psi), color='green', lw=1.5, label='$Im(\psi)$')
+
+plt.axhline(E_libre,color='red', linestyle='--', label=f'$E$')
+plt.axhline(V_0,color='orange', linestyle=':', linewidth=1, label=f'$V_0$')
+ax1.fill_between(x,0,V,color='gray',alpha=0.4,label=f'$V(x)$')
+
+ax1.set_xlim(-L, L)
+ax1.set_ylim(-1, 1)
+ax1.set_xlabel('$x$', fontsize=12)
+ax1.set_ylabel('$|\psi|^2$, Re($\psi$), Im($\psi$)', fontsize=12)
+ax1.set_title('Evolución de la ESDT', fontsize=14)
+ax1.legend()
+
+h_inicial=H @ psi
+E_inicial=np.real(np.vdot(psi,h_inicial))*dx
+
+x_esp_inicial=np.real(np.vdot(psi,x*psi))*dx
+x2_esp_inicial=np.real(np.vdot(psi,(x**2)*psi))*dx
+
+p_esp_inicial =np.real(np.vdot(psi, P @ psi))*dx
+p2_esp_inicial =2*m*np.real(np.vdot(psi, T @ psi))*dx
+
+delta_x_inicial=np.sqrt(x2_esp_inicial-x_esp_inicial**2)
+delta_p_inicial=np.sqrt(p2_esp_inicial-p_esp_inicial**2)
+xp_inicial=delta_x_inicial*delta_p_inicial
+
+norma_inicial=np.sqrt(simpson(np.abs(psi)**2,x))
+
+#Lista empezando con el valor inicial
+lista_norma=[norma_inicial]
+lista_energia=[E_inicial]
+lista_x_esp=[x_esp_inicial]
+lista_delta_x=[delta_x_inicial]
+lista_incertidumbres=[xp_inicial]
+lista_altura=[np.max(np.abs(psi)**2)]
+
+#Textos que muestran el tiempo, energia y norma
+texto_tiempo = ax1.text(0.05, 0.80, '', transform=ax1.transAxes, fontsize=12)
+texto_energia = ax1.text(0.05, 0.70, '', transform=ax1.transAxes, fontsize=12)
+texto_norma = ax1.text(0.05, 0.60, '', transform=ax1.transAxes, fontsize=12)
+
+#Función que inicializa la animación
+def inicializar():
+    line_prob.set_ydata(np.abs(psi)**2)
+    line_real.set_ydata(np.real(psi))
+    line_imag.set_ydata(np.imag(psi))
+    texto_tiempo.set_text('')
+    texto_energia.set_text('')
+    texto_norma.set_text('')
+    return line_prob,line_real,line_imag,texto_tiempo,texto_energia,texto_norma
+
+#Función que actualiza la animación
+def actualizar(frame):
+
+    global psi #psi cambia dentro de la función
+
+    for k in range(dframe):
+
+        b=B@psi #Vector b del lado derecho
+
+        psi=A_resolver(b) #Resolvemos el sistema
+
+        psi[0]=0.0 #Imponemos condiciones de frontera
+        psi[-1]=0.0
+
+    h=H@psi
+
+    E=np.real(np.vdot(psi,h))*dx
+
+    #Valores esperados de x,x**2
+    x_esp=np.real(np.vdot(psi,x*psi))*dx
+    x2_esp=np.real(np.vdot(psi,(x**2)*psi))*dx
+
+    #Valores esperados de p,p**2
+    p_esp=np.real(np.vdot(psi,P@psi))*dx
+    p2_esp=2*m*np.real(np.vdot(psi,T@psi))*dx
+
+    #Incertidumbres
+    delta_x=np.sqrt(x2_esp-x_esp**2)
+    delta_p=np.sqrt(p2_esp-p_esp**2)
+    xp=np.dot(delta_x,delta_p)
+
+    norma=np.sqrt(simpson(np.abs(psi)**2,x))
+
+    lista_norma.append(norma)
+    lista_energia.append(E)
+    lista_x_esp.append(x_esp)
+    lista_delta_x.append(delta_x)
+    lista_incertidumbres.append(xp)
+    lista_altura.append(np.max(np.abs(psi)**2))
+
+    line_prob.set_ydata(np.abs(psi)**2) #Actualizamos los datos
+    line_real.set_ydata(np.real(psi))
+    line_imag.set_ydata(np.imag(psi))
+
+    t=frame*dframe*dt
+
+    texto_tiempo.set_text(f'Tiempo: {t:.2f} s')
+    texto_energia.set_text(f'Energía: {E:.3f}')
+    texto_norma.set_text(f'Norma: {norma:.3f}')
+
+    t_capturas=[0,10,25,50,75,100,125,150,175,200]
+    if t in t_capturas:
+        nombre_captura=f'captura_t_{t}.png'
+        fig.savefig(nombre_captura,dpi=300)
+
+    #norma=simpson(np.abs(psi)**2,x)
+    #print(f"Norma: {norma}") #Imprimimos la norma por pantalla para asegurarnos de que es aprox. 1
+
+    return line_prob,line_real,line_imag,texto_tiempo,texto_energia,texto_norma
+
+
+
+#generar animación
+ani= animation.FuncAnimation(fig, actualizar, frames=nt//dframe, init_func=inicializar, interval=30)
+ani.save('esdt.gif', writer='pillow')
+
+tiempos=np.arange(len(lista_incertidumbres))*dframe*dt
+
+x_esp_teo=x0+(hbar*k0/m)*tiempos
+delta_x_teo=(sigma/np.sqrt(2))*(np.sqrt(1+((hbar*tiempos)/(m*sigma**2))**2))
+incertidumbres_teo=(hbar/2)*np.sqrt(1+((hbar*tiempos)/(2*m*delta_x_teo[0]**2))**2)
+
+promedio_energia=sum(lista_energia)/len(lista_energia)
+print(f'<E>: {promedio_energia:.6f}')
+
+#Gráfica de energía
+fig2, ax2 = plt.subplots(figsize=(8, 4))
+ax2.plot(tiempos,lista_energia, color='red', lw=1.5)
+ax2.set_title('Conservación de la energía')
+ax2.set_xlabel('Tiempo (s)')
+ax2.set_ylabel('Energía')
+ax2.grid(True, linestyle='--')
+fig2.tight_layout()
+fig2.savefig('conservacion_energia.png')
+
+#Gráfica de norma
+fig7, ax7 = plt.subplots(figsize=(8, 4))
+ax7.plot(tiempos,lista_norma, color='red', lw=1.5)
+ax7.set_ylim(1-1e-10,1+1e-10)
+ax7.set_title('Conservación de la norma')
+ax7.set_xlabel('Tiempo (s)')
+ax7.set_ylabel('Norma')
+ax7.grid(True, linestyle='--')
+fig7.tight_layout()
+fig7.savefig('conservacion_norma.png')
+
+if potencial=='libre':
+    #Gráfica de incertidumbre
+
+    fig3, ax3 = plt.subplots(figsize=(8, 4))
+    ax3.plot(tiempos, incertidumbres_teo, lw=1, color='purple', label='Teórico')
+    ax3.plot(tiempos, lista_incertidumbres, lw=1, color='green', linestyle='--',label='Simulación')
+    ax3.set_title('Principio de incertidumbre')
+    ax3.set_xlabel('Tiempo (s)')
+    ax3.set_ylabel('$\Delta x \Delta p$')
+    ax3.grid(True, linestyle='--')
+    ax3.legend()
+    fig3.tight_layout()
+    fig3.savefig('principio_incertidumbre.png')
+
+    #Gráfica de Ehrenfest
+    fig4, ax4 = plt.subplots(figsize=(8, 4))
+    ax4.plot(tiempos,x_esp_teo, color='purple', lw=1.5, label='Teórico')
+    ax4.plot(tiempos,lista_x_esp, color='green', lw=1.5, linestyle='--', label='Simulación')
+    ax4.set_title('Teorema de Ehrenfest')
+    ax4.set_xlabel('Tiempo (s)')
+    ax4.set_ylabel('$\langle x \\rangle$')
+    ax4.legend()
+    ax4.grid(True, linestyle='--')
+    fig4.tight_layout()
+    fig4.savefig('ehrenfest.png')
+
+    error_abs_ehrenfest =np.array(lista_x_esp)-np.array(x_esp_teo)
+    fig8, ax8 = plt.subplots(figsize=(9, 5))
+    ax8.plot(tiempos, np.abs(error_abs_ehrenfest), color='red', lw=1.8)
+    ax8.set_title('Error absoluto en Teorema de Ehrenfest')
+    ax8.set_xlabel('Tiempo (s)')
+    ax8.set_ylabel('$|\langle x \\rangle_{sim} - \langle x \\rangle_{teo}|$')
+    ax8.grid(True, linestyle='--')
+    fig8.tight_layout()
+    fig8.savefig('error_ehrenfest.png')
+
+    #Anchura
+    sigma_teo=np.array(delta_x_teo)*np.sqrt(2)
+    sigma_sim=np.array(lista_delta_x)*np.sqrt(2)
+    fig5, ax5 = plt.subplots(figsize=(8, 4))
+    ax5.plot(tiempos,sigma_teo, color='purple', lw=1.5, label='Teórico')
+    ax5.plot(tiempos,sigma_sim, color='green', lw=1.5, linestyle='--', label='Simulación')
+    ax5.set_title('Ensanchamiento del paquete')
+    ax5.set_xlabel('Tiempo (s)')
+    ax5.set_ylabel('$\sigma $')
+    ax5.legend()
+    ax5.grid(True, linestyle='--')
+    fig5.tight_layout()
+    fig5.savefig('anchura.png')
+
+    #Altura
+    altura_teo=1/((np.sqrt(2*np.pi))*np.array(delta_x_teo))
+    fig6, ax6 = plt.subplots(figsize=(8, 4))
+    ax6.plot(tiempos,altura_teo, color='purple', lw=1.5, label='Teórico')
+    ax6.plot(tiempos,lista_altura, color='green', lw=1.5, linestyle='--', label='Simulación')
+    ax6.set_title('Altura del paquete')
+    ax6.set_xlabel('Tiempo (s)')
+    ax6.set_ylabel('$|\psi|^2$')
+    ax6.legend()
+    ax6.grid(True, linestyle='--')
+    fig6.tight_layout()
+    fig6.savefig('altura.png')
+
+
+\end{lstlisting}
+
+\begin{lstlisting}
+    #potenciales.py
+#Potenciales
+
+import numpy as np
+
+def seleccion_potencial(x,tipo_potencial,V_0):
+    V=np.zeros_like(x)
+    dx=x[1]-x[0]
+    if tipo_potencial=='libre':
+        pass
+    if tipo_potencial=='escalón':
+        V[x>0]=V_0
+    if tipo_potencial=='bajada':
+        V[x>0]=-V_0    
+    if tipo_potencial=='barrera':
+        V[(x>=0)&(x<2)]=V_0
+    if tipo_potencial=='pozo':
+        V[(x>=-20)&(x<20)]=-V_0
+    if tipo_potencial=='delta_repulsiva':
+        x0=0
+        alphadelta=3
+        idx=np.argmin(np.abs(x-x0))
+        V[idx]=alphadelta/dx
+    if tipo_potencial=='delta_atractiva':
+        x0=0
+        alphadelta=-10
+        idx=np.argmin(np.abs(x-x0))
+        V[idx]=alphadelta/dx
+    if tipo_potencial=='doble_barrera':
+        V[((x>=0)&(x<20))|((x>=40)&(x<60))]=V_0
+    if tipo_potencial=='doble_delta':
+        alphadelta=3
+        a=2
+        idx0=np.argmin(np.abs(x-0))
+        idxa=np.argmin(np.abs(x-a))
+        V[idx0]=alphadelta/dx
+        V[idxa]=alphadelta/dx
+    if tipo_potencial=='n_deltas':
+        N=4
+        alphadelta=3
+        a=20
+        for n in range(N):
+            xn=n*a
+            idx=np.argmin(np.abs(x-xn))
+            V[idx]=alphadelta/dx
+    if tipo_potencial=='barrera_suave':
+        x_0=1 #centro de la barrera
+        a=2 
+        V=V_0*np.exp(-((x-x_0)/a)**2)
+        
+    return V
+
+\end{lstlisting}

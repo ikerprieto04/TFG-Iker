@@ -378,7 +378,9 @@ V_0 & x > 0.
 \label{fig:potencial_escalon}
 \end{minipage}
 \end{figure}
-El potencial escalón representa una discontinuidad abrupta de energía en el origen, cuyo esquema se muestra en la Figura \ref{fig:potencial_escalon}.
+El potencial escalón representa una discontinuidad abrupta de energía en el origen, cuyo esquema se muestra en la Figura \ref{fig:potencial_escalon}.\\
+La resolución completa de este potencial se encuentra en \ref{secanexo:escalon}.
+
 \subsubsection{Caso $\bm{0<E<V_0}$}
 \begin{itemize}
     \item Región $x<0$ ($V=0$):
@@ -391,43 +393,7 @@ El potencial escalón representa una discontinuidad abrupta de energía en el or
     \frac{d^2\psi_{II}}{dx^2}-\kappa^2\psi_{II}=0,\quad\text{donde}\quad \kappa^2=\frac{2m(V_0-E)}{\hbar^2}.
     \]
 \end{itemize}
-Las soluciones generales para cada intervalo son:
-\[
-\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
-\]
-\[
-\psi_{II}(x)=Ce^{\kappa x}+De^{-\kappa x}\quad\text{para }x>0.
-\]
-En la región $x>0$, el término exponencial $e^{\kappa x}$ diverge. Por lo que imponemos que $C=0$.\newline
-De este modo, la solución del sistema se reduce a:
-\[
-\psi(x)=
-\begin{cases}
-Ae^{ikx}+Be^{-ikx} & x<0. \\[4pt]
-De^{-\kappa x} & x>0.
-\end{cases}
-\]
-Físicamente, $A$ es la amplitud de la onda incidente, $B$ es la amplitud de la onda reflejada, y $D$ corresponde a la onda en la región prohibida.\newline
-Imponemos continuidad de la función de onda y de la primera derivada en $x=0$.
-\begin{itemize}
-    \item $\psi_I(0)=\psi_{II}(0)$:
-    \[
-    A+B=D.
-    \]
-    
-    \item $\psi'_I(0)=\psi'_{II}(0)$:
-    \[
-    ikA-ikB=-\kappa D.
-    \]
-\end{itemize}
-Despejamos $A$ y $B$:
-\[
-\begin{cases}
-A=\frac{1+i\kappa/k}{2}D. \\[4pt]
-B=\frac{1-i\kappa/k}{2}D.
-\end{cases}
-\Longrightarrow\frac{B}{A}=\frac{1-i\kappa/k}{1+i\kappa/k}=\frac{1-i\sqrt{\frac{V_0}{E}-1}}{1+i\sqrt{\frac{V_0}{E}-1}}.
-\]
+
 El coeficiente de reflexión ($R$) se define como el cociente entre el flujo de probabilidad reflejado y el incidente.
 \begin{equation}
 R=\frac{v|B|^2}{v|A|^2}=\frac{|B|^2}{|A|^2}.
@@ -458,49 +424,16 @@ T=0.
     \frac{d^2\psi_{II}}{dx^2}+k'^2\psi_{II}=0,\quad\text{donde}\quad k'^2=\frac{2m(E-V_0)}{\hbar^2}.
     \]
 \end{itemize}
-Las soluciones generales para cada intervalo son:
-\[
-\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
-\]
-\[
-\psi_{II}(x)=Ce^{ik'x}+De^{-ik'x}\quad\text{para }x>0.
-\]
-Asumiendo que la partícula incide únicamente desde la izquierda, la condición de contorno física exige descartar el último término, por lo que $D=0$.
-De este modo, la solución del sistema se reduce a:
-\[
-\psi(x)=
-\begin{cases}
-Ae^{ikx}+Be^{-ikx} & x<0. \\[4pt]
-Ce^{ik' x} & x>0.
-\end{cases}
-\]
-Imponemos continuidad de la función de onda y de la primera derivada en $x=0$.
-\begin{itemize}
-    \item $\psi_I(0)=\psi_{II}(0)$:
-    \[
-    A+B=C.
-    \]
-    
-    \item $\psi'_I(0)=\psi'_{II}(0)$:
-    \[
-    k(A-B)=k'C.
-    \]
-\end{itemize}
-Podemos expresar las amplitudes $B$ y $C$ en función de $A$. Operando algebraicamente se llega a:
-\[
-\frac{B}{A}=\frac{k-k'}{k+k'}.
-\]
-\[
-\frac{C}{A}=\frac{2k}{k+k'}.
-\]
-Y los coeficientes de reflexión y de transmisión adquieren la siguiente forma:
+Los coeficientes de reflexión y de transmisión adquieren la siguiente forma:
 \[
 R=\frac{|B|^2}{|A|^2}=\frac{(k-k')^2}{(k+k')^2}=\left[\frac{1-\sqrt{1-V_0/E}}{1+\sqrt{1-V_0/E}}\right]^2.
 \]
 \[
 T=\frac{v'|C|^2}{v|A|^2}=\frac{4kk'}{(k+k')^2}=\frac{4\sqrt{1-V_0/E}}{\left[1+\sqrt{1-V_0/E}\right]^2}.
 \]
-\subsection{Escalón de bajada}
+
+
+\subsection{Escalón de bajada} \label{sec:bajada}
 
 \begin{figure}[H]
 \centering
@@ -539,7 +472,8 @@ V(x) =
 \label{fig:escalon_bajada}
 \end{minipage}
 \end{figure}
-De manera inversa al caso anterior, el escalón de bajada describe una caída repentina en el potencial en $x=0$, tal como se representa en la Figura \ref{fig:escalon_bajada}:
+De manera inversa al caso anterior, el escalón de bajada describe una caída repentina en el potencial en $x=0$, tal como se representa en la Figura \ref{fig:escalon_bajada}.\\
+Su resolución se encuentra en \ref{secanexo:bajada}.
 \subsubsection{Caso \bm{$E>0$}}
 \begin{itemize}
     \item Región $x<0$:
@@ -558,39 +492,7 @@ De manera inversa al caso anterior, el escalón de bajada describe una caída re
     q=\frac{\sqrt{2m(E+V_0)}}{\hbar}.
     \]
 \end{itemize}
-Las soluciones generales a estas ecuaciones diferenciales son combinaciones de ondas planas complejas:
-\[
-\psi_I(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
-\]
-\[
-\psi_{II}(x)=Ce^{iqx}+De^{-iqx}\quad\text{para }x>0.
-\]
-Como no hay ninguna fuente de partículas viniendo desde $+\infty$ hacia la izquierda en la región $II$, la condición de contorno exige que la constante $D=0$. Por lo tanto, las funciones quedan como:
-\[
-\psi(x)=
-\begin{cases}
-Ae^{ikx}+Be^{-ikx} & x<0. \\[4pt]
-Ce^{iqx} & x>0.
-\end{cases}
-\]
-Imponemos continuidad:
-\begin{itemize}
-    \item $\psi_{I}(0)=\psi_{II}(0)$:
-    \[
-    A+B=C.
-    \]
-    \item $\psi_{I}'(0)=\psi_{II}(0)$:
-    \[
-    k(A-B)=qC.
-    \]
-\end{itemize}
-Al igual que en \ref{sec:potencial_escalon}, expresamos las amplitudes reflejada y transmitida ($B$ y $C$) en función de la incidente ($A$):
-\[
-\frac{B}{A}=\frac{k-q}{k+q}.
-\]
-\[
-\frac{C}{A}=\frac{2k}{k+q}.
-\]
+
 \[
 R=\frac{|B|^2}{|A|^2}=\left(\frac{k-q}{k+q}\right)^2=\left[\frac{\sqrt{E}-\sqrt{E+V_0}}{\sqrt{E}+\sqrt{E+V_0}}\right]^2.
 \]
@@ -599,7 +501,7 @@ T=\frac{q}{k}\frac{|C|^2}{|A|^2}=\frac{q}{k}\left(\frac{2k}{k+q}\right)^2=\frac{
 \]
 \subsubsection{Caso \bm{$0>E>-V_0$}}
 En este caso, no tiene sentido definir coeficientes de reflexión y transmisión debido a que para $x<0$ no hay onda incidente ni flujo entrante y no existe el concepto de onda incidente, reflejada o transmitida.
-\subsection{Barrera de potencial}
+\subsection{Barrera de potencial} \label{sec:barrera}
 \begin{figure}[H]
 \centering
 \begin{minipage}{0.45\textwidth}
@@ -641,7 +543,8 @@ V_0 & 0<x < a.
 \label{fig:barrera_potencial}
 \end{minipage}
 \end{figure}
-La barrera de potencial rectangular constituye una región confinada de altura $V_0$ y anchura $a$, cuyo perfil se esquematiza en la Figura \ref{fig:barrera_potencial}:
+La barrera de potencial rectangular constituye una región de altura $V_0$ y anchura $a$, cuyo perfil se esquematiza en la Figura \ref{fig:barrera_potencial}.\\
+Los detalles de cómo se ha llegado a las siguientes expresiones se encuentran en \ref{secanexo:barrera}.
 \subsubsection{Caso \bm{$E>V_0$}}
 En las regiones $I$ ($x<0$) y $III$ ($x>a$) la ESIT es:
 \[
@@ -651,29 +554,7 @@ En la región $II$ ($0<x<a$):
 \[
 \frac{d^2\psi_{II}}{dx^2}+k'^2\psi_{II}=0,\quad\text{donde}\quad k'^2=\frac{2m(E-V_0)}{\hbar^2}.
 \]
-Las soluciones generales para cada intervalo son ondas oscilatorias:
-\[
-\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
-\]
-\[
-\psi_{II}(x)=Ce^{ik'x}+De^{-ik'x}\quad\text{para }0<x<a.
-\]
-\[
-\psi_{III}(x)=Fe^{ikx}+Ge^{-ikx}\quad\text{para }x>a.
-\]
-La condición de contorno impone que $G=0$.
-Imponemos continuidad:
-\begin{itemize}
-    \item $\psi_{I}(0)=\psi_{II}(0)$:
-    \[
-    A+B=C+D \qquad ik(A-B)=ik'(C-D).
-    \]
-    \item $\psi_{II}(a)=\psi_{III}(a)$:
-    \[
-    Ce^{ik'a}+De^{-ik'a}=Fe^{ika} \qquad ik'(Ce^{ik'a}-De^{-ik'a})=ikFe^{ika}.
-    \]
-\end{itemize}
-Se obtienen las proporciones de las amplitudes $B/A$ y $C/A$ y los coeficientes de dispersión:
+Las expresiones de los coeficientes de dispersión son:
 \[
 R=\left[1+\frac{4E(E-V_0)}{V_0^2\sin^2(k'a)}\right]^{-1}.
 \]
@@ -690,27 +571,7 @@ Sin embargo, dentro de la barrera ($0<x<a$), la ecuación se reescribe como:
 \[
 \frac{d^2\psi}{dx^2}-\kappa^2\psi=0,\quad\text{donde}\quad \kappa=\frac{\sqrt{2m(V_0-E)}}{\hbar}.
 \]
-Las soluciones para las regiones son:
-\[
-\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<0.
-\]
-\[
-\psi_{II}(x)=Ce^{\kappa x}+De^{-\kappa x}\quad\text{para }0<x<a.
-\]
-\[
-\psi_{III}(x)=Fe^{ikx}\quad\text{para }x>a.
-\]
-donde ya hemos impuesto $G=0$.
-\begin{itemize}
-    \item $\psi_{I}(0)=\psi_{II}(0)$, $\psi'_{I}(0)=\psi'_{II}(0)$:
-    \[
-    A+B=C+D, \qquad ik(A-B)=\kappa(C-D).
-    \]
-    \item $\psi_{II}(a)=\psi_{III}(a)$, $\psi'_{II}(a)=\psi'_{III}(a)$:
-    \[
-    Ce^{\kappa a}+De^{-\kappa a}=Fe^{ika}, \qquad \kappa(Ce^{\kappa a}-De^{-\kappa a})=ikFe^{ika}.
-    \]
-\end{itemize}
+
 Existe una probabilidad finita de que la partícula aparezca en $x>a$ a través de un fenómeno conocido como \textit{efecto túnel}.\newline
 Resolviendo el sistema se determinan los coeficientes:
 \[
@@ -720,7 +581,7 @@ R=\left[1+\frac{4E(V_0-E)}{V_0^2\sinh^2(\kappa a)}\right]^{-1}.
 T=\left[1+\frac{V_0^2\sinh^2(\kappa a)}{4E(V_0-E)}\right]^{-1}.
 \]
 A medida que se incrementa la anchura $a$ o la altura del potencial $V_0$, el término $\sinh^2(\kappa a)$ crece exponencialmente, lo que reduce la probabilidad de que ocurra el efecto túnel.
-\subsection{Pozo finito}
+\subsection{Pozo finito} \label{sec:pozo}
 \begin{figure}[H]
 \centering
 \begin{minipage}{0.45\textwidth}
@@ -769,6 +630,8 @@ V(x) =
 \end{minipage}
 \end{figure}
 Ahora pasamos al estudio de un pozo de potencial finito y simétrico de anchura $2a$, representado gráficamente en la Figura \ref{fig:pozo_finito}.\\
+La demostración de cómo se ha llegado a las siguientex expresiones se encuentra detallada en \ref{secanexo:pozo}.
+\\
 En las regiones $I$ ($x<-a$) y $III$ ($x>a$) la ESIT es:
 \[
 \frac{d^2\psi_{I}}{dx^2}+k^2\psi_{I}=0,\quad\text{donde}\quad k^2=\frac{2mE}{\hbar^2}.
@@ -777,36 +640,8 @@ En la región $II$ ($-a<x<a$):
 \[
 \frac{d^2\psi_{II}}{dx^2}+q^2\psi_{II}=0,\quad\text{donde}\quad q=\frac{\sqrt{2m(E+V_0)}}{\hbar}.
 \]
-Las soluciones son:
-\[
-\psi_{I}(x)=Ae^{ikx}+Be^{-ikx}\quad\text{para }x<-a.
-\]
-\[
-\psi_{II}(x)=Ce^{iqx}+De^{-iqx}\quad\text{para }-a<x<a.
-\]
-\[
-\psi_{III}(x)=Fe^{ikx}\quad\text{para }x>a.
-\]
-donde hemos impuesto la condición de contorno para $G=0$. Nuevamente:
-\begin{itemize}
-    \item $\psi_{I}(-a)=\psi_{II}(-a)$:
-    \[
-    Ae^{-ika}+Be^{ika}=Ce^{-iqa}+De^{iqa}.
-    \]
-    \item $\psi'_{I}(-a)=\psi'_{II}(-a)$:
-    \[
-    ik(Ae^{-ika}-Be^{ika})=iq(Ce^{-iqa}-De^{iqa}).
-    \]
-    \item $\psi_{II}(a)=\psi_{III}(a)$:
-    \[
-    Ce^{iqa}+De^{-iqa}=Fe^{ika}.
-    \]
-    \item $\psi'_{II}(a)=\psi'_{III}(a)$:
-    \[
-    iq(Ce^{iqa}-De^{-iqa})=ikFe^{ika}.
-    \]
-\end{itemize}
-Obtenemos $R$ y $T$.
+
+Obtenemos $R$ y $T$:
 \[
 R=\left[1+\frac{4E(E+V_0)}{V_0^2\sin^2(2qa)}\right]^{-1}.
 \]
@@ -821,7 +656,7 @@ A estas energías  la partícula no rebota hacia atrás.
 
 
 
-\subsection{Delta}
+\subsection{Delta} \label{sec:delta}
 
 \begin{figure}[H]
 \centering
@@ -853,57 +688,15 @@ V(x) = \alpha\delta(x)
 \label{fig:delta_dirac}
 \end{minipage}
 \end{figure}
-El potencial modelado mediante una función delta de Dirac se encuentra localizado en el origen, tal como se muestra en la Figura \ref{fig:delta_dirac}:
+El potencial modelado mediante una función delta de Dirac se encuentra localizado en el origen, tal como se muestra en la Figura \ref{fig:delta_dirac}.\\
+Las soluciones de este potencial se hallan con detalle en \ref{secanexo:delta}.
 \subsubsection{Caso Delta repulsiva (\bm{$\alpha>0,\ E>0$})}
 Para $x\neq 0$, el potencial es nulo, por lo que la ecuación se reduce a
 \[
 \frac{d^2\psi}{dx^2}+k^2\psi=0, \quad\text{donde}\quad
 k=\frac{\sqrt{2mE}}{\hbar}.
 \]
-\[
-\psi_{I}(x) = A e^{ikx} + B e^{-ikx}.
-\]
-\[
-\psi_{II}(x) = C e^{ikx} + D e^{-ikx}.
-\]
-Imponemos $D = 0$, de forma que la función de onda queda de la siguiente manera:
-\[
-\psi(x)=
-\begin{cases}
-A e^{ikx} + B e^{-ikx} & x<0.\\
-C e^{ikx} & x>0.
-\end{cases}
-\]
-\begin{itemize}
-    \item $\psi_I(0)=\psi_{II}(0)$: \[
-A + B = C.
-\]
-\end{itemize}
-La derivada presenta un salto debido al potencial delta. Integrando la ecuación de Schrödinger en un intervalo $[-\epsilon,\epsilon]$ y tomando $\epsilon\to 0$ se obtiene:
-\[
-\Delta\left(\frac{d\psi}{dx}\right)
-\equiv 
-\left.\frac{d\psi}{dx}\right|_{0^+}
--
-\left.\frac{d\psi}{dx}\right|_{0^-}
-=
--\frac{2m\alpha}{\hbar^2}\ \psi(0).
-\]
-
-Calculando las derivadas y sustituyendo se obtiene
-\[
-ikC - ik(A-B)
-= -\frac{2m\alpha}{\hbar^2}(A+B).
-\]
-Definiendo la constante adimensional
-$\beta \equiv \frac{m\alpha}{\hbar^2 k}$
-se obtiene finalmente:
-\[
-\frac{B}{A} = \frac{i\beta}{1-i\beta},\
-\qquad
-\frac{C}{A}= \frac{1}{1-i\beta}.
-\]
-y, por lo tanto:
+Obtenemos $R$ y $T$:
 \[
 R
 = \frac{1+\beta^2}{\beta^2}=\frac{1}{1 + \dfrac{2\hbar^2 E}{m\alpha^2}}.

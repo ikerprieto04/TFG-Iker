@@ -1,1 +1,0 @@
-doble_barrera

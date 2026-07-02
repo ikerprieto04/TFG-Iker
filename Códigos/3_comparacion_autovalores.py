@@ -1,4 +1,4 @@
-#3.2.3. Comparación de autovalores
+#3.3.2. Comparación de autovalores
 
 import numpy as np
 
@@ -29,11 +29,6 @@ fig1, ax1 = plt.subplots(figsize=(8, 4))
 #Gráfica de espectros de energía
 ax1.plot(n, E_continuo, 'b-', lw=2, label='Continuo (Teórico)')
 ax1.plot(n, E_discreto, 'r--', lw=2, label='Discreto (Numérico)')
-#if n_limite:
- #   ax1.axvline(n_limite, color='gray', linestyle=':', alpha=0.8,
-  #              label=f'Límite Precisión (n={n_limite})')
-
-ax1.set_title('Autovalores: Continuo vs Discreto')
 ax1.set_xlabel('$n$')
 ax1.set_ylabel('$E_n$')
 ax1.legend()
@@ -46,8 +41,9 @@ fig1.savefig('3_comparacion_autovalores.png')
 error_rel=np.abs(E_discreto-E_continuo)/E_continuo
 
 umbral_error=0.05
-indices_fuera_limite=np.where(error_rel > umbral_error)[0]
+indices_fuera_limite=np.where(error_rel>umbral_error)[0]
 
+#Hallar n_limite
 if len(indices_fuera_limite)>0:
     n_limite=n[indices_fuera_limite[0]]
     porcentaje_limite=(n_limite/nx)*100

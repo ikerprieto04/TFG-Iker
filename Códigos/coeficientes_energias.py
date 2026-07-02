@@ -1,3 +1,4 @@
+#coeficientes_energias.py
 #Coeficientes de reflexión y transmisión
 #Barrido de energías
 
@@ -7,7 +8,6 @@ import numpy as np
 
 from scipy.integrate import simpson
 from scipy.sparse import diags
-from scipy.sparse.linalg import spsolve
 from scipy.sparse.linalg import factorized
 
 import matplotlib.pyplot as plt
@@ -40,8 +40,6 @@ V=seleccion_potencial(x,potencial,V_0)
 
 #Parámetros
 alpha=1j*hbar*dt/(4*m*dx**2)
-beta=hbar**2/(2*m*dx**2)
-cte_p=(-1j*hbar)/(2*dx)
 
 #Diagonal de A principal
 A_diag=1+2*alpha+0.5*1j*dt*V
@@ -78,6 +76,7 @@ for i in range(len(k_valores)):
     k=k_valores[i]
     E=E_valores[i]
 
+    #Paquete gaussiano
     x0=-30 #Posición inicial
     sigma=10 #Ancho del paquete
     psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k*x)
@@ -113,7 +112,6 @@ ax1.grid(True, linestyle='--')
 fig1.tight_layout()
 fig1.savefig('RT_simulacion.png')
 
-V_0=2
 a=2
 alphadelta=3
 

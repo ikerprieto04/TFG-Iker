@@ -1,9 +1,11 @@
+#coeficientes.py
 #Coeficientes de reflexión y transmisión
 
 import numpy as np
 from scipy.integrate import simpson
 
 def calcular_coeficientes(x,psi,x_R,x_T):
+    #Calcula los coeficientes R y T numéricos integrando la densidad de probabilidad
     intervalo_R=x<x_R
     intervalo_T=x>x_T
     R_valor=simpson(np.abs(psi[intervalo_R])**2,x[intervalo_R])
@@ -12,6 +14,7 @@ def calcular_coeficientes(x,psi,x_R,x_T):
     return R_valor,T_valor
 
 def RT_teorica(E_valores,tipo_potencial,V_0,m,hbar,a,alpha):
+    #Calcula las expresiones teóricas de R y T
     R_teo=np.zeros_like(E_valores)
     T_teo=np.zeros_like(E_valores)
 

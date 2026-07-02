@@ -1,5 +1,4 @@
-#Análisis de convergencia y error
-#Nuestra región estará limitada por un pozo infinito entre x=-L y x=L
+#3.3.3. Análisis de convergencia y error
 
 import numpy as np
 

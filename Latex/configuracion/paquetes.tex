@@ -45,18 +45,35 @@
     }
 \urlstyle{same}
 
+\usepackage{listings}
+\usepackage{xcolor}
+
+% Definición de colores estilo VS Code / Python IDLE
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolor}{rgb}{0.95,0.95,0.92}
 
 \lstset{
-    basicstyle=\ttfamily\small,
-    keywordstyle=\color{blue},
-    commentstyle=\color{green!60!black},
-    stringstyle=\color{red},
-    numbers=left,
-    numberstyle=\tiny,
-    frame=single,
-    breaklines=true,
+    backgroundcolor=\color{backcolor},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\small,          % Fuente monoespaciada para el código
+    breakatwhitespace=false,         
+    breaklines=true,                     % Corta las líneas largas automáticamente
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                        % Números de línea a la izquierda
+    numbersep=5pt,                  
+    showspaces=false,                
     showstringspaces=false,
-    tabsize=4
+    showtabs=false,                  
+    tabsize=4,
+    % SOPORTE PARA TILDES Y EÑES EN ESPAÑOL:
+    extendedchars=true,
+    literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1 {ñ}{{\~n}}1 {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1
 }
 
 %Gestión de anexos

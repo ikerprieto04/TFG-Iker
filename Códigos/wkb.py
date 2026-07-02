@@ -1,4 +1,4 @@
-#WKB
+#Método WKB
 #Barrera rectangular y barrera suave
 
 import numpy as np
@@ -98,11 +98,10 @@ for i in range(len(k_valores)):
     R_sim.append(R_valor)
     T_sim.append(T_valor)
 
-##############################################################
+
 
 #Barrera suave
 potencial='barrera_suave'
-V_0=1
 V_suave=seleccion_potencial(x,potencial,V_0)
 
 #Diagonal de A principal

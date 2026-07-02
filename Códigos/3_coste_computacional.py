@@ -1,4 +1,4 @@
-#3.2.4. Coste computacional
+#3.5. Coste computacional
 
 import numpy as np
 
@@ -38,6 +38,7 @@ for N in N_valores:
     #Solver disperso (rápido)
     A_disperso=diags([A_lat,A_diag,A_lat],[-1, 0, 1],format='csc')
     
+    #Tiempos
     t0=time.perf_counter()
     x_disperso=spsolve(A_disperso,b)
     t1=time.perf_counter()
@@ -53,6 +54,7 @@ for N in N_valores:
     t_denso=t1 - t0
     tiempos_densos.append(t_denso)
     
+    #Mostramos tiempos
     print(f"Nx = {N} | Tiempo Denso: {t_denso:.5f} s | Tiempo Disperso: {t_disperso:.5f} s")
 
 #lineal

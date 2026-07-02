@@ -1,4 +1,5 @@
-#Potencial
+#potenciales.py
+#Potenciales
 
 import numpy as np
 

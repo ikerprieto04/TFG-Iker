@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.24)  1 JUL 2026 13:41
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.24)  2 JUL 2026 12:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1065,7 +1065,7 @@ File: mt-ppl.cfg 2005/11/16 v1.6 microtype config. file: Palatino (RS)
 ) (secciones/01_cubierta.tex
 
 pdfTeX warning: pdflatex (file ./figuras/marca-UniversidadSalamanca-color.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/marca-UniversidadSalamanca-color.pdf, id=214, 2987.5413pt x 825.12967pt>
+<figuras/marca-UniversidadSalamanca-color.pdf, id=242, 2987.5413pt x 825.12967pt>
 File: figuras/marca-UniversidadSalamanca-color.pdf Graphic file (type pdf)
 <use figuras/marca-UniversidadSalamanca-color.pdf>
 Package pdftex.def Info: figuras/marca-UniversidadSalamanca-color.pdf  used on input line 8.
@@ -1123,7 +1123,7 @@ Package pdftex.def Info: figuras/marca-UniversidadSalamanca-color.pdf  used on i
 (pdftex.def)             Requested size: 273.14923pt x 75.42937pt.
  [3
 
-] [4]) (secciones/03_firmatutor.tex) (secciones/04_resumen.tex [5] [6]
+]) (secciones/03_firmatutor.tex) (secciones/04_resumen.tex [4] [5]
 pdfTeX warning (ext4): destination with the same identifier (name{page.I}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
@@ -1146,14 +1146,14 @@ LaTeX Info: Redefining \% on input line 1.
 pdfTeX warning (ext4): destination with the same identifier (name{page.III}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.37 ... {2.4.9}Método WKB}{23}{subsection.2.4.9}
+l.37 ... {2.4.9}Método WKB}{19}{subsection.2.4.9}
                                                   % [3
 
 ]
 pdfTeX warning (ext4): destination with the same identifier (name{page.IV}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.87 ...numberline {5}Conclusiones}{60}{chapter.5}
+l.87 ...numberline {5}Conclusiones}{57}{chapter.5}
                                                   % [4])
 \tf@toc=\write6
 \openout6 = `main.toc'.
@@ -1196,7 +1196,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 7--3
 Cap\'{\i }tulo 2.
 [2
 
-] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23]) (secciones/13_metodologia.tex [24]
+] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19] [20]) (secciones/13_metodologia.tex [21]
 Cap\'{\i }tulo 3.
 LaTeX Font Info:    Font shape `U/msa/m/n' will be
 (Font)              scaled to size 18.00587pt on input line 5.
@@ -1226,7 +1226,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 5.
 
-[25
+[22
 
 ]
 
@@ -1237,7 +1237,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 52.
 
-[26]
+[23]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 87.
@@ -1262,14 +1262,14 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 89.
 
-[27]
-<Graficas/3_comparacion_autovalores.png, id=592, 803.0pt x 371.3875pt>
+[24]
+<Graficas/3_comparacion_autovalores.png, id=614, 803.0pt x 371.3875pt>
 File: Graficas/3_comparacion_autovalores.png Graphic file (type png)
 <use Graficas/3_comparacion_autovalores.png>
 Package pdftex.def Info: Graficas/3_comparacion_autovalores.png  used on input line 136.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
- [28]
-<Graficas/3_comparacion_autovalores_error.png, id=607, 803.0pt x 371.3875pt>
+ [25]
+<Graficas/3_comparacion_autovalores_error.png, id=629, 803.0pt x 371.3875pt>
 File: Graficas/3_comparacion_autovalores_error.png Graphic file (type png)
 <use Graficas/3_comparacion_autovalores_error.png>
 Package pdftex.def Info: Graficas/3_comparacion_autovalores_error.png  used on input line 149.
@@ -1279,13 +1279,13 @@ Underfull \hbox (badness 10000) in paragraph at lines 153--154
 
  []
 
-[29 <./Graficas/3_comparacion_autovalores.png> <./Graficas/3_comparacion_autovalores_error.png>] [30]
-<Graficas/3_analisis_convergencia.png, id=640, 803.0pt x 371.3875pt>
+[26 <./Graficas/3_comparacion_autovalores.png> <./Graficas/3_comparacion_autovalores_error.png>] [27]
+<Graficas/3_analisis_convergencia.png, id=663, 803.0pt x 371.3875pt>
 File: Graficas/3_analisis_convergencia.png Graphic file (type png)
 <use Graficas/3_analisis_convergencia.png>
 Package pdftex.def Info: Graficas/3_analisis_convergencia.png  used on input line 212.
 (pdftex.def)             Requested size: 318.66948pt x 147.38498pt.
- [31 <./Graficas/3_analisis_convergencia.png>]
+ [28 <./Graficas/3_analisis_convergencia.png>]
 Overfull \hbox (22.38123pt too wide) detected at line 243
 \OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/ppl/m/n/12 , \OML/zplm/m/it/12 t\OT1/zplm/m/n/12 ) + []\OML/zplm/m/it/12 iH\OT1/zplm/m/n/12 ^^A\OML/zplm/m/it/12 t\OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/ppl/m/n/12 , \OML/zplm/m/it/12 t\OT1/zplm/m/n/12 ) = 	[] + [] \OT1/ppl/m/n/12 .
  []
@@ -1300,30 +1300,30 @@ Underfull \hbox (badness 10000) in paragraph at lines 270--271
 
  []
 
-[32]
+[29]
 Underfull \hbox (badness 10000) in paragraph at lines 283--285
 
  []
 
-[33] [34]
-<Graficas/3_coste_computacional_1.png, id=687, 803.0pt x 371.3875pt>
+[30] [31]
+<Graficas/3_coste_computacional_1.png, id=709, 803.0pt x 371.3875pt>
 File: Graficas/3_coste_computacional_1.png Graphic file (type png)
 <use Graficas/3_coste_computacional_1.png>
 Package pdftex.def Info: Graficas/3_coste_computacional_1.png  used on input line 384.
 (pdftex.def)             Requested size: 318.66948pt x 147.38498pt.
-<Graficas/3_coste_computacional_2.png, id=688, 803.0pt x 371.3875pt>
+<Graficas/3_coste_computacional_2.png, id=710, 803.0pt x 371.3875pt>
 File: Graficas/3_coste_computacional_2.png Graphic file (type png)
 <use Graficas/3_coste_computacional_2.png>
 Package pdftex.def Info: Graficas/3_coste_computacional_2.png  used on input line 391.
 (pdftex.def)             Requested size: 318.66948pt x 147.38498pt.
- [35 <./Graficas/3_coste_computacional_1.png>] [36 <./Graficas/3_coste_computacional_2.png>] [37]
+ [32 <./Graficas/3_coste_computacional_1.png>] [33 <./Graficas/3_coste_computacional_2.png>] [34]
 Underfull \hbox (badness 10000) in paragraph at lines 457--459
 
  []
 
-[38]) (secciones/14_resultados.tex [39]
+[35]) (secciones/14_resultados.tex [36]
 Cap\'{\i }tulo 4.
-<Graficas/4_conservacion_energia_1.png, id=734, 803.0pt x 371.3875pt>
+<Graficas/4_conservacion_energia_1.png, id=756, 803.0pt x 371.3875pt>
 File: Graficas/4_conservacion_energia_1.png Graphic file (type png)
 <use Graficas/4_conservacion_energia_1.png>
 Package pdftex.def Info: Graficas/4_conservacion_energia_1.png  used on input line 12.
@@ -1333,15 +1333,15 @@ Underfull \hbox (badness 10000) in paragraph at lines 8--15
 
  []
 
-<Graficas/4_conservacion_energia_2.png, id=736, 803.0pt x 371.3875pt>
+<Graficas/4_conservacion_energia_2.png, id=758, 803.0pt x 371.3875pt>
 File: Graficas/4_conservacion_energia_2.png Graphic file (type png)
 <use Graficas/4_conservacion_energia_2.png>
 Package pdftex.def Info: Graficas/4_conservacion_energia_2.png  used on input line 21.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-[40
+[37
 
  <./Graficas/4_conservacion_energia_1.png>]
-<Graficas/4_conservacion_norma.png, id=747, 578.16pt x 289.08pt>
+<Graficas/4_conservacion_norma.png, id=769, 578.16pt x 289.08pt>
 File: Graficas/4_conservacion_norma.png Graphic file (type png)
 <use Graficas/4_conservacion_norma.png>
 Package pdftex.def Info: Graficas/4_conservacion_norma.png  used on input line 33.
@@ -1351,263 +1351,263 @@ Underfull \hbox (badness 10000) in paragraph at lines 30--36
 
  []
 
-[41 <./Graficas/4_conservacion_energia_2.png>]
-<Graficas/4_teorema_ehrenfest.png, id=756, 803.0pt x 371.3875pt>
+[38 <./Graficas/4_conservacion_energia_2.png>]
+<Graficas/4_teorema_ehrenfest.png, id=778, 803.0pt x 371.3875pt>
 File: Graficas/4_teorema_ehrenfest.png Graphic file (type png)
 <use Graficas/4_teorema_ehrenfest.png>
 Package pdftex.def Info: Graficas/4_teorema_ehrenfest.png  used on input line 42.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_error_ehrenfest.png, id=758, 903.375pt x 471.7625pt>
+<Graficas/4_error_ehrenfest.png, id=780, 903.375pt x 471.7625pt>
 File: Graficas/4_error_ehrenfest.png Graphic file (type png)
 <use Graficas/4_error_ehrenfest.png>
 Package pdftex.def Info: Graficas/4_error_ehrenfest.png  used on input line 50.
 (pdftex.def)             Requested size: 364.19667pt x 190.19174pt.
- [42 <./Graficas/4_conservacion_norma.png> <./Graficas/4_teorema_ehrenfest.png>]
-<Graficas/4_anchura.png, id=770, 803.0pt x 371.3875pt>
+ [39 <./Graficas/4_conservacion_norma.png> <./Graficas/4_teorema_ehrenfest.png>]
+<Graficas/4_anchura.png, id=793, 803.0pt x 371.3875pt>
 File: Graficas/4_anchura.png Graphic file (type png)
 <use Graficas/4_anchura.png>
 Package pdftex.def Info: Graficas/4_anchura.png  used on input line 65.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
- [43 <./Graficas/4_error_ehrenfest.png> <./Graficas/4_anchura.png>]
-<Graficas/4_altura.png, id=784, 803.0pt x 371.3875pt>
+ [40 <./Graficas/4_error_ehrenfest.png> <./Graficas/4_anchura.png>]
+<Graficas/4_altura.png, id=807, 803.0pt x 371.3875pt>
 File: Graficas/4_altura.png Graphic file (type png)
 <use Graficas/4_altura.png>
 Package pdftex.def Info: Graficas/4_altura.png  used on input line 73.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_principio_incertidumbre_2.png, id=786, 803.0pt x 371.3875pt>
+<Graficas/4_principio_incertidumbre_2.png, id=809, 803.0pt x 371.3875pt>
 File: Graficas/4_principio_incertidumbre_2.png Graphic file (type png)
 <use Graficas/4_principio_incertidumbre_2.png>
 Package pdftex.def Info: Graficas/4_principio_incertidumbre_2.png  used on input line 85.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
- [44 <./Graficas/4_altura.png> <./Graficas/4_principio_incertidumbre_2.png>]
-<Graficas/4_sumaRT_escalon.png, id=803, 803.0pt x 371.3875pt>
+ [41 <./Graficas/4_altura.png> <./Graficas/4_principio_incertidumbre_2.png>]
+<Graficas/4_sumaRT_escalon.png, id=825, 803.0pt x 371.3875pt>
 File: Graficas/4_sumaRT_escalon.png Graphic file (type png)
 <use Graficas/4_sumaRT_escalon.png>
 Package pdftex.def Info: Graficas/4_sumaRT_escalon.png  used on input line 104.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_T_escalon_1.png, id=805, 803.0pt x 371.3875pt>
+<Graficas/4_T_escalon_1.png, id=827, 803.0pt x 371.3875pt>
 File: Graficas/4_T_escalon_1.png Graphic file (type png)
 <use Graficas/4_T_escalon_1.png>
 Package pdftex.def Info: Graficas/4_T_escalon_1.png  used on input line 112.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
- [45 <./Graficas/4_sumaRT_escalon.png>]
-<Graficas/4_T_escalon_3.png, id=815, 803.0pt x 371.3875pt>
+ [42 <./Graficas/4_sumaRT_escalon.png>]
+<Graficas/4_T_escalon_3.png, id=837, 803.0pt x 371.3875pt>
 File: Graficas/4_T_escalon_3.png Graphic file (type png)
 <use Graficas/4_T_escalon_3.png>
 Package pdftex.def Info: Graficas/4_T_escalon_3.png  used on input line 121.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_sumaRT_bajada_2.png, id=816, 578.16pt x 289.08pt>
+<Graficas/4_sumaRT_bajada_2.png, id=838, 578.16pt x 289.08pt>
 File: Graficas/4_sumaRT_bajada_2.png Graphic file (type png)
 <use Graficas/4_sumaRT_bajada_2.png>
 Package pdftex.def Info: Graficas/4_sumaRT_bajada_2.png  used on input line 130.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
- [46 <./Graficas/4_T_escalon_1.png> <./Graficas/4_T_escalon_3.png>]
-<Graficas/4_T_bajada_2.png, id=827, 803.0pt x 371.3875pt>
+ [43 <./Graficas/4_T_escalon_1.png> <./Graficas/4_T_escalon_3.png>]
+<Graficas/4_T_bajada_2.png, id=849, 803.0pt x 371.3875pt>
 File: Graficas/4_T_bajada_2.png Graphic file (type png)
 <use Graficas/4_T_bajada_2.png>
 Package pdftex.def Info: Graficas/4_T_bajada_2.png  used on input line 137.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_sumaRT_barrera_2.png, id=829, 578.16pt x 289.08pt>
+<Graficas/4_sumaRT_barrera_2.png, id=851, 578.16pt x 289.08pt>
 File: Graficas/4_sumaRT_barrera_2.png Graphic file (type png)
 <use Graficas/4_sumaRT_barrera_2.png>
 Package pdftex.def Info: Graficas/4_sumaRT_barrera_2.png  used on input line 148.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
- [47 <./Graficas/4_sumaRT_bajada_2.png> <./Graficas/4_T_bajada_2.png>]
-<Graficas/4_T_barrera_2.png, id=840, 803.0pt x 371.3875pt>
+ [44 <./Graficas/4_sumaRT_bajada_2.png> <./Graficas/4_T_bajada_2.png>]
+<Graficas/4_T_barrera_2.png, id=862, 803.0pt x 371.3875pt>
 File: Graficas/4_T_barrera_2.png Graphic file (type png)
 <use Graficas/4_T_barrera_2.png>
 Package pdftex.def Info: Graficas/4_T_barrera_2.png  used on input line 155.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_sumaRT_pozo_2.png, id=842, 578.16pt x 289.08pt>
+<Graficas/4_sumaRT_pozo_2.png, id=864, 578.16pt x 289.08pt>
 File: Graficas/4_sumaRT_pozo_2.png Graphic file (type png)
 <use Graficas/4_sumaRT_pozo_2.png>
 Package pdftex.def Info: Graficas/4_sumaRT_pozo_2.png  used on input line 167.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
- [48 <./Graficas/4_sumaRT_barrera_2.png> <./Graficas/4_T_barrera_2.png>]
-<Graficas/4_T_pozo_2.png, id=852, 803.0pt x 371.3875pt>
+ [45 <./Graficas/4_sumaRT_barrera_2.png> <./Graficas/4_T_barrera_2.png>]
+<Graficas/4_T_pozo_2.png, id=875, 803.0pt x 371.3875pt>
 File: Graficas/4_T_pozo_2.png Graphic file (type png)
 <use Graficas/4_T_pozo_2.png>
 Package pdftex.def Info: Graficas/4_T_pozo_2.png  used on input line 174.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_sumaRT_delta.png, id=855, 578.16pt x 289.08pt>
+<Graficas/4_sumaRT_delta.png, id=878, 578.16pt x 289.08pt>
 File: Graficas/4_sumaRT_delta.png Graphic file (type png)
 <use Graficas/4_sumaRT_delta.png>
 Package pdftex.def Info: Graficas/4_sumaRT_delta.png  used on input line 187.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
- [49 <./Graficas/4_sumaRT_pozo_2.png> <./Graficas/4_T_pozo_2.png>]
-<Graficas/4_T_delta.png, id=866, 803.0pt x 371.3875pt>
+ [46 <./Graficas/4_sumaRT_pozo_2.png> <./Graficas/4_T_pozo_2.png>]
+<Graficas/4_T_delta.png, id=889, 803.0pt x 371.3875pt>
 File: Graficas/4_T_delta.png Graphic file (type png)
 <use Graficas/4_T_delta.png>
 Package pdftex.def Info: Graficas/4_T_delta.png  used on input line 194.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_sumaRT_doblebarrera_3.png, id=868, 803.0pt x 371.3875pt>
+<Graficas/4_sumaRT_doblebarrera_3.png, id=891, 803.0pt x 371.3875pt>
 File: Graficas/4_sumaRT_doblebarrera_3.png Graphic file (type png)
 <use Graficas/4_sumaRT_doblebarrera_3.png>
 Package pdftex.def Info: Graficas/4_sumaRT_doblebarrera_3.png  used on input line 205.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
- [50 <./Graficas/4_sumaRT_delta.png> <./Graficas/4_T_delta.png>]
-<Graficas/4_T_doblebarrera_3.png, id=880, 803.0pt x 371.3875pt>
+ [47 <./Graficas/4_sumaRT_delta.png> <./Graficas/4_T_delta.png>]
+<Graficas/4_T_doblebarrera_3.png, id=902, 803.0pt x 371.3875pt>
 File: Graficas/4_T_doblebarrera_3.png Graphic file (type png)
 <use Graficas/4_T_doblebarrera_3.png>
 Package pdftex.def Info: Graficas/4_T_doblebarrera_3.png  used on input line 212.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_sumaRT_dobledelta_2.png, id=882, 578.16pt x 289.08pt>
+<Graficas/4_sumaRT_dobledelta_2.png, id=904, 578.16pt x 289.08pt>
 File: Graficas/4_sumaRT_dobledelta_2.png Graphic file (type png)
 <use Graficas/4_sumaRT_dobledelta_2.png>
 Package pdftex.def Info: Graficas/4_sumaRT_dobledelta_2.png  used on input line 222.
 (pdftex.def)             Requested size: 364.19667pt x 182.0949pt.
- [51 <./Graficas/4_sumaRT_doblebarrera_3.png> <./Graficas/4_T_doblebarrera_3.png>]
-<Graficas/4_T_dobledelta_2.png, id=893, 803.0pt x 371.3875pt>
+ [48 <./Graficas/4_sumaRT_doblebarrera_3.png> <./Graficas/4_T_doblebarrera_3.png>]
+<Graficas/4_T_dobledelta_2.png, id=915, 803.0pt x 371.3875pt>
 File: Graficas/4_T_dobledelta_2.png Graphic file (type png)
 <use Graficas/4_T_dobledelta_2.png>
 Package pdftex.def Info: Graficas/4_T_dobledelta_2.png  used on input line 229.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/4_sumaRT_4deltas.png, id=895, 803.0pt x 371.3875pt>
+<Graficas/4_sumaRT_4deltas.png, id=917, 803.0pt x 371.3875pt>
 File: Graficas/4_sumaRT_4deltas.png Graphic file (type png)
 <use Graficas/4_sumaRT_4deltas.png>
 Package pdftex.def Info: Graficas/4_sumaRT_4deltas.png  used on input line 240.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
- [52 <./Graficas/4_sumaRT_dobledelta_2.png> <./Graficas/4_T_dobledelta_2.png>]
-<Graficas/4_T_4deltas_2.png, id=906, 803.0pt x 371.3875pt>
+ [49 <./Graficas/4_sumaRT_dobledelta_2.png> <./Graficas/4_T_dobledelta_2.png>]
+<Graficas/4_T_4deltas_2.png, id=928, 803.0pt x 371.3875pt>
 File: Graficas/4_T_4deltas_2.png Graphic file (type png)
 <use Graficas/4_T_4deltas_2.png>
 Package pdftex.def Info: Graficas/4_T_4deltas_2.png  used on input line 247.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
-<Graficas/T3_WKB.png, id=909, 803.0pt x 371.3875pt>
+<Graficas/T3_WKB.png, id=931, 803.0pt x 371.3875pt>
 File: Graficas/T3_WKB.png Graphic file (type png)
 <use Graficas/T3_WKB.png>
 Package pdftex.def Info: Graficas/T3_WKB.png  used on input line 257.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
- [53 <./Graficas/4_sumaRT_4deltas.png> <./Graficas/4_T_4deltas_2.png>]
-<Graficas/4_T_CAP_barrera.png, id=922, 803.0pt x 371.3875pt>
+ [50 <./Graficas/4_sumaRT_4deltas.png> <./Graficas/4_T_4deltas_2.png>]
+<Graficas/4_T_CAP_barrera.png, id=944, 803.0pt x 371.3875pt>
 File: Graficas/4_T_CAP_barrera.png Graphic file (type png)
 <use Graficas/4_T_CAP_barrera.png>
 Package pdftex.def Info: Graficas/4_T_CAP_barrera.png  used on input line 268.
 (pdftex.def)             Requested size: 364.19667pt x 168.4432pt.
- [54 <./Graficas/T3_WKB.png> <./Graficas/4_T_CAP_barrera.png>]
-<Graficas/captura_t_0.0_barrera.png, id=933, 3011.25pt x 1606.0pt>
+ [51 <./Graficas/T3_WKB.png> <./Graficas/4_T_CAP_barrera.png>]
+<Graficas/captura_t_0.0_barrera.png, id=956, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_0.0_barrera.png Graphic file (type png)
 <use Graficas/captura_t_0.0_barrera.png>
 Package pdftex.def Info: Graficas/captura_t_0.0_barrera.png  used on input line 285.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_50.0_barrera.png, id=934, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_50.0_barrera.png, id=957, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_50.0_barrera.png Graphic file (type png)
 <use Graficas/captura_t_50.0_barrera.png>
 Package pdftex.def Info: Graficas/captura_t_50.0_barrera.png  used on input line 291.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_100.0_barrera.png, id=935, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_100.0_barrera.png, id=958, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_100.0_barrera.png Graphic file (type png)
 <use Graficas/captura_t_100.0_barrera.png>
 Package pdftex.def Info: Graficas/captura_t_100.0_barrera.png  used on input line 299.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_150.0_barrera.png, id=936, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_150.0_barrera.png, id=959, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_150.0_barrera.png Graphic file (type png)
 <use Graficas/captura_t_150.0_barrera.png>
 Package pdftex.def Info: Graficas/captura_t_150.0_barrera.png  used on input line 305.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_0.0_pozo.png, id=937, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_0.0_pozo.png, id=960, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_0.0_pozo.png Graphic file (type png)
 <use Graficas/captura_t_0.0_pozo.png>
 Package pdftex.def Info: Graficas/captura_t_0.0_pozo.png  used on input line 318.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_50.0_pozo.png, id=938, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_50.0_pozo.png, id=961, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_50.0_pozo.png Graphic file (type png)
 <use Graficas/captura_t_50.0_pozo.png>
 Package pdftex.def Info: Graficas/captura_t_50.0_pozo.png  used on input line 324.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_75.0_pozo.png, id=939, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_75.0_pozo.png, id=962, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_75.0_pozo.png Graphic file (type png)
 <use Graficas/captura_t_75.0_pozo.png>
 Package pdftex.def Info: Graficas/captura_t_75.0_pozo.png  used on input line 332.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_100.0_pozo.png, id=940, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_100.0_pozo.png, id=963, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_100.0_pozo.png Graphic file (type png)
 <use Graficas/captura_t_100.0_pozo.png>
 Package pdftex.def Info: Graficas/captura_t_100.0_pozo.png  used on input line 338.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
- [55 <./Graficas/captura_t_0.0_barrera.png> <./Graficas/captura_t_50.0_barrera.png> <./Graficas/captura_t_100.0_barrera.png> <./Graficas/captura_t_150.0_barrera.png>] [56 <./Graficas/captura_t_0.0_pozo.png> <./Graficas/captura_t_50.0_pozo.png> <./Graficas/captura_t_75.0_pozo.png> <./Graficas/captura_t_100.0_pozo.png>]
-<Graficas/captura_t_0.0_doble_barrera.png, id=962, 3011.25pt x 1606.0pt>
+ [52 <./Graficas/captura_t_0.0_barrera.png> <./Graficas/captura_t_50.0_barrera.png> <./Graficas/captura_t_100.0_barrera.png> <./Graficas/captura_t_150.0_barrera.png>] [53 <./Graficas/captura_t_0.0_pozo.png> <./Graficas/captura_t_50.0_pozo.png> <./Graficas/captura_t_75.0_pozo.png> <./Graficas/captura_t_100.0_pozo.png>]
+<Graficas/captura_t_0.0_doble_barrera.png, id=984, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_0.0_doble_barrera.png Graphic file (type png)
 <use Graficas/captura_t_0.0_doble_barrera.png>
 Package pdftex.def Info: Graficas/captura_t_0.0_doble_barrera.png  used on input line 353.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_50.0_doble_barrera.png, id=963, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_50.0_doble_barrera.png, id=985, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_50.0_doble_barrera.png Graphic file (type png)
 <use Graficas/captura_t_50.0_doble_barrera.png>
 Package pdftex.def Info: Graficas/captura_t_50.0_doble_barrera.png  used on input line 359.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_75.0_doble_barrera.png, id=964, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_75.0_doble_barrera.png, id=986, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_75.0_doble_barrera.png Graphic file (type png)
 <use Graficas/captura_t_75.0_doble_barrera.png>
 Package pdftex.def Info: Graficas/captura_t_75.0_doble_barrera.png  used on input line 367.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_100.0_doble_barrera.png, id=965, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_100.0_doble_barrera.png, id=987, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_100.0_doble_barrera.png Graphic file (type png)
 <use Graficas/captura_t_100.0_doble_barrera.png>
 Package pdftex.def Info: Graficas/captura_t_100.0_doble_barrera.png  used on input line 373.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_0.0_4_deltas.png, id=966, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_0.0_4_deltas.png, id=988, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_0.0_4_deltas.png Graphic file (type png)
 <use Graficas/captura_t_0.0_4_deltas.png>
 Package pdftex.def Info: Graficas/captura_t_0.0_4_deltas.png  used on input line 386.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_50.0_4_deltas.png, id=967, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_50.0_4_deltas.png, id=989, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_50.0_4_deltas.png Graphic file (type png)
 <use Graficas/captura_t_50.0_4_deltas.png>
 Package pdftex.def Info: Graficas/captura_t_50.0_4_deltas.png  used on input line 392.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_100.0_4_deltas.png, id=968, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_100.0_4_deltas.png, id=990, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_100.0_4_deltas.png Graphic file (type png)
 <use Graficas/captura_t_100.0_4_deltas.png>
 Package pdftex.def Info: Graficas/captura_t_100.0_4_deltas.png  used on input line 400.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_t_125.0_4_deltas.png, id=969, 3011.25pt x 1606.0pt>
+<Graficas/captura_t_125.0_4_deltas.png, id=991, 3011.25pt x 1606.0pt>
 File: Graficas/captura_t_125.0_4_deltas.png Graphic file (type png)
 <use Graficas/captura_t_125.0_4_deltas.png>
 Package pdftex.def Info: Graficas/captura_t_125.0_4_deltas.png  used on input line 406.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
- [57 <./Graficas/captura_t_0.0_doble_barrera.png> <./Graficas/captura_t_50.0_doble_barrera.png> <./Graficas/captura_t_75.0_doble_barrera.png> <./Graficas/captura_t_100.0_doble_barrera.png> <./Graficas/captura_t_0.0_4_deltas.png> <./Graficas/captura_t_50.0_4_deltas.png> <./Graficas/captura_t_100.0_4_deltas.png> <./Graficas/captura_t_125.0_4_deltas.png>]
-<Graficas/captura_cap_t_0.0_libre.png, id=986, 3011.25pt x 1606.0pt>
+ [54 <./Graficas/captura_t_0.0_doble_barrera.png> <./Graficas/captura_t_50.0_doble_barrera.png> <./Graficas/captura_t_75.0_doble_barrera.png> <./Graficas/captura_t_100.0_doble_barrera.png> <./Graficas/captura_t_0.0_4_deltas.png> <./Graficas/captura_t_50.0_4_deltas.png> <./Graficas/captura_t_100.0_4_deltas.png> <./Graficas/captura_t_125.0_4_deltas.png>]
+<Graficas/captura_cap_t_0.0_libre.png, id=1008, 3011.25pt x 1606.0pt>
 File: Graficas/captura_cap_t_0.0_libre.png Graphic file (type png)
 <use Graficas/captura_cap_t_0.0_libre.png>
 Package pdftex.def Info: Graficas/captura_cap_t_0.0_libre.png  used on input line 420.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_cap_t_100.0_libre.png, id=987, 3011.25pt x 1606.0pt>
+<Graficas/captura_cap_t_100.0_libre.png, id=1009, 3011.25pt x 1606.0pt>
 File: Graficas/captura_cap_t_100.0_libre.png Graphic file (type png)
 <use Graficas/captura_cap_t_100.0_libre.png>
 Package pdftex.def Info: Graficas/captura_cap_t_100.0_libre.png  used on input line 426.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_cap_t_120.0_libre.png, id=988, 3011.25pt x 1606.0pt>
+<Graficas/captura_cap_t_120.0_libre.png, id=1010, 3011.25pt x 1606.0pt>
 File: Graficas/captura_cap_t_120.0_libre.png Graphic file (type png)
 <use Graficas/captura_cap_t_120.0_libre.png>
 Package pdftex.def Info: Graficas/captura_cap_t_120.0_libre.png  used on input line 434.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_cap_t_150.0_libre.png, id=989, 3011.25pt x 1606.0pt>
+<Graficas/captura_cap_t_150.0_libre.png, id=1011, 3011.25pt x 1606.0pt>
 File: Graficas/captura_cap_t_150.0_libre.png Graphic file (type png)
 <use Graficas/captura_cap_t_150.0_libre.png>
 Package pdftex.def Info: Graficas/captura_cap_t_150.0_libre.png  used on input line 440.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_cap_t_0.0_barrera.png, id=990, 3011.25pt x 1606.0pt>
+<Graficas/captura_cap_t_0.0_barrera.png, id=1012, 3011.25pt x 1606.0pt>
 File: Graficas/captura_cap_t_0.0_barrera.png Graphic file (type png)
 <use Graficas/captura_cap_t_0.0_barrera.png>
 Package pdftex.def Info: Graficas/captura_cap_t_0.0_barrera.png  used on input line 454.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_cap_t_50.0_barrera.png, id=991, 3011.25pt x 1606.0pt>
+<Graficas/captura_cap_t_50.0_barrera.png, id=1013, 3011.25pt x 1606.0pt>
 File: Graficas/captura_cap_t_50.0_barrera.png Graphic file (type png)
 <use Graficas/captura_cap_t_50.0_barrera.png>
 Package pdftex.def Info: Graficas/captura_cap_t_50.0_barrera.png  used on input line 460.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_cap_t_100.0_barrera.png, id=992, 3011.25pt x 1606.0pt>
+<Graficas/captura_cap_t_100.0_barrera.png, id=1014, 3011.25pt x 1606.0pt>
 File: Graficas/captura_cap_t_100.0_barrera.png Graphic file (type png)
 <use Graficas/captura_cap_t_100.0_barrera.png>
 Package pdftex.def Info: Graficas/captura_cap_t_100.0_barrera.png  used on input line 468.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-<Graficas/captura_cap_t_200.0_barrera.png, id=993, 3011.25pt x 1606.0pt>
+<Graficas/captura_cap_t_200.0_barrera.png, id=1015, 3011.25pt x 1606.0pt>
 File: Graficas/captura_cap_t_200.0_barrera.png Graphic file (type png)
 <use Graficas/captura_cap_t_200.0_barrera.png>
 Package pdftex.def Info: Graficas/captura_cap_t_200.0_barrera.png  used on input line 474.
 (pdftex.def)             Requested size: 223.07211pt x 118.94997pt.
-) [58 <./Graficas/captura_cap_t_0.0_libre.png> <./Graficas/captura_cap_t_100.0_libre.png> <./Graficas/captura_cap_t_120.0_libre.png> <./Graficas/captura_cap_t_150.0_libre.png> <./Graficas/captura_cap_t_0.0_barrera.png> <./Graficas/captura_cap_t_50.0_barrera.png> <./Graficas/captura_cap_t_100.0_barrera.png> <./Graficas/captura_cap_t_200.0_barrera.png>] (secciones/21_conclusiones.tex [59]
+) [55 <./Graficas/captura_cap_t_0.0_libre.png> <./Graficas/captura_cap_t_100.0_libre.png> <./Graficas/captura_cap_t_120.0_libre.png> <./Graficas/captura_cap_t_150.0_libre.png> <./Graficas/captura_cap_t_0.0_barrera.png> <./Graficas/captura_cap_t_50.0_barrera.png> <./Graficas/captura_cap_t_100.0_barrera.png> <./Graficas/captura_cap_t_200.0_barrera.png>] (secciones/21_conclusiones.tex [56]
 Cap\'{\i }tulo 5.
 
 Underfull \hbox (badness 10000) in paragraph at lines 5--6
@@ -1624,24 +1624,24 @@ Underfull \hbox (badness 10000) in paragraph at lines 7--59
 
  []
 
-(secciones/22_conclusions.tex [60
+(secciones/22_conclusions.tex [57
 
-]) [61
+]) [58
 
 ]
 Overfull \hbox (18.96922pt too wide) in paragraph at lines 67--67
 \T1/ppl/m/n/12 (-20) Cam-brid-ge, Uni-ted King-dom: Cam-brid-ge Uni-ver-sity Press, 2018. \T1/ppl/m/sc/12 (-20) isbn\T1/ppl/m/n/12 (-20) : 9781107189638. 
  []
 
-[62
+[59
 
-] (secciones/31_anexos.tex [63] [64
+] (secciones/31_anexos.tex [60] [61
 
 ]
 Ap\'{e}ndice A.
-[65
+[62
 
-] [66] [67] (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+] [63] [64] [65] [66] [67] [68] [69] [70] [71] (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
@@ -1650,7 +1650,7 @@ File: lstlang1.sty 2025/11/14 1.11b listings language file
 ) (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
-LaTeX Font Info:    Trying to load font information for T1+pcr on input line 97.
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 494.
  (C:\Users\ikerp\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd
 File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
 )
@@ -1658,16 +1658,30 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `pcr' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-
-Overfull \hbox (43.81773pt too wide) detected at line 111
+ [72]
+Overfull \hbox (43.81773pt too wide) detected at line 508
 \OML/zplm/m/it/12 k\OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/zplm/m/n/12 ) = \OMS/zplm/m/n/12 ^^@\OML/zplm/m/it/12 i [] []e[]e[] \OT1/zplm/m/n/12 = \OMS/zplm/m/n/12 ^^@\OML/zplm/m/it/12 i [] \OT1/zplm/m/n/12 	(\OML/zplm/m/it/12 x\OT1/zplm/m/n/12 ) = [] 	(\OML/zplm/m/it/12 x\OT1/zplm/m/n/12 )\OT1/ppl/m/n/12 .
  []
 
-[68]
+[73]
 Ap\'{e}ndice B.
-) [69
 
-] (main.aux
+Underfull \hbox (badness 10000) in paragraph at lines 516--517
+
+ []
+
+[74
+
+]
+LaTeX Font Info:    Font shape `U/msa/m/n' will be
+(Font)              scaled to size 11.40997pt on input line 602.
+LaTeX Font Info:    Font shape `U/msa/m/n' will be
+(Font)              scaled to size 6.25204pt on input line 602.
+LaTeX Font Info:    Font shape `U/msb/m/n' will be
+(Font)              scaled to size 11.40997pt on input line 602.
+LaTeX Font Info:    Font shape `U/msb/m/n' will be
+(Font)              scaled to size 6.25204pt on input line 602.
+ [75] [76] [77] [78] [79] [80] [81] [82] [83] [84] [85] [86] [87] [88] [89] [90] [91] [92] [93] [94]) [95] (main.aux
 LaTeX Info: Redefining \sptext on input line 12.
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
@@ -1677,23 +1691,23 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: F0F2846CF358DEF8F839B8CB7122C330;8818.
+(rerunfilecheck)             Checksum: A9903E9A0344F1ADBFD2A7569C994494;10051.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 55702 strings out of 467871
- 1203828 string characters out of 5418376
- 2880876 words of memory out of 5000000
- 83077 multiletter control sequences out of 15000+600000
- 705928 words of font info for 432 fonts, out of 8000000 for 9000
+ 57559 strings out of 467871
+ 1229835 string characters out of 5418376
+ 3407035 words of memory out of 5000000
+ 83826 multiletter control sequences out of 15000+600000
+ 712739 words of font info for 458 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,23n,111p,1029b,8790s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,23n,111p,1029b,8797s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmr.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/public/mathpazo/fplmri.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplb8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplbi8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplr8a.pfb><C:/Users/ikerp/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on main.pdf (80 pages, 5185886 bytes).
+Output written on main.pdf (105 pages, 5410448 bytes).
 PDF statistics:
- 1233 PDF objects out of 1440 (max. 8388607)
- 331 named destinations out of 1000 (max. 500000)
- 86730 words of extra memory for PDF output out of 89155 (max. 10000000)
+ 2666 PDF objects out of 2984 (max. 8388607)
+ 1425 named destinations out of 1440 (max. 500000)
+ 92930 words of extra memory for PDF output out of 106986 (max. 10000000)
 
