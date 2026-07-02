@@ -55,9 +55,6 @@
 \contentsline {subsection}{\numberline {3.7.1}Criterio de estabilidad}{34}{subsection.3.7.1}%
 \contentsline {subsection}{\numberline {3.7.2}Relación entre parámetros}{34}{subsection.3.7.2}%
 \contentsline {subsection}{\numberline {3.7.3}Otros aspectos}{35}{subsection.3.7.3}%
-\contentsline {section}{\numberline {3.8}Plataforma de trabajo}{36}{section.3.8}%
-\contentsline {subsection}{\numberline {3.8.1}\textit {Hardware}}{36}{subsection.3.8.1}%
-\contentsline {subsection}{\numberline {3.8.2}\textit {Software}}{36}{subsection.3.8.2}%
 \contentsline {chapter}{\numberline {4}Resultados y aplicaciones}{37}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Aplicación al paquete libre}{37}{section.4.1}%
 \contentsline {subsubsection}{Conservación de la energía}{37}{section*.33}%
@@ -103,4 +100,8 @@
 \contentsline {subsubsection}{Caso Delta repulsiva (\bm {$\alpha >0,\ E>0$})}{68}{section*.97}%
 \contentsline {subsubsection}{Caso Delta atractiva (\bm {$\alpha <0,\ E>0$})}{69}{section*.98}%
 \contentsline {section}{\numberline {A.2}Otras demostraciones}{69}{section.Alph1.2}%
-\contentsline {chapter}{\numberline {B}Códigos}{74}{appendix.Alph2}%
+\contentsline {chapter}{\numberline {B}Plataforma de trabajo y códigos}{74}{appendix.Alph2}%
+\contentsline {section}{\numberline {B.1}Plataforma de trabajo}{74}{section.Alph2.1}%
+\contentsline {subsection}{\numberline {B.1.1}\textit {Hardware}}{74}{subsection.Alph2.1.1}%
+\contentsline {subsection}{\numberline {B.1.2}\textit {Software}}{74}{subsection.Alph2.1.2}%
+\contentsline {section}{\numberline {B.2}Códigos}{74}{section.Alph2.2}%

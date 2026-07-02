@@ -678,14 +678,11 @@ INPUT .\Graficas\3_coste_computacional_2.png
 INPUT .\Graficas\3_coste_computacional_2.png
 INPUT .\Graficas\3_coste_computacional_2.png
 INPUT .\Graficas\3_coste_computacional_2.png
-INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\palatino\pplbi8t.tfm
 INPUT .\secciones\14_resultados.tex
 INPUT .\secciones\14_resultados.tex
 INPUT .\secciones\14_resultados.tex
 INPUT .\secciones\14_resultados.tex
 INPUT secciones\14_resultados.tex
-INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\palatino\pplbi8t.vf
-INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\palatino\pplbi8r.tfm
 INPUT .\Graficas\4_conservacion_energia_1.png
 INPUT .\Graficas\4_conservacion_energia_1.png
 INPUT .\Graficas\4_conservacion_energia_1.png
@@ -1030,6 +1027,9 @@ INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\palatino\pplr8
 INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\palatino\pplr8r.tfm
 INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\courier\pcrr8t.vf
 INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\courier\pcrr8r.tfm
+INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\palatino\pplbi8t.tfm
+INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\vf\adobe\palatino\pplbi8t.vf
+INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\palatino\pplbi8r.tfm
 INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\palatino\pplr7t.tfm
 INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\palatino\pplr7t.tfm
 INPUT C:\Users\ikerp\AppData\Local\Programs\MiKTeX\fonts\tfm\public\mathpazo\zplmr7m.tfm
