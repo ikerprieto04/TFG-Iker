@@ -1,0 +1,17 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'main.blg'
+[148] biber-MSWIN64:342> INFO - === 
+[181] Biber.pm:421> INFO - Reading 'main.bcf'
+[275] Biber.pm:999> INFO - Using all citekeys in bib section 0
+[287] Biber.pm:4487> INFO - Processing section 0
+[298] Biber.pm:4678> INFO - Looking for bibtex file 'bibliografia.bib' for section 0
+[343] bibtex.pm:1713> INFO - LaTeX decoding ...
+[365] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliografia.bib'
+[511] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[512] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[512] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'es-ES'
+[539] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[554] bbl.pm:779> INFO - Output to main.bbl
+[554] Biber.pm:132> WARN - legacy month field 'apr' in entry 'Trefethen:1982:GVF' is not an integer - this will probably not sort properly.
+[554] Biber.pm:132> WARN - legacy year field 'n.d.' in entry 'thorlabs_fabry_perot_tutorial' is not an integer - this will probably not sort properly.
+[554] Biber.pm:134> INFO - WARNINGS: 2

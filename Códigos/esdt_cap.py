@@ -116,7 +116,6 @@ ax1.set_xlim(-L, L)
 ax1.set_ylim(-1, 1)
 ax1.set_xlabel('$x$', fontsize=12)
 ax1.set_ylabel('$|\psi|^2$, Re($\psi$), Im($\psi$)', fontsize=12)
-ax1.set_title('Evolución de la ESDT con CAP', fontsize=14)
 ax1.legend()
 
 texto_tiempo = ax1.text(0.05, 0.80, '', transform=ax1.transAxes, fontsize=12)

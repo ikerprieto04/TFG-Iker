@@ -12,41 +12,46 @@ from scipy.sparse.linalg import factorized
 
 import matplotlib.pyplot as plt
 import matplotlib.animation as animation
+from matplotlib.ticker import ScalarFormatter
+from matplotlib.ticker import FormatStrFormatter
+from matplotlib.ticker import FuncFormatter
 
 from potenciales import seleccion_potencial
 
 from coeficientes import calcular_coeficientes
 
+#def formato_y(y, pos):
+#    return rf"${(y-1)/1e-13:.0f}\times10^{{-13}}+1$"
 
 #Constantes
 hbar=1
 m=1
 
 #Dominio espacial
-nx=2001 #número de puntos espaciales
-L=400
+nx=4001 #número de puntos espaciales
+L=200
 x=np.linspace(-L,L,nx)
 dx=x[1]-x[0] #interespaciado de puntos espaciales
 
 
 #Dominio temporal
-nt=10000 #Número de puntos temporales
+nt=20000 #Número de puntos temporales
 dt=0.01 #Interespaciado de puntos temporales
 dframe=20
 
 #Función de onda
 #Parámetros del paquete gaussiano
-x0=-30 #Posición inicial
+x0=-60 #Posición inicial
 k0=1.5 #Frecuencia y velocidad de grupo
-sigma=2 #Ancho del paquete
+sigma=10 #Ancho del paquete
 psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k0*x)
 norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
 psi=psi/norma #Normalización
 E_libre=(hbar*k0)**2/(2*m)+(hbar**2)/(4*m*sigma**2) #Energía
 
 #Potencial
-potencial='libre'
-V_0=0.5
+potencial='n_deltas'
+V_0=1
 V=seleccion_potencial(x,potencial,V_0)
 
 #Parámetros
@@ -104,7 +109,6 @@ ax1.set_xlim(-L, L)
 ax1.set_ylim(-1, 1)
 ax1.set_xlabel('$x$', fontsize=12)
 ax1.set_ylabel('$|\psi|^2$, Re($\psi$), Im($\psi$)', fontsize=12)
-ax1.set_title('Evolución de la ESDT', fontsize=14)
 ax1.legend()
 
 h_inicial=H @ psi
@@ -206,6 +210,9 @@ def actualizar(frame):
     return line_prob,line_real,line_imag,texto_tiempo,texto_energia,texto_norma
 
 
+formatter = ScalarFormatter(useMathText=True)
+formatter.set_scientific(True)
+formatter.set_powerlimits((0,0))
 
 #generar animación
 ani= animation.FuncAnimation(fig, actualizar, frames=nt//dframe, init_func=inicializar, interval=30)
@@ -223,7 +230,6 @@ print(f'<E>: {promedio_energia:.6f}')
 #Gráfica de energía
 fig2, ax2 = plt.subplots(figsize=(8, 4))
 ax2.plot(tiempos,lista_energia, color='red', lw=1.5)
-ax2.set_title('Conservación de la energía')
 ax2.set_xlabel('Tiempo (s)')
 ax2.set_ylabel('Energía')
 ax2.grid(True, linestyle='--')
@@ -233,8 +239,7 @@ fig2.savefig('conservacion_energia.png')
 #Gráfica de norma
 fig7, ax7 = plt.subplots(figsize=(8, 4))
 ax7.plot(tiempos,lista_norma, color='red', lw=1.5)
-ax7.set_ylim(1-1e-10,1+1e-10)
-ax7.set_title('Conservación de la norma')
+#ax7.yaxis.set_major_formatter(FuncFormatter(formato_y))
 ax7.set_xlabel('Tiempo (s)')
 ax7.set_ylabel('Norma')
 ax7.grid(True, linestyle='--')
@@ -247,7 +252,6 @@ if potencial=='libre':
     fig3, ax3 = plt.subplots(figsize=(8, 4))
     ax3.plot(tiempos, incertidumbres_teo, lw=1, color='purple', label='Teórico')
     ax3.plot(tiempos, lista_incertidumbres, lw=1, color='green', linestyle='--',label='Simulación')
-    ax3.set_title('Principio de incertidumbre')
     ax3.set_xlabel('Tiempo (s)')
     ax3.set_ylabel('$\Delta x \Delta p$')
     ax3.grid(True, linestyle='--')
@@ -259,7 +263,6 @@ if potencial=='libre':
     fig4, ax4 = plt.subplots(figsize=(8, 4))
     ax4.plot(tiempos,x_esp_teo, color='purple', lw=1.5, label='Teórico')
     ax4.plot(tiempos,lista_x_esp, color='green', lw=1.5, linestyle='--', label='Simulación')
-    ax4.set_title('Teorema de Ehrenfest')
     ax4.set_xlabel('Tiempo (s)')
     ax4.set_ylabel('$\langle x \\rangle$')
     ax4.legend()
@@ -270,7 +273,6 @@ if potencial=='libre':
     error_abs_ehrenfest =np.array(lista_x_esp)-np.array(x_esp_teo)
     fig8, ax8 = plt.subplots(figsize=(9, 5))
     ax8.plot(tiempos, np.abs(error_abs_ehrenfest), color='red', lw=1.8)
-    ax8.set_title('Error absoluto en Teorema de Ehrenfest')
     ax8.set_xlabel('Tiempo (s)')
     ax8.set_ylabel('$|\langle x \\rangle_{sim} - \langle x \\rangle_{teo}|$')
     ax8.grid(True, linestyle='--')
@@ -283,7 +285,6 @@ if potencial=='libre':
     fig5, ax5 = plt.subplots(figsize=(8, 4))
     ax5.plot(tiempos,sigma_teo, color='purple', lw=1.5, label='Teórico')
     ax5.plot(tiempos,sigma_sim, color='green', lw=1.5, linestyle='--', label='Simulación')
-    ax5.set_title('Ensanchamiento del paquete')
     ax5.set_xlabel('Tiempo (s)')
     ax5.set_ylabel('$\sigma $')
     ax5.legend()
@@ -296,11 +297,9 @@ if potencial=='libre':
     fig6, ax6 = plt.subplots(figsize=(8, 4))
     ax6.plot(tiempos,altura_teo, color='purple', lw=1.5, label='Teórico')
     ax6.plot(tiempos,lista_altura, color='green', lw=1.5, linestyle='--', label='Simulación')
-    ax6.set_title('Altura del paquete')
     ax6.set_xlabel('Tiempo (s)')
     ax6.set_ylabel('$|\psi|^2$')
     ax6.legend()
     ax6.grid(True, linestyle='--')
     fig6.tight_layout()
     fig6.savefig('altura.png')
-

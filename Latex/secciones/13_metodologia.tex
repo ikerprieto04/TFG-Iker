@@ -4,13 +4,13 @@
 
 \section{Discretización de $H$ y $\Psi$} \label{sec:discretizacion}
 
-Primeramente, vamos a recurrir a la ESDT suponiendo que $\hbar=m=1$ para simplificar cálculos, de forma que \ref{eq:21} se convierte en
+En primer lugar, vamos a recurrir a la ESDT suponiendo que $\hbar=m=1$ para simplificar cálculos, de forma que la ecuación (\ref{eq:21}) se convierte en
 
 \begin{equation}
     i\frac{\partial \Psi(x,t)}{\partial t}=-\frac{1}{2}\frac{\partial^2 \Psi(x,t)}{\partial x^2}+V(x,t)\Psi(x,t)=H(x,t)\Psi(x,t).
     \label{eq:31}
 \end{equation}
-cuya solución hemos visto que es \ref{eq:22}. De forma que
+cuya solución hemos visto que es (\ref{eq:22}). De forma que
 
 \begin{equation}
     \Psi(x,t)=e^{-iHt}\Psi(x,0) \label{eq:32}.
@@ -18,7 +18,7 @@ cuya solución hemos visto que es \ref{eq:22}. De forma que
 
 Para resolver la ESDT mediante diferencias finitas, se debe transformar el dominio continuo en uno discreto para poder resolver el problema computacionalmente.
 
-El dominio espacial se extiende simétricamente respecto del origen en un intervalo $[-L,L]$, donde $L$ es el ancho del mallado desde el centro. Este espacio está discretizado en un malla de cierto número de puntos $N_x$ puntos equiespaciados. Dichos puntos estarán separados por una distancia o interespaciado $\Delta x$.
+El dominio espacial se extiende simétricamente respecto del origen en un intervalo $[-L,L]$, donde $L$ es el ancho del mallado desde el centro. Este espacio está discretizado en una malla de cierto número de puntos $N_x$ puntos equiespaciados. Dichos puntos estarán separados por una distancia o interespaciado $\Delta x$.
 
 El dominio temporal se discretiza de la misma manera que el espacial.
 
@@ -32,7 +32,8 @@ En los extremos del dominio espacial imponemos condiciones de contorno de Dirich
 \begin{equation}
 \Psi(L, t) = \Psi(-L, t) = 0.
 \end{equation}
-Estas condiciones de contorno equivale a introducir un pozo de potencial infinito en los bordes del entorno de simulación
+Podríamos haber elegido otras condiciones de contorno como las de Neumann ($\Psi'(L, t) = \Psi'(-L, t) = 0$) o mixtas (que imponen las de Dirichlet y Neumann).
+Las condiciones de contorno de Dirichlet equivalen a introducir un pozo de potencial infinito en los bordes del entorno de simulación.
 
 Usamos diferencias finitas de segundo orden para la segunda derivada espacial. Usamos las series de Taylor hacia adelante y hacia atrás alrededor de un punto $x$.$$ \psi(x + \Delta x) = \psi(x) + \psi'(x)\Delta x + \frac{\psi''(x)}{2!}\Delta x^2 + \frac{\psi'''(x)}{3!}\Delta x^3 + \frac{\psi^{(4)}(x)}{4!}\Delta x^4 + \dots $$
 $$ \psi(x - \Delta x) = \psi(x) - \psi'(x)\Delta x + \frac{\psi''(x)}{2!}\Delta x^2 - \frac{\psi'''(x)}{3!}\Delta x^3 + \frac{\psi^{(4)}(x)}{4!}\Delta x^4 - \dots $$
@@ -53,16 +54,16 @@ Para la parte temporal el procedimiento es más sencillo:
 La forma más general de escribir el Hamiltoniano es:
 \begin{align}
     H(x,t)\Psi(x,t) &= \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,t). \label{eq:35}\\
-    H(x,t)\Psi(x,0) &= \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,0). \label{eq:36}
+    H(x,0)\Psi(x,0) &= \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,0) \right)\Psi(x,0). \label{eq:36}
 \end{align}
 
-Sustituyendo \ref{eq:operador_cinetico} en \ref{eq:35} y \ref{eq:36}:
+Sustituyendo (\ref{eq:operador_cinetico}) en (\ref{eq:35}) y (\ref{eq:36}):
 \begin{align}
     \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,t) &=  -\frac{\hbar^2}{2m}\left(\frac{\Psi_{j+1}^{n+1}-2\Psi_{j}^{n+1}+\Psi_{j-1}^{n+1}}{(\Delta x)^2} \right)+V_{j}^{n+1}\Psi_{j}^{n+1}. \label{eq:ham_n+1}\\
-    \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,t) \right)\Psi(x,0) &=  -\frac{\hbar^2}{2m}\left(\frac{\Psi_{j+1}^{n}-2\Psi_{j}^{n}+\Psi_{j-1}^{n}}{(\Delta x)^2} \right)+V_{j}^{n}\Psi_{j}^{n}. \label{eq:ham_n}
+    \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+V(x,0) \right)\Psi(x,0) &=  -\frac{\hbar^2}{2m}\left(\frac{\Psi_{j+1}^{n}-2\Psi_{j}^{n}+\Psi_{j-1}^{n}}{(\Delta x)^2} \right)+V_{j}^{n}\Psi_{j}^{n}. \label{eq:ham_n}
 \end{align}
 
-A partir de la discretización de $H$ y de $\Psi$:
+Aplicando la discretización de la segunda derivada en la expresión de $H$ aplicada a la función de onda, obtenemos
 $$H\Psi=T\Psi+V\Psi=-\frac{\hbar^2}{2m\Delta x^2}(\Psi_{j+1}-2\Psi_j+\Psi_{j-1})+V_j\Psi_j.$$
 
 Definimos el parámetro $\beta$:
@@ -85,9 +86,9 @@ H=
 
 
 \section{Validación de $H$}
-En esta sección verificaremos si el algoritmo funciona correctamente realizando algunas pruebas con él:
+En esta sección verificaremos si la discretización funciona correctamente realizando algunas pruebas con ella:
 \subsection{Hermiticidad de $H$}
-Al ser un Hamiltoniano real y simétrico, también es hermítico ($H^{\dagger}=H$). Se puede hallar la norma de la diferencia relativa entre la matriz $H$ y su traspuesta $H^{T}$ y ver que es un número muy pequeño.
+Para potenciales reales, la matriz $H$ es real y simétrica, luego también es hermítica ($H^{\dagger}=H$). Se puede hallar la norma de la diferencia relativa entre la matriz $H$ y su traspuesta $H^{T}$ y ver que es un número muy pequeño.
 \subsection{Comparación de autovalores}
 Partiendo de la ESDT para $V=0$ y teniendo en cuenta la constante $\beta$, el Hamiltoniano discretizado es:
 
@@ -109,36 +110,36 @@ Para hallar los autovalores podemos recurrir a la ecuación para este caso:
 \begin{equation*}
     \Psi_{j+1}+ \Psi_{j+1}=\left(2-\frac{E}{\beta} \right) \Psi_{j}.
 \end{equation*}
-La solución será de tipo oscilatorio . Una posible solución es (se encuenrta en \cite{smith1985numerical}):
+La solución será de tipo oscilatorio . Una posible solución es (se encuentra en \cite{smith1985numerical}):
 \begin{equation*}
     \Psi_{j}=A\sin({j\theta}).
 \end{equation*}
 Sustituyendo tenemos:
 $$A \sin((j-1)\theta) + A \sin((j+1)\theta) = \left( 2 - \frac{E}{\beta} \right) A \sin(j \theta).$$
 Teniendo en cuenta la relación trigonométrica $\sin(a-b) + \sin(a+b) = 2 \sin(a) \cos(b)$:
-$$2 A \sin(j\theta) \cos(\theta) = \left( 2 - \frac{E}{\beta} \right) A \sin(j \theta).$$
-Por lo que:
+$$2 A \sin(j\theta) \cos(\theta) = \left( 2 - \frac{E}{\beta} \right) A \sin(j \theta),$$
+por lo que:
 $$E = 2\beta (1 - \cos(\theta)) = \frac{\hbar^2}{m (\Delta x)^2} ( 1 - \cos(\theta) ).$$
 Aplicamos condiciones de contorno. En el borde izquierdo $j=0$, luego $\Psi_0=0$. En el borde derecho $j=N+1$, entonces $\Psi_{N+1}=A \sin((N+1)\theta)=0$. Luego para que $A\neq0$, $(N+1)\theta=n\pi$.\\
 Los autovalores para la energía discretizada son
 $$E_{n,\text{discreto}}= \frac{\hbar^2}{m (\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right].$$
 Para $m=\hbar=1$ obtenemos:
 \begin{equation}
-    E_{n,\text{discreto}}= \frac{1}{(\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right]=\frac{1}{(\Delta x)^2} \left[ 1 - \cos(k\Delta x) \right]. \label{eq:autovalores_discreto}
+    E_{n,\text{discreto}}= \frac{1}{(\Delta x)^2} \left[ 1 - \cos\left(\frac{n\pi}{N+1}\right) \right]. \label{eq:autovalores_discreto}
 \end{equation}
-Por otro lado los autovalores para un pozo infinito de longitud $2L$ son:
+Por otro lado los autovalores para un pozo infinito de longitud $2L$ son (considerando $\hbar=m=1$):
 \begin{equation}
-    E_{n,\text{continuo}}= \frac{\hbar^2n^2\pi^2}{8mL^2} \xlongequal{\hbar=m=1} \frac{n^2\pi^2}{8L^2}. \label{eq:autovalores_continuo}
+    E_{n,\text{continuo}}= \frac{n^2\pi^2}{8L^2}. \label{eq:autovalores_continuo}
 \end{equation}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{3_comparacion_autovalores.png}
-    \caption{Comparación de autovalores del pozo infinito mediante \ref{eq:autovalores_discreto} y \ref{eq:autovalores_continuo}. $E_n$ está en unidades arbitrarias (u.a.).}
+    \caption{Comparación de autovalores del pozo infinito mediante \ref{eq:autovalores_discreto} y \ref{eq:autovalores_continuo}.}
     \label{fig:autovalores_pozo_infinito}
 \end{figure}
 
-Como se puede observar en \ref{fig:autovalores_pozo_infinito}, a $n$ pequeños ambas curvas prácticamente coinciden. Como el argumento del coseno es pequeño se puede aproximar a primer orden por Taylor: $\cos(\theta)\simeq 1-\frac{\theta^2}{2}$. De forma que:
+Como se puede observar en la Figura \ref{fig:autovalores_pozo_infinito}, a $n$ pequeños ambas curvas prácticamente coinciden. Como el argumento del coseno es pequeño se puede aproximar a primer orden por Taylor: $\cos(\theta)\simeq 1-\frac{\theta^2}{2}$. De forma que:
 $$E_n^{\text{discreto}} \approx \frac{\hbar^2}{m(\Delta x)^2} \left[ 1 - \left(1-\frac{1}{2}\left(\frac{n\pi}{N+1}\right)^2 \right) \right]=\frac{\hbar^2n^2\pi^2}{2m[(N+1)\Delta x]^2}.$$
 Como la longitud de la caja es $2L=(N+1)\Delta x$:
 $$E_n^{\text{discreto}} \approx \frac{\hbar^2n^2\pi^2}{8mL^2} = E_n^{\text{continuo}}.$$
@@ -161,13 +162,17 @@ Sustituyendo:
     &= \frac{1}{\Delta x^2} \left[\underbrace{ \int_{-\infty}^{\infty} |\Phi(k)|^2 dk }_{1}- \frac{\sigma_0}{\sqrt{\pi}} \int_{-\infty}^{\infty} e^{-\sigma_0^2 (k - k_0)^2} \cos(k \Delta x) \ dk \right]   . 
     \end{split}
 \end{equation*}
-La resolución de la integral se detalla en \ref{eqanexo:ediscreta}. Finalmente obtenemos:
+La resolución de la integral se detalla en el Apéndice \ref{eqanexo:ediscreta}. Finalmente obtenemos:
 \begin{equation}
     \langle E \rangle_{\text{discreto}}=\frac{1}{\Delta x^2} \left[1 -\cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right].     \label{eq:valesp_energia_discreta}
 \end{equation}
 
 \subsubsection{Velocidad de grupo y dispersión}
-También se puede hallar la expresión de la velocidad de grupo (información detallada acerca de este concepto en \cite{Miller2008}). Sabiendo que $v_g=\frac{1}{\hbar}\frac{\partial E}{\partial k}$, entonces:
+También se puede hallar la expresión de la velocidad de grupo. Sabiendo que
+\begin{equation}
+    v_g=\frac{1}{\hbar}\frac{\partial E}{\partial k}. \label{eq:velocidadd_grupo}
+\end{equation}
+Entonces:
 \begin{equation}
     v_{g,\text{continuo}}=\frac{\hbar k}{m}=k.
 \end{equation}
@@ -176,12 +181,12 @@ También se puede hallar la expresión de la velocidad de grupo (información de
 \end{equation}
 Su valor esperado se puede hallar por Taylor centrado en $k_0$ truncando a segundo orden:
 $$\langle v_g \rangle \approx v_g(k_0) + \frac{1}{2} v_g''(k_0) \langle (k-k_0)^2 \rangle.$$
-donde $\langle (k-k_0)^2 \rangle = \frac{1}{2\sigma^2}$ (demostración en \ref{eqanexo:kk0}). Derivando dos veces y sustituyendo:
+donde, tal y como se demuestra en el Apéndice \ref{eqanexo:kk0}, $\langle (k-k_0)^2 \rangle = \frac{1}{2\sigma^2}$. Derivando dos veces y sustituyendo:
 \begin{equation}
     \langle v_g \rangle \approx v_g(k_0) - \frac{\hbar \Delta x}{4 m \sigma_0^2} \sin(k_0 \Delta x). \label{eq:velogrupovalesp}
 \end{equation}
 
-También se puede definir la dispersión de la velocidad de grupo (una derivación más detallada de esta expresión se encuentra en \cite{Griffiths2001Waves} y en \cite{Trefethen:1982:GVF}):
+También se puede definir la dispersión de la velocidad de grupo (una derivación más detallada de este concepto se encuentra en \cite{Griffiths2001Waves} y en \cite{Trefethen:1982:GVF}):
 \begin{equation}
     C=\frac{\partial v_g}{\partial k}. \label{eq:dispersion}
 \end{equation}
@@ -195,38 +200,41 @@ entonces
 
 \subsection{Análisis de convergencia}
 
+La discretización numérica modifica la red de dispersión exacta. Por lo que antes de realizar simulaciones, debemos cuantificar como cambian algunas magnitudes, como $\langle E \rangle$ y $v_g$.\\
 Una manera de validar que el Hamiltoniano que hemos construido es correcto es comprobando que la matriz discretizada $H$ se comporta como el continuo. Podremos hacer una estimación del error cometido.
 
 Las paredes del entorno de simulación se comportan como un pozo infinito, es decir, $\Psi(L)=\Psi(-L)=0$, siendo $L$ el ancho desde el centro en $x=0$. Los autovectores y autovalores (o autoenergías) son:
 $$\Psi_n=\frac{1}{\sqrt{L}}\sin{\left(\frac{n\pi(x+L)}{2L} \right)}, \qquad E_n=\frac{n^2\pi^2}{8L^2}.$$
-Computacionalmente se puede calcular los autovalores numéricos $E_{num}$ y compararlos con los autovalores teóricos $E_n$. 
-Tal como se ha desarrollado en la sección \ref{sec:discretizacion}, las matrices tridiagonales $H$, $A$ y $B$ se construyen a primer orden, truncando el desarrollo en serie. El error absoluto es
+Computacionalmente se pueden calcular los autovalores numéricos $E_{num}$ y compararlos con los autovalores teóricos $E_n$. 
+Tal como se ha desarrollado en la sección \ref{sec:discretizacion}, las matriz tridiagonal $H$ se construye a primer orden, truncando el desarrollo en serie. El error absoluto es
 \begin{equation}
     E=\left|-\frac{\Psi^{(4)}(x)}{12} \right|\Delta x^2=K\Delta x^2. \label{eq:error_energia}
 \end{equation}
-luego el error numérico es de segundo orden ($O(\Delta x^2)$). Tomando logaritmos la ecuación \ref{eq:error_energia} se reescribe como:
+luego el error numérico es de segundo orden ($O(\Delta x^2)$). Tomando logaritmos, la ecuación \ref{eq:error_energia} se reescribe como:
 $$\ln{E}=2\ln{\Delta x}+\ln{K}=2\ln{\Delta x}+C.$$
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{3_analisis_convergencia.png}
-    \caption{Análisis de convergencia. $|E_{num}-E_n|$ está en unidades arbitrarias.}
+    \caption{Análisis de convergencia.}
     \label{fig:analisis_convergencia}
 \end{figure}
-La dependencia de $\ln{E}$ es lineal con $\ln{\Delta x}$, tal como se muestra en la Figura \ref{fig:analisis_convergencia}.
+La dependencia de $\ln{E}$ es lineal con $\ln{\Delta x}$, tal como se muestra en la Figura \ref{fig:analisis_convergencia}, siendo la pendiente igual a 2. Entonces, el método es preciso a segundo orden en el espacio ($\mathcal{O}(\Delta x^2)$).
 
 \section{Crank Nicolson}
 
 El desarrollo teórico del método Crank Nicolson que se muestra a continuación es similar al mostrado en \cite{kabir2024numerical}.\\
-Debemos aproximar el operador $e^{-iHt}$ en \ref{eq:32}. Una expansión de Taylor a primer orden ($e^{-iHt}\simeq1-iHt$) resulta en un operador que no es unitario y provoca inestabilidades numéricas.
+Debemos aproximar el operador $e^{-iHt}$ en (\ref{eq:32}). Una expansión de Taylor a primer orden ($e^{-iHt}\simeq1-iHt$) resulta en un operador que no es unitario y provoca inestabilidades numéricas.
 
-Para solucionar esto, el método de Crank-Nicolson recurre a la aproximación de Padé para la función exponencial, la cual en el contexto de operadores algebraicos se conoce como la Transformada de Cayley. Utilizando $\hbar=1$:
+Para solucionar esto, el método de Crank-Nicolson recurre a la aproximación de Padé para la función exponencial, la cual en el contexto de operadores algebraicos se conoce como la Transformada de Cayley. Utilizando unidades naturales:
 
 \begin{equation}
     e^{-iHt} \approx \frac{1-\frac{1}{2}iH\Delta t}{1+\frac{1}{2}iH\Delta t}.
     \label{eq:33}
 \end{equation}
-La transformada de Cayley es unitaria y precisa a segundo orden de $\Delta t$. Sustituyendo en \ref{eq:32}:
+La transformada de Cayley es unitaria y precisa a segundo orden en el tiempo ($\mathcal{O}(\Delta t^2)$). 
+\\
+Sustituyendo en (\ref{eq:32}):
 \begin{align*}
     \Psi(x,t) &= \frac{1-\frac{1}{2}iH\Delta t}{1+\frac{1}{2}iH\Delta t}\Psi(x,0). \\
 \end{align*}
@@ -237,12 +245,12 @@ La transformada de Cayley es unitaria y precisa a segundo orden de $\Delta t$. S
 
 
 
-Ahora, sustituimos \ref{eq:ham_n} y \ref{eq:ham_n+1} en \ref{eq:34}. La parte izquierda queda de la siguiente manera:
+Ahora, sustituimos (\ref{eq:ham_n}) y (\ref{eq:ham_n+1}) en (\ref{eq:34}). La parte izquierda queda de la siguiente manera:
 \begin{equation*}
     \Psi(x,t)+\frac{1}{2}iH\Delta t\Psi(x,t) = \Psi_{j}^{n+1}+\left[-\frac{1}{2}\frac{i\hbar^2\Delta t}{2m(\Delta x)^2}(\Psi_{j+1}^{n+1}-2\Psi_{j}^{n+1}+\Psi^{n+1}_{j-1})+\frac{i\Delta t}{2}V_{j}^{n+1}\Psi_{j}^{n+1} \right].
 \end{equation*}
 \begin{equation*}
-    -\left(\frac{i\hbar^2\Delta t}{4m(\Delta x)^2} \right)\Psi_{j-1}^{n+1}+\left(1+\frac{i\hbar^2\Delta t}{2m(\Delta x)^2}+\frac{i\Delta t}{2}V_j^{n+1} \right)\Psi_j^{n+1}-\left(\frac{i\hbar^2\Delta t}{4m(\Delta x)^2} \right)\Psi_{j+1}^{n+1}.
+    =-\left(\frac{i\hbar^2\Delta t}{4m(\Delta x)^2} \right)\Psi_{j-1}^{n+1}+\left(1+\frac{i\hbar^2\Delta t}{2m(\Delta x)^2}+\frac{i\Delta t}{2}V_j^{n+1} \right)\Psi_j^{n+1}-\left(\frac{i\hbar^2\Delta t}{4m(\Delta x)^2} \right)\Psi_{j+1}^{n+1}.
 \end{equation*}
 
 Definimos el parámetro $\alpha$ para simplificar la notación:
@@ -255,20 +263,19 @@ Entonces,
     \Psi(x,t)+\frac{1}{2}iH\Delta t\Psi(x,t) = -\alpha\Psi_{j-1}^{n+1}+\left(1+2\alpha+\frac{i\Delta t}{2}V_j^{n+1} \right)\Psi_j^{n+1}-\alpha\Psi_{j+1}^{n+1}.
 \end{equation*}
 
-La parte derecha de \ref{eq:34} queda así:
+La parte derecha de (\ref{eq:34}) queda así:
 \begin{equation*}
     \Psi(x,0)-\frac{1}{2}iH\Delta t\Psi(x,0) = \alpha\Psi_{j-1}^{n}+\left(1-2\alpha-\frac{i\Delta t}{2}V_j^{n} \right)\Psi_j^{n}+\alpha\Psi_{j+1}^{n}.
 \end{equation*}
 
-Volviendo a sustituir en \ref{eq:34}:
+Entonces (\ref{eq:34}) obtiene la siguiente forma:
 
 \begin{equation}
     -\alpha\Psi_{j-1}^{n+1}+\left(1+2\alpha+\frac{i\Delta t}{2}V_j^{n+1} \right)\Psi_j^{n+1}-\alpha\Psi_{j+1}^{n+1}=\alpha\Psi_{j-1}^{n}+\left(1-2\alpha-\frac{i\Delta t}{2}V_j^{n} \right)\Psi_j^{n}+\alpha\Psi_{j+1}^{n}.
     \label{eq:37}
 \end{equation}
 
-Obtenemos un sistema de ecuaciones. Dicho sistema de ecuaciones también se puede escribir de forma matricial.\newline
-
+Obtenemos un sistema de ecuaciones, que también se puede escribir de forma matricial.\newline
 Definimos las matrices $A$ y $B$:
 
 \begin{equation}
@@ -278,14 +285,14 @@ A=
 -\alpha & \ddots &  &  & \vdots \\
 0 &  & \ddots &  & 0 \\
 \vdots &  &  & \ddots & -\alpha \\
-0 & \cdots & 0 & -\alpha & 1+2\alpha+\frac{i\Delta t}{2}V_N^{n}
+0 & \cdots & 0 & -\alpha & 1+2\alpha+\frac{i\Delta t}{2}V_N^{n+1}
 \end{pmatrix}.
 \end{equation}
 \newline
 \begin{equation}
 B=
 \begin{pmatrix}
-1-2\alpha-\frac{i\Delta t}{2}V_1^{n+1} & \alpha & 0 & \cdots & 0 \\
+1-2\alpha-\frac{i\Delta t}{2}V_1^{n} & \alpha & 0 & \cdots & 0 \\
 \alpha & \ddots &  &  & \vdots \\
 0 &  & \ddots &  & 0 \\
 \vdots &  &  & \ddots & \alpha \\
@@ -294,7 +301,6 @@ B=
 \end{equation}
 
 De forma que:
-
 \begin{equation}
 A\begin{pmatrix}
 \Psi^{n+1}_1 \\ \vdots \\  \\ \vdots \\ \Psi^{n+1}_N
@@ -309,7 +315,7 @@ A\begin{pmatrix}
 
 
 \subsection{Conservación de la norma}
-El método Crank-Nicolson se caracteriza por conservar la norma de la función de onda.\newline
+El método Crank-Nicolson se caracteriza por conservar la norma de la función de onda, siendo esta propiedad una de sus principales ventajas frente a otros métodos.\newline
 Nos damos cuenta de que las matrices $A$ y $B$ también se pueden escribir de la siguiente manera: 
 \begin{gather}
     A=I+\frac{i\Delta t}{2}H. \\
@@ -320,14 +326,15 @@ donde $I$ es la matriz identidad y el Hamiltoniano $H$ es hermítico (en este ca
 Asimismo, vemos que $A=B^{\ast}$. Se tiene que:
 \begin{equation}
 \begin{split}
-    ||\Psi_j^{n+1}||^2&=(\Psi_j^{n+1})^{\dagger}(\Psi_j^{n+1})=(A^{-1}B\Psi_j^{n})^{\dagger}(A^{-1}B\Psi_j^{n}) \\
-    &= (\Psi_j^n)^{\dagger}(B)^{\dagger}(A^{-1})^{\dagger}A^{-1}B\Psi_j^{n}=(\Psi^n_j)^\dagger(A^*)^\dagger(A^{-1})^{\dagger}A^{-1}A^*\Psi_j^{n} \\
-    &=(\Psi_j^n)^{\dagger}A^* A^{-1}A^{-1}A^*(\Psi_j^n)=(\Psi_j^n)^{\dagger}A A^{-1}A^{-1}A(\Psi_j^n) \\
-    &=(\Psi_j^{n})^{\dagger}(\Psi_j^{n})=||\Psi_j^{n}||^2.
+    \|\Psi_j^{n+1}\|^2
+    &= (\Psi_j^{n+1})^\dagger \Psi_j^{n+1} \\
+    &= (A^{-1}B\Psi_j^n)^\dagger (A^{-1}B\Psi_j^n) \\
+    &= (\Psi_j^n)^\dagger B^\dagger (A^{-1})^\dagger A^{-1} B \Psi_j^n \\
+    &= (\Psi_j^n)^\dagger A (A^\dagger)^{-1} A^{-1} A^\dagger \Psi_j^n \\
+    &= (\Psi_j^n)^\dagger \Psi_j^n= \|\Psi_j^n\|^2.
 \end{split}
 \end{equation}
-
-donde se han aplicado las propiedades de operadores: $A^{\dagger}=(A^*)^T=(A^T)^*$. Si es simétrica: $A^\dagger=A$. En nuestro caso: $A^\dagger=B$ y $A^\dagger=(A^*)^T=B$. Si la matriz es hermítica: $A^{\dagger}=A$. Si la matriz es real: $A^*=A\Rightarrow A^\dagger=A^T$.
+donde se ha utilizado $B=A^\dagger$ y las propiedades de operadores: $(A^{-1})^\dagger=(A^\dagger)^{-1}$.
 
 \subsection{Análisis de estabilidad} \label{sec:estabilidad}
 El método de Crank Nicolson destaca por ser incondicionalmente estable. 
@@ -338,7 +345,7 @@ Las soluciones son de tipo onda plana (donde $j$ es el índice espacial y $\Delt
 \begin{equation*}
     \Psi_j^n=\xi^ne^{ikj\Delta x}.
 \end{equation*}
-Como estamos estudiando una solución de tipo onda plana dicha solución también es la misma para la función de onda en el caso libre. Entonces, podemos asumir que $V=0$ en \ref{eq:37}, de forma que:
+Como estamos estudiando una solución de tipo onda plana dicha solución también es la misma para la función de onda en el caso libre. Entonces, podemos asumir que $V=0$ en (\ref{eq:37}), de forma que:
 \begin{gather*}
     -\alpha\Psi_{j-1}^{n+1}+\left(1+2\alpha\right)\Psi_j^{n+1}-\alpha\Psi_{j+1}^{n+1}=\alpha\Psi_{j-1}^{n}+\left(1-2\alpha \right)\Psi_j^{n}+\alpha\Psi_{j+1}^{n+1}. \\
     \Psi_j^{n+1}-\alpha(\Psi_{j+1}^{n+1}-2\Psi_{j}^{n+1}+\Psi_{j-1}^{n+1})=\Psi_j^{n}+\alpha(\Psi_{j+1}^{n}-2\Psi_{j}^{n}+\Psi_{j-1}^{n}).
@@ -366,18 +373,16 @@ Hallamos el módulo de $\xi$, teniendo en cuenta que $\alpha$ es una cantidad co
 
 $$|\xi|^2=\xi\ \xi^*= \left(\frac{1-\alpha\beta}{1+\alpha\beta} \right)\left(\frac{1+\alpha\beta}{1-\alpha\beta} \right)=1.$$
 
-Dado que $|\xi|\leq1$ los errores numéricos no pueden crecer de forma exponencial.
-
-Esto confirma que el método es estable independientemente del tamaño de los pasos de espacio o de tiempo que se elijan.
+Dado que $|\xi|\leq1$ los errores numéricos no pueden crecer de forma exponencial. Esto confirma que el método es estable independientemente del tamaño de los pasos de espacio o de tiempo que se elijan.
 
 
 \section{Coste computacional}
 
 Hemos visto que el método Crank Nicolson implica resolver un sistema de ecuaciones lineales para cada paso temporal:
 $$A\Psi^{n+1}=B\Psi^{n}.$$
-La optimización de algoritmos de resolución para sistemas lineales tridiagonales está descrita en \cite{press2007numerical}.\\
+Existen algoritmos específicos para resolver sistemas lineales tridiagonales más eficientes que los generales (más información en \cite{press2007numerical}).\\
 Los métodos directos de resolución para matrices densas generales como la eliminación gaussiana o la descomposición LU implementados en paquetes como \textit{numpy.linalg.solve} provocan que la complejidad algorítmica sea de orden cúbico, $\mathcal{O}(N_x^3)$.\\
-Pero debido a la discretización por diferencias finitas la matriz $A$ posee una estructura tridiagonal. Almacenar esta matriz en un formato disperso (\textit{CSC} si es por columnas o \textit{CSR} si es por filas) reduce el coste de almacenamiento de $N_x^2$ (matriz $N_x \times N_x$) a un orden lineal de $3N_x$ elementos. Computacionalmente, resolver un sistema tridiagonal disperso mediante algoritmos especializados (como el algoritmo de de Thomas o factorizaciones dispersas en \textit{scipy.sparse.linalg.spsolve}) reduce la complejidad algorítmica a un orden lineal $\mathcal{O}(N_x)$.
+Pero debido a la discretización por diferencias finitas la matriz $A$ posee una estructura tridiagonal. Almacenar esta matriz en un formato disperso (\textit{CSC} si es por columnas o \textit{CSR} si es por filas) reduce el coste de almacenamiento de $N_x^2$ (matriz $N_x \times N_x$) a un orden lineal proporcional a $3N_x$. Computacionalmente, resolver un sistema tridiagonal disperso mediante algoritmos especializados (como el algoritmo de de Thomas o factorizaciones dispersas en \textit{scipy.sparse.linalg.spsolve}) reduce la complejidad algorítmica a un orden lineal $\mathcal{O}(N_x)$.
 
 \begin{figure}[H]
     \centering
@@ -392,11 +397,14 @@ Pero debido a la discretización por diferencias finitas la matriz $A$ posee una
     \caption{Coste computacional comparado con $\mathcal{O}(N_x)$ y $\mathcal{O}(N_x^3)$.}
     \label{fig:coste_computacional_2}
 \end{figure}
-La escala de la Figura \ref{fig:coste_computacional_1} es lineal y comprobamos que el tiempo que tarda el algoritmo mediante el uso de matrices densas asciende como $\propto N_x^3$, mientras que el algoritmo de matrices dispersas tiene una dependencia lineal con $N_x$. En la Figura \ref{fig:coste_computacional_2} se hace uso de la escala logarítmica en ambos ejes, comprobando que a valores mayores a $N_x>1000$ las dependencias coinciden con las de la Figura \ref{fig:coste_computacional_1}. Para $N_x>1000$, el tiempo de resolución por matrices densas es del orden de segundos y por matrices dispersas es del orden de milisegundos, verificando el análisis técnico previamente descrito en esta sección.
+La escala de la Figura \ref{fig:coste_computacional_1} es lineal y comprobamos que el tiempo que tarda el algoritmo mediante el uso de matrices densas asciende como $\propto N_x^3$, mientras que el algoritmo de matrices dispersas tiene una dependencia lineal con $N_x$. En la Figura \ref{fig:coste_computacional_2} se hace uso de la escala logarítmica en ambos ejes, comprobando que para valores $N_x>1000$ las dependencias coinciden con las de la Figura \ref{fig:coste_computacional_1}.\\
+Para cada $N_x$ los valores de tiempo de cómputo son aquellos en los que el algoritmo tarda en resolver el sistema. Para $N_x>1000$, el tiempo de resolución por matrices densas es del orden de segundos y por matrices dispersas es del orden de milisegundos, verificando el análisis técnico previamente descrito en esta sección.
 
 \section{Algoritmo de Thomas}
-Para optimizar el rendimiento del algoritmo uno de los mejores métodos para resolver sistemas de ecuaciones lineales tridiagonales es el método de Thomas.\\
-A partir de \ref{eq:37} podemos escribir dicho sistema de la siguiente manera siguiendo la estructura de \cite{manassaldi_thomas}:
+Para optimizar el rendimiento del algoritmo uno de los mejores métodos para resolver sistemas de ecuaciones lineales tridiagonales es el método de Thomas. Esto se debe a que dicho algoritmo elimina el almacenamiento y el cálculo de elementos que no son necesarios (la mayoría de los elementos de las matrices $H$, $A$ y $B$ son 0).
+\\
+Se basa en la eliminación gaussiana (cuyo objetivo es formar una matriz triangular superior).
+A partir de (\ref{eq:37}) podemos escribir dicho sistema de la siguiente manera siguiendo la estructura de \cite{manassaldi_thomas}:
 \begin{equation}
     a_j \Psi_{j-1} + d_j \Psi_j + c_j \Psi_{j+1} = b_j.
 \end{equation}
@@ -414,29 +422,29 @@ De esta manera obtenemos todos los elementos del vector $\Psi$.
 \section{Definición de parámetros}
 \subsection{Criterio de estabilidad}
 A pesar de que se ha demostrado en el apartado \ref{sec:estabilidad} que el método de Crank-Nicolson es incondicionalmente estable, no podemos elegir arbitrariamente los valores de $\Delta x$ y $\Delta t$. En método explícitos para ecuaciones de tipo parabólico (como la ESDT), el análisis de Von Neumann impone una restricción conocida como la condición de escala parabólica:
-\begin{equation*}
-    \Delta t \leq (\Delta x)^2.
-\end{equation*}
-La relación anterior minimiza la dispersión numérica e incrementa la precisión del algoritmo.
+\begin{equation}
+    \Delta t \approx \mathcal{O}(\Delta x)^2. \label{eq:estabilidad}
+\end{equation}
+La relación anterior limita la dispersión numérica (estudiado en \cite{smith1985numerical}). Por lo tanto, en la práctica es conveniente usar la relación (\ref{eq:estabilidad}) ya que incrementa la precisión del algoritmo.
 
 \subsection{Relación entre parámetros}
 Existen relaciones entre los distintos parámetros de la simulación que son útiles a la hora de elaborar el código de programación.\\
-Como se ha mencionado anteriormente, el mallado espacial es simétrico, siendo $L$ la distancia desde el centro en $x=0$ hasta el extremo derecho en $x=L$, luego el mallado será de dimensión $2L$. Al tener $N_x-1$ puntos espaciales (hay que tener en cuenta el punto en el centro), entonces la distancia entre dos puntos consecutivos es:
+Como se ha mencionado anteriormente, el mallado espacial es simétrico, siendo $L$ la distancia desde el centro en $x=0$ hasta el extremo derecho en $x=L$, luego el mallado será de dimensión $2L$. Al tener $N_x-1$ intervalos (hay que tener en cuenta el punto en el centro), entonces la distancia entre dos puntos consecutivos es:
 \begin{equation}
     \Delta x=\frac{2L}{N_x-1} .\label{eq:parametro1}
 \end{equation}
 En la parte temporal podemos saber cuál será el dominio temporal con la siguiente relación:
 \begin{equation}
-    t=N_t\cdot \Delta t.
+    t=N_t\cdot \Delta t. \label{eq:tiempos}
 \end{equation}
-Si escogemos un $\Delta t$ pequeño el tiempo de simulación será enorme. Lo más eficiente es simular cada ciertos pasos temporales. En el código, se escogerá un cierto \textit{dframe} que indicará cada cuantos pasos temporales se calculan las distintas variables. Este \textit{dframe} también servirá para las posteriores animaciones del paquete.\\
-Al estar simulando en un pozo infinito las ondas serán estacionarias, por lo que la longitud de la caja debe ser un múltiplo entero de $\lambda/2$.
+Si escogemos un $\Delta t$ pequeño el tiempo de simulación será enorme. Lo más eficiente es simular cada ciertos pasos temporales. En el código, se escogerá un cierto \textit{dframe} \footnote{La variable \textit{dframe} indica el número de pasos en la variable temporal ($\Delta t$) que el algoritmo ejecuta antes de actualizar y renderizar un nuevo fotograma en la animación visual. Por ejemplo, configurar \textit{dframe = 20} implica que el sistema avanza 20 pasos en el bucle de Crank-Nicolson por cada fotograma mostrado, lo que optimiza la velocidad de ejecución y reduce el consumo de memoria.} que indicará cada cuantos pasos temporales se calculan las distintas variables. Este \textit{dframe} también servirá para las posteriores animaciones del paquete en la sección \ref{sec:animaciones}.\\
+Al estar simulando un paquete propagándose en una caja finita con condiciones de Dirichlet, la longitud de la caja debe ser un múltiplo entero de $\lambda/2$.
 $$2L=n \frac{\lambda_n}{2}.$$
-Sabiendo que $k=2\pi/\lambda$:
+Sabiendo que $k=2\pi/\lambda$, los modos propios serán:
 \begin{equation}
     k_n =\frac{n\pi}{2L}. \label{eq:parametro2}
 \end{equation}
-De \ref{eq:parametro1} y \ref{eq:parametro2} se obtiene:
+De (\ref{eq:parametro1}) y (\ref{eq:parametro2}) se obtiene:
 \begin{equation}
     k\Delta x=\frac{n\pi}{N_x-1}.
 \end{equation}
@@ -447,17 +455,17 @@ Despejando $t_{\text{choque}}$:
 \begin{equation}
     t_{\text{choque}}\approx \frac{L - x_0}{v_g}.
 \end{equation}
-A partir de este tiempo el paquete gaussiano se destruirá y ocurrirán inestabilidades.
+A partir de este tiempo el paquete gaussiano llega a la frontera de la caja. La reflexión en las bordes modifica artificialmente la evolución del paquete, por lo que los resultados obtenidos no corresponden al sistema que queremos simular.
 
 \subsection{Otros aspectos}
 En la sección \ref{sec:aplicacion_potenciales} analizaremos los coeficientes $R$ y $T$ para distintas energías. Tendremos que elegir distintos $N_t$ para que el bucle que calcula los coeficientes termine correctamente.\\
 Sabemos que $v_g=k$. Si el paquete parte de $x_0$ siendo $x_0<0$ y el origen del potencial que vayamos a estudiar está en $x=0$ entonces el centro del paquete recorrerá una distancia $|x_0|$. Entonces el tiempo hasta que llegue es:
 $$t=\frac{|x_0|}{v_g}=\frac{|x_0|}{k}.$$
-Entonces el número de pasos temporales hasta llegar serán:
+Entonces, utilizando (\ref{eq:tiempos}), el número de pasos temporales hasta llegar serán:
 $$N_t=\frac{|x_0|}{k\ \Delta t}.$$
 Pero queremos evaluar los coeficientes después del choque con el potencial, entonces tendremos que multiplicar la expresión anterior por un factor (que llamaremos $\eta$) para asegurar que el paquete cuando choque una parte rebote y otra se transmita. Este factor será $\eta>1$.\\
 \begin{equation}
-    N_t=\eta \frac{|x_0|}{k\ \Delta t}.
+    N_t=\eta \frac{|x_0|}{k\ \Delta t}. \label{eq:expresion_nt}
 \end{equation}
 Por ejemplo si $\eta=2$ entonces el paquete recorrerá $|x_0|$ y el reflejado volverá exactamente a $|x_0|$. La elección de este parámetro es importante para que los resultados sean correctos. Una manera fácil de comprobar esto es si se cumple la igualdad $R+T=1$
 \\
@@ -465,12 +473,6 @@ También es importante elegir el recinto de integración. Integrar exactamente e
 \\
 Para asegurarnos de que el paquete no llega a las fronteras del mallado, imponemos la condición de que $|L|>x_0\pm 5\sigma$.
 \\
-La integración de las distintas variables se realizará mediante el método de Simpson, cuyo cálculo numérico se puede obtener de \textit{scipy.integrate.simpson}.
-
-
-
-
-
-
+La integración de las distintas variables se realizará mediante el método de Simpson.
 
 

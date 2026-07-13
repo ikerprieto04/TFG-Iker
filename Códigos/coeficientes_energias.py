@@ -11,6 +11,8 @@ from scipy.sparse import diags
 from scipy.sparse.linalg import factorized
 
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FormatStrFormatter
+
 
 from potenciales import seleccion_potencial
 
@@ -23,8 +25,8 @@ hbar=1
 m=1
 
 #Dominio espacial
-nx=2001 #número de puntos espaciales
-L=100
+nx=5001 #número de puntos espaciales
+L=250
 x=np.linspace(-L,L,nx)
 dx=x[1]-x[0] #interespaciado de puntos espaciales
 
@@ -34,8 +36,8 @@ nt=10000 #Número de puntos temporales
 dt=0.01 #Interespaciado de puntos temporales
 
 #Potencial
-potencial='delta_atractiva'
-V_0=2
+potencial='barrera'
+V_0=1
 V=seleccion_potencial(x,potencial,V_0)
 
 #Parámetros
@@ -69,7 +71,7 @@ T_sim=[]
 
 #Zona de "integración"
 x_R_potencial=-1
-x_T_potencial=1
+x_T_potencial=3
 
 #Bucle principal
 for i in range(len(k_valores)):
@@ -77,8 +79,8 @@ for i in range(len(k_valores)):
     E=E_valores[i]
 
     #Paquete gaussiano
-    x0=-30 #Posición inicial
-    sigma=10 #Ancho del paquete
+    x0=-120 #Posición inicial
+    sigma=40 #Ancho del paquete
     psi=np.exp(-0.5*((x-x0)/sigma)**2)*np.exp(1j*k*x)
     norma=np.sqrt(simpson(np.abs(psi)**2,x)) #Método de Simpson para integración (se podría haber escogido otro, trapecio...)
     psi=psi/norma #Normalización
@@ -104,7 +106,6 @@ for i in range(len(k_valores)):
 fig1, ax1 = plt.subplots(figsize=(8, 4))
 ax1.plot(E_valores,T_sim, color='red', lw=1.5, label='Simulación T')
 ax1.plot(E_valores,R_sim, color='blue', lw=1.5, label='Simulación R')
-ax1.set_title('Coeficientes Simulación')
 ax1.set_xlabel('E')
 ax1.set_ylabel('R,T')
 ax1.legend()
@@ -121,7 +122,6 @@ R_teo,T_teo=RT_teorica(E_valores,potencial,V_0,m,hbar,a,alphadelta)
 fig2, ax2 = plt.subplots(figsize=(8, 4))
 ax2.plot(E_valores,T_sim, color='red', lw=1.5, label='T Simulación')
 ax2.plot(E_valores,T_teo, color='blue',linestyle=':', lw=1.5, label='T Teórico')
-ax2.set_title('T vs E')
 ax2.set_xlabel('E')
 ax2.set_ylabel('T')
 ax2.legend()
@@ -135,7 +135,7 @@ T_sim = np.array(T_sim)
 fig3, ax3 = plt.subplots(figsize=(8, 4))
 ax3.plot(E_valores,(R_sim+T_sim), color='red', lw=1.5, label='R+T Simulación')
 ax3.axhline(y=1,color='black',linestyle='--', linewidth=1, label='R+T=1')
-ax3.set_title('Suma de R y T')
+ax3.yaxis.set_major_formatter(FormatStrFormatter('%.6f'))
 ax3.set_xlabel('E')
 ax3.set_ylabel('R+T')
 ax3.legend()

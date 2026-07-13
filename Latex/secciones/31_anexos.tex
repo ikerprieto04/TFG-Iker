@@ -400,7 +400,7 @@ Al igual que en el caso anterior, $E>0$ para que las soluciones sean de scatteri
 
 
 \section{Otras demostraciones}
-Demostración de:
+Demostraciones de:
 \begin{gather}
     \Phi(k).\\
     \Phi(p).  \label{eqanexo:fourier}
@@ -489,11 +489,8 @@ Demostración de:
 \begin{equation}
     \langle E \rangle_{\text{discreto}} = \frac{1}{\Delta x^2} \left[1-\cos(k_0 \Delta x) e^{-\frac{\Delta x^2}{4\sigma_0^2}} \right] .                 \label{eqanexo:ediscreta}
 \end{equation}
-La resolución de:
-$$\int_{-\infty}^{\infty} e^{-\sigma_0^2 (k-k_0)^2} \cos(k \Delta x)\ dk.$$ se puede calcular mediante \textit{Wolfram Mathematica} mediante el siguiente script:
-\begin{lstlisting}[language=Mathematica]
-    Integrate[Exp[-\[Sigma]^2*(k-k0)^2]*Cos[k*\[CapitalDelta]x], {k,-Infinity,Infinity}]
-\end{lstlisting}
+La integral:
+$$\int_{-\infty}^{\infty} e^{-\sigma_0^2 (k-k_0)^2} \cos(k \Delta x)\ dk.$$ se puede obtener consultando el libro de integrales \cite{gradshteyn2014}.
 El resultado es directamente 
 $$\frac{e^{-\frac{\Delta x^2}{4 \sigma^2}} \sqrt{\pi}}{\sqrt{\sigma^2}}\cos(k_0\Delta x).$$
 Sustituyendo:

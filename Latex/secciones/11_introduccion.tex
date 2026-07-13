@@ -2,18 +2,30 @@
 \pagenumbering{arabic}
 \chapter{Introducción}\label{cap:introduccion}
 
-La ecuación de Schrödinger es la ecuación fundamental de la mecánica cuántica no relativista. Su papel es análogo a la segunda ley de Newton en la mecánica clásica. Dicha ecuación se puede estudiar computacionalmente, convirtiendo los problemas continuos en discretos. De esta forma, mediante cálculo numérico se puede corroborar si la discretización realizada coincide con las soluciones analíticas en el espacio continuo. La evolución temporal de un paquete de ondas en presencia de potenciales complejos no puede resolverse de forma analítica en el espacio continuo. Por ello, debemos recurrir a esquemas numéricos discretos para estudiar sus propiedades.
-
-En el Capítulo \ref{cap:fundteorico} se deducen analíticamente las leyes de conservación de la corriente de probabilidad, las propiedades del paquete de ondas gaussiano y las soluciones estacionarias exactas para los potenciales de dispersión clásicos. Asimismo, se introducen formalmente el método WKB y la teoría detrás de los potenciales absorbentes complejos (CAPs).
+La Ecuación de Schrödinger Dependiente del Tiempo (ESDT) es la ecuación fundamental de la mecánica cuántica no relativista. Su papel es análogo a la segunda ley de Newton en la mecánica clásica.
+A diferencia de su homóloga independiente del tiempo, la cual se limita a describir estados estacionarios, la ESDT trata la evolución espacial y temporal de los sistemas físicos a través de la propagación de paquetes de ondas.
+La ESDT es de gran interés en la física actual porque permite entender y visualizar fenómenos cuánticos que pueden aplicarse a distintas áreas de investigación y desarrollo como la nanotecnología, la ingeniería cuántica o la física del estado sólido.
 \\
 \\
-El Capítulo \ref{cap:metodologia} detalla el proceso de discretización en el espacio y en el tiempo a través del método de Crank-Nicolson y su representación matricial, obteniendo un sistema de ecuaciones que posteriormente el algoritmo resolverá. Se explicará el análisis de estabilidad y convergencia, la optimización mediante el uso de matrices dispersas y el algoritmo de Thomas. Esta parte también trata distintos métodos numéricos que sirven para verificar si la discretización realizada es correcta.
+Dicha ecuación se puede estudiar computacionalmente, convirtiendo los problemas continuos en discretos. De esta forma, mediante cálculo numérico se puede corroborar si la discretización realizada coincide con las soluciones analíticas en el espacio continuo. La evolución temporal de un paquete de ondas en presencia de potenciales complejos no puede resolverse de forma analítica en el espacio continuo. Por ello, debemos recurrir a esquemas numéricos discretos para estudiar sus propiedades.
 \\
 \\
-Por último, en el Capítulo \ref{cap:resultados} se aplica el algoritmo y se analiza cuantitativamente la conservación de la energía y de la norma, la velocidad de grupo, comparando los coeficientes de reflexión ($R$) y transmisión ($T$) obtenidos computacionalmente frente a los valores teóricos. Se incluyen capturas obtenidas de las animaciones dinámicas generada.
+La memoria está estructurada en tres bloques que abarcan desde las bases teóricas hasta los resultados obtenidos:
+\\
+En el Capítulo \ref{cap:fundteorico} se desarrolla el marco teórico para la posterior evaluación de los resultados. Se deducen analíticamente las leyes de conservación de la corriente de probabilidad, las propiedades del paquete de ondas gaussiano y las soluciones estacionarias exactas para los potenciales de dispersión clásicos. Asimismo, se introducen formalmente el método WKB y la teoría detrás de los potenciales absorbentes complejos (CAPs).
 \\
 \\
-El trabajo finaliza con unas breves conclusiones (\ref{cap:conclusiones}).\\
+El Capítulo \ref{cap:metodologia} detalla el proceso de discretización en el espacio y en el tiempo de las ecuaciones del capítulo anterior a través del método de Crank-Nicolson y su representación matricial, obteniendo un sistema de ecuaciones que posteriormente el algoritmo resolverá. Se explicará el análisis de estabilidad y convergencia, la optimización mediante el uso de matrices dispersas y el algoritmo de Thomas. Esta parte también trata distintos métodos numéricos que sirven para verificar si la discretización realizada es correcta.
 \\
 \\
-También se han añadido 2 Anexos/Apéndices. En el Apéndice \ref{apendice1} se demuestran algunas de las fórmulas utilizadas. En el Apéndice \ref{apendice2} aparecen los códigos usados para la realización del trabajo.
+Por último, en el Capítulo \ref{cap:resultados} se aplica el algoritmo estudiado en el Capítulo \ref{cap:metodologia} a los conceptos teóricos del Capítulo \ref{cap:fundteorico}. Se analiza cuantitativamente la conservación de la energía y de la norma, la velocidad de grupo, comparando los coeficientes de reflexión ($R$) y transmisión ($T$) obtenidos computacionalmente frente a los valores teóricos. Se incluyen capturas obtenidas de las animaciones dinámicas generada.
+\\
+\\
+El trabajo finaliza con unas breves conclusiones en el Capítulo \ref{cap:conclusiones}, que sirven como síntesis de los resultados obtenidos y posibles líneas de investigación. \\
+\\
+\\
+También se han añadido 2 Anexos/Apéndices. En el Apéndice \ref{apendice1} se desarrollan algunos conceptos de gran relevancia y se demuestran algunas de las fórmulas utilizadas. En el Apéndice \ref{apendice2} aparecen los códigos usados para la realización del trabajo.
+\\
+\\
+\subsubsection*{Nota: Sistema de unidades}
+Con el propósito de simplificar el desarrollo numérico y las simulaciones realizadas, en este trabajo se ha utilizado un convenio de unidades naturales en el que se establece $\hbar=1$ y $m=1$. Por consiguiente, todas las magnitudes espaciales, temporales y energéticas detalladas en las figuras, gráficas y animaciones, así como las escalas de los ejes, están expresadas en unidades arbitrarias (u.a.), prescindiendo de las unidades del Sistema Internacional.

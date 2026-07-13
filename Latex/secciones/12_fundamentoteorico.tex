@@ -18,33 +18,33 @@ siendo el primer término el asociado a la parte cinética y $V$ el potencial.
 
 \section{Ecuación de Schrödinger independiente del tiempo} \label{sec:esit}
 
-Supongamos que el potencial de \ref{eq:21} es independiente del tiempo y únicamente de la posición, es decir, $V=V(x)$. Entonces \ref{eq:21} se convierte en:
+Supongamos que el potencial de (\ref{eq:21}) es independiente del tiempo y únicamente de la posición, es decir, $V=V(x)$. Entonces (\ref{eq:21}) se convierte en:
 \begin{equation}
-    i\hbar\frac{\partial \Psi(x)}{\partial t}=-\frac{\hbar^2}{2m}\frac{\partial^2 \Psi(x)}{\partial x^2}+V\Psi(x). \label{eq:esit}
+    i\hbar\frac{\partial \Psi(x,t)}{\partial t}=-\frac{\hbar^2}{2m}\frac{\partial^2 \Psi(x,t)}{\partial x^2}+V\Psi(x,t). \label{eq:esit}
 \end{equation}
 Se cumple la siguiente ecuación de autovalores:
 \begin{equation}
-    H\Psi=E\Psi. \label{eq:autovalores}
+    H\Psi(x,t)=E\Psi(x,t). \label{eq:autovalores}
 \end{equation}
-donde $E$ es la energía del estado. Para llegar a la expresión de \ref{eq:esit} se puede llegar a partir de \ref{eq:21}. Podríamos recurrir a la resolución de dicha EDP mediante el método de separación de variables, de modo que la solución tendrá la siguiente forma:
+donde $E$ es la energía del estado. Para llegar a la expresión de (\ref{eq:esit}) se puede llegar a partir de (\ref{eq:21}). Podríamos recurrir a la resolución de dicha EDP mediante el método de separación de variables, de modo que la solución tendrá la siguiente forma:
 
 \begin{equation}
     \Psi(x,t)=\psi(x)\phi(t). \label{eq:22}
 \end{equation}
 
-Sustituyendo en \ref{eq:21} y operando se llega a que (demostración completa en \cite{bransden2000quantum}):
+Sustituyendo en (\ref{eq:21}) y operando se llega a que (demostración completa en \cite{bransden2000quantum}):
 
 \begin{equation}
-    \phi(t)=e^{-\frac{i}{\hbar}Et}\equiv U(t). \label{eq:23}
+    \phi(t)=e^{-\frac{i}{\hbar}Ht}\equiv U(t). \label{eq:23}
 \end{equation}
 
 siendo $U(t)$ el conocido como operador evolución temporal.
 
-Las soluciones de la ecuación de Schrödinger independiente del tiempo (ESIT) son las funciones espaciales $\psi(x)$ que describen los estados estacionarios de un sistema cuántico. En estos estados, la densidad de probabilidad no cambia con el tiempo, es decir, $|\psi(x,t)|^2=|\psi(x)|^2$. Además, son autofunciones del Hamiltoniano ya que cumplen \ref{eq:autovalores}.
+Las soluciones de la ecuación de Schrödinger independiente del tiempo (ESIT) son las funciones espaciales $\psi(x)$ que describen los estados estacionarios de un sistema cuántico. En estos estados, la densidad de probabilidad no cambia con el tiempo, es decir, $|\psi(x,t)|^2=|\psi(x)|^2$. Además, son autofunciones del Hamiltoniano ya que cumplen la igualdad (\ref{eq:autovalores}).
 
 
 \section{Interpretación probabilística} \label{sec:interpretacion_prob}
-La interpretación probabilística en la mecánica cuántica establece que la función de onda $\Psi(x,t)$ no representa una magnitud física observable directamente, sino una amplitud de probabilidad (\cite{sakurai2020modern}). La cantidad físicamente significativa es su módulo al cuadrado:
+La interpretación probabilística en la mecánica cuántica establece que la función de onda $\Psi(x,t)$ no representa una magnitud física observable directamente, sino una amplitud de probabilidad (discutido detalladamente en \cite{sakurai2020modern}). La cantidad físicamente significativa es su módulo al cuadrado:
 \begin{equation}
     \rho(x,t) = |\Psi(x,t)|^2 = \Psi^*(x,t)\Psi(x,t).
 \end{equation}
@@ -63,7 +63,7 @@ A partir de la ESDT (demostración en \cite{bransden2000quantum}) se puede llega
 \begin{equation}
 \frac{\partial \rho(x,t)}{\partial t}+ \frac{\partial j(x,t)}{\partial x}=0. \label{eq:ec_cont}
 \end{equation}
-Por ejemplo, si $\frac{\partial \rho}{\partial t}$, la probabilidad aumenta porque entra más flujo del que sale; y viceversa.
+Por ejemplo, si $\frac{\partial \rho}{\partial t}>0$, la probabilidad aumenta porque entra más flujo del que sale; y viceversa.
 
 Para deducir la expresión de $j(x,t)$ multiplicamos la ESDT por $\Psi^*(x,t)$:
 \begin{equation}
@@ -85,7 +85,7 @@ $$
 j(x,t) = \frac{\hbar}{2mi} \left( \Psi^* \frac{\partial \Psi}{\partial x} - \Psi \frac{\partial \Psi^*}{\partial x} \right) = \frac{\hbar}{m} \text{Im} \left( \Psi^* \frac{\partial \Psi}{\partial x} \right). 
 $$
 
-obteniendo \ref{eq:dens_corriente}
+obteniendo (\ref{eq:dens_corriente}).
 
 
 
@@ -105,7 +105,7 @@ La función de onda en el espacio de momentos $\Phi(k,0)$ se obtiene mediante la
 \begin{equation}
 \Phi(p,0) = \frac{1}{\sqrt{2\pi\hbar}} \int_{-\infty}^{\infty} \Psi(x,0) e^{-\frac{ipx}{\hbar}} dx. \label{eq:funconda_esp_mom_0}
 \end{equation}
-La resolución detallada de las expresiones se encuentra en \ref{eqanexo:fourier}
+La resolución detallada de las expresiones se encuentra en \ref{eqanexo:fourier}.
 La expresión para el paquete gaussiano es:
 \begin{equation}
 \Phi(p,0) = \left( \frac{\sigma_0^2}{\pi\hbar^2} \right)^{1/4} e^{-\frac{\sigma_0^2(p-p_0)^2}{2\hbar^2}} e^{-\frac{i(p-p_0)x_0}{\hbar}}. \label{eq:expresion_phi_0}
@@ -129,11 +129,11 @@ Esta ecuación representa una distribución normalizada respecto a la variable $
 \end{equation}
 
 \subsection{Evolución temporal de la función de onda}
-Podemos hallar la expresión de la función de onda evolucionada en el tiempo integrando en el espacio de momentos. A partir de \ref{eq:funconda_esp_mom_0}:
+Podemos hallar la expresión de la función de onda evolucionada en el tiempo integrando en el espacio de momentos. A partir de (\ref{eq:funconda_esp_mom_0}):
 \begin{equation}
-    \Psi(x,t) =\frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}e^{\frac{ipx}{\hbar}}\phi(p,0)e^{-\frac{iEt}{\hbar}}dp.
+    \Psi(x,t) =\frac{1}{\sqrt{2\pi\hbar}}\int_{-\infty}^{\infty}e^{\frac{ipx}{\hbar}}\Phi(p,0)e^{-\frac{iEt}{\hbar}}dp.
 \end{equation}
-Sustiuyendo $\phi(p,0)$ (obtenida en \ref{eq:expresion_phi_0}) y teniendo en cuenta que $E=\frac{p^2}{2m}$:
+Sustituyendo $\phi(p,0)$ (obtenida en (\ref{eq:expresion_phi_0})) y teniendo en cuenta que $E=\frac{p^2}{2m}$:
 $$\Psi(x,t) = \frac{1}{\sqrt{2\pi\hbar}}\left(\frac{\sigma_0^{2}}{\pi\hbar^{2}}\right)^{1/4}\int_{-\infty}^{\infty}dpe^{-\frac{\sigma_0^{2}}{2\hbar^{2}}(p_{0}-p)^{2}}e^{-\frac{i(p-p_0)x_0}{\hbar}}e^{\frac{i}{\hbar}\left(px-\frac{p^{2}}{2m}t\right)}.$$
 La integral se puede reescribir como:
 $$\Psi(x,t) = \frac{1}{\sqrt{2\pi\hbar}}\left(\frac{\sigma_0^{2}}{\pi\hbar^{2}}\right)^{1/4}\int_{-\infty}^{\infty}dpe^{-\frac{\sigma_0^{2}}{2\hbar^{2}}\left(1+i\frac{\hbar t}{m\sigma_0^{2}}\right)p^{2} + \left(\frac{i(x-x_0)+\sigma_0^{2}k_{0}}{\hbar}\right)p - \frac{\sigma_0^{2}k_{0}^{2}}{2} + ik_0x_0}.$$
@@ -160,10 +160,10 @@ El valor esperado de la energía es:
  & = \frac{\hbar^2}{4m\sigma_0^2} + \frac{\hbar^2 k_0^2}{2m}. \label{eq:valesp_energia_continua}
 \end{split}
 \end{equation}
-donde el término $\frac{\hbar^2 k_0^2}{2m}$ representa la energía libre de una onda y el término $\frac{\hbar^2}{4ma^2}$ es el término asociado a la dispersión del paquete gaussiano.
+donde el término $\frac{\hbar^2 k_0^2}{2m}$ representa la energía libre de una onda (cuyo momento es el centro del paquete) y el término $\frac{\hbar^2}{4m\sigma_0^2}$ es el término asociado a la dispersión del paquete gaussiano.
 
 \subsection{Conservación de la norma / Unitaridad}
-Como se ha explicado en \ref{sec:interpretacion_prob}, la probabilidad de encontrar a la partícula en todo el espacio debe ser siempre igual a 1. Dado que el Hamiltoniano es un operador hermítico, la evolución temporal de la Ecuación de Schrödinger es unitaria, lo que provoca que:
+Como se ha explicado en la sección \ref{sec:interpretacion_prob}, la probabilidad de encontrar a la partícula en todo el espacio debe ser siempre igual a 1. Dado que el Hamiltoniano es un operador hermítico, la evolución temporal de la Ecuación de Schrödinger es unitaria, lo que provoca que:
 \[
 \int_{-\infty}^{\infty} |\Psi(x,t)|^2 dx = 1 \quad \forall t.
 \]
@@ -176,18 +176,18 @@ El centro del paquete de ondas representa el valor esperado de la posición de l
 \]
 Para una partícula libre o bajo un potencial constante, el momento se conserva ($\langle p \rangle = \hbar k$), por lo que el centro del paquete se desplaza con una velocidad constante, conocida como velocidad de grupo ($v_g$):
 \begin{equation} 
-    \langle x \rangle (t) = x_0 + v_g t = x_0 + \frac{\hbar k_0}{m} t. \label{eq:ehrenfest}
+    \langle x \rangle (t) = x_0 + v_g t = x_0 + \frac{\hbar k_0}{m} t, \label{eq:ehrenfest}
 \end{equation}
-
+por lo tanto, $v_g=\frac{\hbar k_0}{m}$.
 
 \subsection{Anchura}
 A diferencia de una partícula clásica, un paquete de ondas cuántico libre no mantiene su forma. Debido a que la relación de dispersión para una partícula libre es cuadrática ($E = \frac{\hbar^2 k^2}{2m}$) las componentes de onda con mayor $k$ viajan más rápido que las de menor $k$. Esto provoca un ensanchamiento del paquete.
 Para conocer como la anchura varía con el tiempo podemos aplicar el principio de incertidumbre (sección \ref{sec:heisenberg}) y álgebra de conmutadores.
 $$\Delta x^2(t) = \langle x(t)^2 \rangle - \langle x(t) \rangle^2.$$
-Elevando al cuadrado la ecuación \ref{eq:ehrenfest}:
+Elevando al cuadrado la ecuación (\ref{eq:ehrenfest}):
 $$x(t)^2= \left( x_0 + \frac{p}{m}t \right)^2 = x_0^2 + \frac{p^2}{m^2}t^2 + \frac{t}{m} \big( x_0 p + p x_0 \big).$$
 $$\langle x(t)^2 \rangle= \langle \left( x_0 +  \frac{p}{m}t  \right)^2 \rangle= \langle x_0^2 \rangle + \langle \frac{p^2}{m^2} \rangle t^2 + \frac{t}{m} \langle x_0 p + p x_0 \rangle.$$
-Pero $\langle x_0p + p x_0 \rangle = 0$ (demostración en \ref{eqanexo:x0p}). En $t=0$ asumimos que el paquete está en el origen ($\langle x_0 \rangle = 0$ ) y en el reposo ($\langle p_0 \rangle = 0$). Teniendo en cuenta que para cualquier operador $A$ la incertidumbre es:
+Pero $\langle x_0p + p x_0 \rangle = 0$ (demostración en el Apéndice \ref{eqanexo:x0p}). En $t=0$ asumimos que el paquete está en el origen ($\langle x_0 \rangle = 0$ ) y en el reposo ($\langle p_0 \rangle = 0$). Teniendo en cuenta que para cualquier operador $A$ la incertidumbre es:
 \begin{equation}
     \Delta A^2= \langle A^2 \rangle - \langle A \rangle^2.
 \end{equation}
@@ -196,11 +196,11 @@ Aplicado a este caso:
     \Delta x^2(t) = \Delta x_0^2 + \frac{\Delta p_0^2}{m^2}t^2. \label{eq:anchura1}
 \end{equation}
 En el caso de mínima incertidumbre: $$\Delta x_0 \Delta p_0 = \frac{\hbar}{2} \implies \Delta p_0^2 = \frac{\hbar^2}{4\Delta x_0^2}.$$
-Por lo que podemos rescribir la ecuación \ref{eq:anchura1} como:
+Por lo que podemos rescribir la ecuación (\ref{eq:anchura1}) como:
 \begin{equation}
     \Delta x^2(t) = \Delta x_0^2 +\frac{\hbar^2 t^2}{4m^2 \Delta x_0^2} = \Delta x_0^2 \left[1 +\left( \frac{\hbar t}{2m\Delta x_0^2}\right)^2\right]. \label{eq:anchura2}
 \end{equation}
-En una distribucón gaussiana la probabilidad viene dada por: $$P(x) =\frac{1}{\sqrt{2\pi}\Delta x} e^{-\frac{1}{2}\left( \frac{x - x_0}{\Delta x} \right)^2 }.$$
+En una distribución gaussiana la probabilidad viene dada por: $$P(x) =\frac{1}{\sqrt{2\pi}\Delta x} e^{-\frac{1}{2}\left( \frac{x - x_0}{\Delta x} \right)^2 }.$$
 siendo $\Delta x$ la incertidumbre que coincide con la desviación estándar. La densidad de probabilidad para nuestro paquete gaussiano toma la siguiente forma:
 \begin{equation}
     |\Psi(x,0)|^2 =\frac{1}{\sqrt{\pi}\sigma} e^{ -\left( \frac{x - x_0}{\sigma} \right)^2 }.
@@ -209,9 +209,9 @@ Entonces:
 \begin{equation}
     \Delta x^2 = \frac{\sigma^2}{2} \implies \Delta x = \frac{\sigma}{\sqrt{2}}. \label{eq:anchura3}
 \end{equation}
-Teniendo en cuenta \ref{eq:anchura3}:
+Teniendo en cuenta (\ref{eq:anchura3}):
 $$\frac{\sigma(t)^2}{2} = \frac{\sigma_0^2}{2} \left[ 1 + \left( \frac{\hbar t}{2m (\sigma_0^2 / 2)} \right)^2 \right].$$
-Entonces la anchura en función del tiempo dada por:
+Entonces la anchura en función del tiempo viene dada por:
 \begin{equation}
 \sigma(t) = \sigma_0 \sqrt{1 + \left( \frac{\hbar t}{2m\sigma_0^2} \right)^2}.
 \end{equation}
@@ -233,13 +233,13 @@ Por lo tanto, la amplitud de la función de onda decae como $1/\sqrt{\sigma(t)}$
 Una de las razones por las que hemos escogido el paquete gaussiano es porque minimiza la incertidumbre.
 No podemos conocer simultáneamente el par de variables posición y momento. Matemáticamente:
 $$\Delta x\Delta p \geq \frac{\hbar}{2}.$$
-Para nuestro paquete gaussiano sabemos que se cumple la igualdad \ref{eq:anchura3} y si comparamos \ref{eq:funconda_p} con una distribución gaussiana obtenemos $\Delta p=\frac{\hbar}{\sqrt{2}\sigma}$. Por lo que:
+Para nuestro paquete gaussiano sabemos que se cumple la igualdad (\ref{eq:anchura3}) y si comparamos (\ref{eq:funconda_p}) con una distribución gaussiana obtenemos $\Delta p=\frac{\hbar}{\sqrt{2}\sigma}$. Por lo que:
 \begin{equation}
     \Delta x_0\Delta p_0=\frac{\sigma_0}{\sqrt{2}}\frac{\hbar}{\sqrt{2}\sigma_0}=\frac{\hbar}{2}.
 \end{equation}
 \\
-En una partícula libre $p$ conmuta con $H=\frac{p^2}{2m}$, es decir, $[p,H]=0$ (demostración en \ref{eqanexo:pH}). Por lo que $p$ es una constante del movimiento y su valor es constante respecto al tiempo: $p(t)=p_0\implies \Delta p(t)=\Delta p_0$\\
-Entonces sustituyendo \ref{eq:anchura2} en el producto de incertidumbres:
+En una partícula libre $p$ conmuta con $H=\frac{p^2}{2m}$, es decir, $[p,H]=0$ (demostración en al Apéndice \ref{eqanexo:pH}). Por lo que $p$ es una constante del movimiento y su valor es constante respecto al tiempo: $p(t)=p_0\implies \Delta p(t)=\Delta p_0$\\
+Entonces sustituyendo (\ref{eq:anchura2}) en el producto de incertidumbres:
 $$\Delta x(t)\Delta p(t)=\left[ \Delta x_0\sqrt{1+\left(\frac{\hbar t}{2m(\Delta x_0)^2}\right)^2} \right] \Delta p_0.$$
 Si estamos en mínima incertidumbre: $\Delta x_0\Delta p_0 = \frac{\hbar}{2}$. Sustituyendo dicha relación:
 \begin{equation}
@@ -279,7 +279,7 @@ En un experimento de dispersión unidimensional, un paquete de ondas o una onda 
 Los coeficientes de reflexión ($R$) y transmisión ($T$) se definen como la razón entre las magnitudes de los flujos de corriente de probabilidad reflejada y transmitida respecto a la incidente:
 
 \begin{equation}
-R = \left| \frac{j_{\text{r}}}{j_{\text{i}}} \right|, \quad T = \left| \frac{j_{\text{t}}}{j_{\text{i}}} \right|.
+R = \left| \frac{j_{\text{r}}}{j_{\text{i}}} \right|, \quad T = \left| \frac{j_{\text{t}}}{j_{\text{i}}} \right|. \label{eq:definiciones_coeficientes}
 \end{equation}
 
 Debido a la conservación global de la probabilidad  se debe cumplir que:
@@ -337,7 +337,7 @@ Ambos términos difieren en el signo, por lo que también podemos escribir la so
 $$\Psi(x,t)=Ae^{i(kx-\frac{\hbar k^2}{2m}t)}.$$
 donde si $k>0$ se trata de una onda viajando hacia la derecha y si $k<0$ está viajando a la izquierda.
 El espectro es un continuo. \newline
-Al extenderse por todo el espacio, estas soluciones ideales no son normalizables, por lo que requiere integrarlas en \textit{paquetes de ondas} localizados.
+Al extenderse por todo el espacio, estas soluciones ideales no son normalizables, por lo que requiere integrarlas en \textit{paquetes de ondas} localizados. Estos paquetes (en nuestro caso será de tipo gaussiano) no estarán formados por una sola longitud de onda $\lambda$, sino por una superposición de componentes con diferentes números de onda $k$ (o diferentes longitudes de onda). En consecuencia, no son monocromáticos y presentan una distribución de momentos alrededor de un valor central $k_0$, lo que permite describir partículas espacialmente localizadas de acuerdo con el principio de incertidumbre de Heisenberg.
 
 \subsection{Potencial escalón} \label{sec:potencial_escalon}
 
@@ -394,19 +394,15 @@ La resolución completa de este potencial se encuentra en \ref{secanexo:escalon}
     \]
 \end{itemize}
 
-El coeficiente de reflexión ($R$) se define como el cociente entre el flujo de probabilidad reflejado y el incidente.
+Los coeficiente de reflexión ($R$) y de transmisión ($T$) se define como en (\ref{eq:definiciones_coeficientes}).
 \begin{equation}
-R=\frac{v|B|^2}{v|A|^2}=\frac{|B|^2}{|A|^2}.
+R=\frac{v|B|^2}{v|A|^2}=\frac{|B|^2}{|A|^2},\qquad T=\frac{v'|C|^2}{v|A|^2}.
 \end{equation}
-Observando la relación de $B/A$ hallada en el paso anterior, el numerador $(1-i\kappa/k)$ es exactamente el complejo conjugado del denominador $(1+iN/k)$. Por lo tanto,
+En este caso:
 \[
 R=1.
 \]
 Este resultado indica que ocurre una reflexión total de la partícula.\newline
-El coeficiente de transmisión ($T$) se define como el cociente entre el flujo de probabilidad transmitido y el incidente.
-\begin{equation}
-T=\frac{v'|C|^2}{v|A|^2}.
-\end{equation}
 Puesto que la probabilidad total de las corrientes se debe conservar ($R+T=1$), entonces:
 \[
 T=0.
@@ -561,7 +557,11 @@ R=\left[1+\frac{4E(E-V_0)}{V_0^2\sin^2(k'a)}\right]^{-1}.
 \[
 T=\left[1+\frac{V_0^2\sin^2(k'a)}{4E(E-V_0)}\right]^{-1}.
 \]
-La transmisión solo será perfecta ($T=1$) cuando ocurra una resonancia de interferencia destructiva en las reflexiones, es decir, cuando $k'a=n\pi$ para $n=1,2,3,\dots$
+La transmisión solo será perfecta ($T=1$) cuando ocurra una resonancia de interferencia destructiva en las reflexiones, es decir, cuando $k'a=n\pi$ para $n=1,2,3,\dots$ Podemos hallar las energías a las cuales ocurrirán estas resonancias. Igualando la condición de resonancia y $k'=\sqrt{\frac{2m(E-V_0)}{\hbar^2}}$ se llega a:
+\begin{equation}
+    E_n=V_0+\frac{\hbar^2\pi^2 n^2}{2ma^2} \label{eq:condicion_resonancia_barrera}
+\end{equation}
+
 \subsubsection{Caso \bm{$E<V_0$}}
 En las regiones exteriores el comportamiento es el mismo:
 \[
@@ -648,11 +648,11 @@ R=\left[1+\frac{4E(E+V_0)}{V_0^2\sin^2(2qa)}\right]^{-1}.
 \[
 T=\left[1+\frac{V_0^2\sin^2(2qa)}{4E(E+V_0)}\right]^{-1}.
 \]
-La transmisión es perfecta ($T=1$) siempre que se cumpla la condición $\sin(2qa)=0$. Esto ocurre cuando $2qa=n\pi$ siendo $n$ un número entero. Es decir, ocurre para ciertas energías, las cuales son:
-\[
-E_n+V_0=\frac{n^2\pi^2\hbar^2}{2m(2a)^2}.
-\]
-A estas energías  la partícula no rebota hacia atrás.
+Podemos seguir el procedimiento de (\ref{eq:condicion_resonancia_barrera}) para encontrar las resonancias del pozo, que ocurrirán cuando se cumpla la condición $\sin(2qa)=0$. Esto ocurre cuando $2qa=n\pi$ siendo $n$ un número entero. Es decir, ocurre para ciertas energías, las cuales son:
+\begin{equation}
+    E_n+V_0=\frac{n^2\pi^2\hbar^2}{2m(2a)^2}. \label{eq:condicion_resonancia_pozo}
+\end{equation}
+A estas energías la partícula no rebota hacia atrás.
 
 
 
@@ -714,8 +714,59 @@ Al igual que en el caso anterior, $E>0$ para que las soluciones sean de scatteri
 \subsection{Otros}
 
 \subsubsection{Doble barrera}
-Tendremos 5 regiones: I ($x<0$), II ($0<x<a$), III ($a<x<2a$), IV ($2a<x<3a$) y V ($x>3a$), donde las barreras se encuentran en las regiones II y IV con altura $V_0$. Resolviendo de la misma manera que los potenciales anteriores obtendremos un sistema de 8 ecuaciones con 8 incógnitas.\\
-La manera más eficiente de resolver la doble barrera es mediante el método de las matrices de transferencia.
+\begin{figure}[H]
+\centering
+\begin{minipage}{0.45\textwidth}
+\centering
+\[
+V(x) = 
+\begin{cases}
+0 & x < 0,\ a < x < 2a,\ x > 3a \\[4pt]
+V_0 & 0 < x < a,\ 2a < x < 3a
+\end{cases}
+\]
+\end{minipage}
+\begin{minipage}{0.5\textwidth}
+\centering
+\begin{tikzpicture}[scale=1]
+    % Desactivar shorthands de babel solo para este entorno
+    \shorthandoff{>}\shorthandoff{<}
+    % Ejes coordenados
+    \draw[->, thick] (-1,0) -- (3.8,0) node[right] {$x$};
+    \draw[->, thick] (0,0) -- (0,3.5) node[above] {};
+    
+    \node at (0,3.8) {$V(x)$};
+    
+    \node at (-0.3,2) {$V_0$};
+    
+    %Primera barrera
+    \draw[thick] (0,2) -- (1,2);
+    \draw[thick] (1,2) -- (1,0);
+    
+    %Segunda
+    \draw[thick] (2,2) -- (3,2);
+    \draw[thick] (3,2) -- (3,0);
+    \draw[thick] (2,2) -- (2,0);
+    
+    
+    \draw[thick] (0,0) -- (1,0);
+    \draw[thick] (1,0) -- (2,0);
+    \draw[thick] (3,0) -- (3.5,0);
+    
+    \node at (0,-0.2) {$0$};
+    \node at (1,-0.2) {$a$};
+    \node at (2,-0.2) {$2a$};
+    \node at (3,-0.2) {$3a$};
+    
+    \shorthandon{>}\shorthandon{<}  % Reactivar después
+\end{tikzpicture}
+\caption{Doble barrera de potencial}
+\label{fig:doble_barrera_potencial}
+\end{minipage}
+\end{figure}
+
+
+Como se aprecia en la Figura \ref{fig:doble_barrera_potencial}, tendremos 5 regiones: I ($x<0$), II ($0<x<a$), III ($a<x<2a$), IV ($2a<x<3a$) y V ($x>3a$), donde las barreras se encuentran en las regiones II y IV con altura $V_0$. Aunque podría resolverse imponiendo continuidad de la función y de su derivada en las cuatro zonas límite, resulta más eficiente resolver la doble barrera mediante el método de las matrices de transferencia (ver \cite{griffiths2018introduction}).
 $$\begin{pmatrix} A_{\text{izq}} \\ B_{\text{izq}} \end{pmatrix} = M_{\text{barrera}} \begin{pmatrix} A_{\text{der}} \\ B_{\text{der}} \end{pmatrix}.$$
 donde $T=|t|^2=\frac{1}{|\alpha|^2}$.\\
 La matriz de transferencia de una barrera simple es:
@@ -760,7 +811,7 @@ $$T=\frac{|F|^2}{|A|^2}=\frac{1}{1+4\beta^2[\cos{(ka)}+\beta \sin{(ka)}]^2}.$$
 La transferencia total ocurre cuando:
 $$\cos(ka) + \beta\sin(ka) = 0 \implies \tan(ka) = -\frac{1}{\beta} = -\frac{\hbar^2 k}{m\alpha}.$$
 \subsubsection{$N$ deltas}
-La resolución de este potencial está detallado en \cite{Griffiths2001Waves}.\\
+La resolución de este potencial está detallada en \cite{Griffiths2001Waves}.\\
 Para un 'peine' de $N$ deltas, las deltas estarán en $x = 0, a, 2a, \dots, (N-1)a$, luego el potencial tendrá la forma $V(x)=\alpha \sum_{n=0}^{N-1}\delta(x-na)$. \\ Al ser un potencial periódico ($V(x)=V(x+a)$) podemos aplicar el teorema de Bloch. La solución será: $\psi(x+a)=e^{-iqa}\psi(x)$
 \\
 La matriz de transferencia de una de esas deltas es:
@@ -770,7 +821,7 @@ $$T_N = \frac{1}{1 + \beta^2 \left( \frac{\sin(N qa)}{\sin(qa)} \right)^2}.$$
 
 
 \subsection{Método WKB} \label{sec:wkb}
-El método WKB es una técnica utilizada para obtener soluciones aproximadas a la ESIT.
+El método WKB es una técnica utilizada para obtener soluciones aproximadas a la ESIT. Se fundamenta en la hipótesis de que el potencial del sistema varía lentamente en una escala comparable a la longitud de onda de de Broglie de la partícula, cumpliendo la condición $|\frac{d\lambda}{dx}| \ll 1$.
 $$\frac{d^{2}\psi(x)}{dx^{2}} = -\frac{p^2(x)}{\hbar^2}\psi(x).$$
 donde $p(x) = \sqrt{2m(E-V(x))}$.\\
 Este método está ampliamente desarrollado en \cite{griffiths2018introduction} y de forma más resumida en \cite{apuntes_mec_cuantica}.\\
@@ -817,14 +868,14 @@ Si $W(x)$ es intenso actuará como una barrera y el paquete de ondas se reflejar
 W(x)=\begin{cases} 0 & \text{si } x < x_W \\ (x-x_W)^m &\text{si } x_W \le x \le L \end{cases}. \label{eq:cap}
 \end{equation}
 donde a partir de $x_W$ actúa el CAP y $m$ es un número entero.\\
-Ahora no se pueden calcular $R$ y $T$ de la misma manera que en \ref{eq:coef_r} y \ref{eq:coef_t} puesto que la norma no se conserva, pero se pueden hallar mediante el flujo de probabilidad.
+Ahora no se pueden calcular $R$ y $T$ de la misma manera que en (\ref{eq:coef_r}) y (\ref{eq:coef_t}) puesto que la norma no se conserva, pero se pueden hallar mediante el flujo de probabilidad.
 \begin{equation}
     R=-\int_{0}^{t_{final}} j(x_{izq},t) dt.
 \end{equation}
 \begin{equation}
     T=\int_{0}^{t_{final}} j(x_{der},t) dt.
 \end{equation}
-donde la expresión de $j$ es \ref{eq:dens_corriente}. Para desarrollos teóricos más avanzados acerca de este tipo de potenciaels se puede consultar en \cite{burth2025complex} y en \cite{Muga_2004}.
+donde la expresión de $j$ es (\ref{eq:dens_corriente}). Para desarrollos teóricos más avanzados acerca de este tipo de potenciaels se puede consultar en \cite{burth2025complex} y en \cite{Muga_2004}.
 
 
 

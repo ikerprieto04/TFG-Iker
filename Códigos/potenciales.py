@@ -13,9 +13,9 @@ def seleccion_potencial(x,tipo_potencial,V_0):
     if tipo_potencial=='bajada':
         V[x>0]=-V_0    
     if tipo_potencial=='barrera':
-        V[(x>=0)&(x<2)]=V_0
+        V[(x>=0)&(x<20)]=V_0
     if tipo_potencial=='pozo':
-        V[(x>=-20)&(x<20)]=-V_0
+        V[(x>=-2)&(x<2)]=-V_0
     if tipo_potencial=='delta_repulsiva':
         x0=0
         alphadelta=3

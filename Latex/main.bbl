@@ -204,6 +204,98 @@
       \field{note}{Curso 2025-2026}
       \field{title}{Mecánica Cuántica}
     \endentry
+    \entry{ferry2020quantum}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=38820820e8242c41b3442d5068333af9}{%
+           family={Ferry},
+           familyi={F\bibinitperiod},
+           given={David\bibnamedelima K.},
+           giveni={D\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Boca Raton, FL}%
+      }
+      \list{publisher}{1}{%
+        {CRC Press}%
+      }
+      \strng{namehash}{38820820e8242c41b3442d5068333af9}
+      \strng{fullhash}{38820820e8242c41b3442d5068333af9}
+      \strng{fullhashraw}{38820820e8242c41b3442d5068333af9}
+      \strng{bibnamehash}{38820820e8242c41b3442d5068333af9}
+      \strng{authorbibnamehash}{38820820e8242c41b3442d5068333af9}
+      \strng{authornamehash}{38820820e8242c41b3442d5068333af9}
+      \strng{authorfullhash}{38820820e8242c41b3442d5068333af9}
+      \strng{authorfullhashraw}{38820820e8242c41b3442d5068333af9}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3rd}
+      \field{isbn}{9780367467272}
+      \field{title}{Quantum Mechanics: An Introduction for Device Physicists and Electrical Engineers}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.1201/9781003031949
+      \endverb
+      \verb{urlraw}
+      \verb https://www.taylorfrancis.com/books/mono/10.1201/9781003031949/quantum-mechanics-david-ferry-david-ferry
+      \endverb
+      \verb{url}
+      \verb https://www.taylorfrancis.com/books/mono/10.1201/9781003031949/quantum-mechanics-david-ferry-david-ferry
+      \endverb
+    \endentry
+    \entry{gradshteyn2014}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=45e6dacc6ba20ccd4b0cb13fd2658690}{%
+           family={Gradshteyn},
+           familyi={G\bibinitperiod},
+           given={Izrail\bibnamedelima Solomonovich},
+           giveni={I\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=ab9c8cb4789b02a68247c9b094057b67}{%
+           family={Ryzhik},
+           familyi={R\bibinitperiod},
+           given={Iosif\bibnamedelima Moiseevich},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=3b36e79115e11a7fb3f82dd999ac6e54}{%
+           family={Zwillinger},
+           familyi={Z\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=d6b7eb2f74a557d97ed77c7f4662328a}{%
+           family={Moll},
+           familyi={M\bibinitperiod},
+           given={Victor\bibnamedelima Hugo},
+           giveni={V\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Burlington, MA}%
+      }
+      \list{publisher}{1}{%
+        {Academic Press}%
+      }
+      \strng{namehash}{767c239386da68f88cb82223eb3b9d0f}
+      \strng{fullhash}{767c239386da68f88cb82223eb3b9d0f}
+      \strng{fullhashraw}{767c239386da68f88cb82223eb3b9d0f}
+      \strng{bibnamehash}{767c239386da68f88cb82223eb3b9d0f}
+      \strng{authorbibnamehash}{767c239386da68f88cb82223eb3b9d0f}
+      \strng{authornamehash}{767c239386da68f88cb82223eb3b9d0f}
+      \strng{authorfullhash}{767c239386da68f88cb82223eb3b9d0f}
+      \strng{authorfullhashraw}{767c239386da68f88cb82223eb3b9d0f}
+      \strng{editorbibnamehash}{b22ca26c81082afc74bb34593c237cf5}
+      \strng{editornamehash}{b22ca26c81082afc74bb34593c237cf5}
+      \strng{editorfullhash}{b22ca26c81082afc74bb34593c237cf5}
+      \strng{editorfullhashraw}{b22ca26c81082afc74bb34593c237cf5}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Eighth}
+      \field{isbn}{978-0-12-384933-5}
+      \field{title}{Table of Integrals, Series, and Products}
+      \field{year}{2014}
+    \endentry
     \entry{griffiths2018introduction}{book}{}{}
       \name{author}{2}{}{%
         {{hash=a00328547222c4a2a201442ee59dccfd}{%
@@ -385,6 +477,57 @@
       \field{year}{2024}
       \true{nocite}
     \endentry
+    \entry{luna2009one}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=b33c59262cc722c0eae2712c6bae7f1d}{%
+           family={Luna-Acosta},
+           familyi={L\bibinithyphendelim A\bibinitperiod},
+           given={GA},
+           giveni={G\bibinitperiod}}}%
+        {{hash=5487b13525001e2d4456ea0413d436f9}{%
+           family={Izrailev},
+           familyi={I\bibinitperiod},
+           given={FM},
+           giveni={F\bibinitperiod}}}%
+        {{hash=ae4a58403d907da144a2ac343bfb9167}{%
+           family={Makarov},
+           familyi={M\bibinitperiod},
+           given={NM},
+           giveni={N\bibinitperiod}}}%
+        {{hash=94e51e44811ec9cabb068f791bb47e50}{%
+           family={Kuhl},
+           familyi={K\bibinitperiod},
+           given={U},
+           giveni={U\bibinitperiod}}}%
+        {{hash=05ba04837e60ed98c0a87917768d4597}{%
+           family={Stöckmann},
+           familyi={S\bibinitperiod},
+           given={H-J},
+           giveni={H\bibinithyphendelim J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {APS}%
+      }
+      \strng{namehash}{0e2d07f59c48f820febcd7a1b877d12d}
+      \strng{fullhash}{5cc1113227423c64d74673cab94642ae}
+      \strng{fullhashraw}{5cc1113227423c64d74673cab94642ae}
+      \strng{bibnamehash}{0e2d07f59c48f820febcd7a1b877d12d}
+      \strng{authorbibnamehash}{0e2d07f59c48f820febcd7a1b877d12d}
+      \strng{authornamehash}{0e2d07f59c48f820febcd7a1b877d12d}
+      \strng{authorfullhash}{5cc1113227423c64d74673cab94642ae}
+      \strng{authorfullhashraw}{5cc1113227423c64d74673cab94642ae}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review B—Condensed Matter and Materials Physics}
+      \field{number}{11}
+      \field{title}{One dimensional Kronig-Penney model with positional disorder: Theory versus experiment}
+      \field{volume}{80}
+      \field{year}{2009}
+      \field{pages}{115112}
+      \range{pages}{1}
+    \endentry
     \entry{manassaldi_thomas}{misc}{}{}
       \name{author}{2}{}{%
         {{hash=964e335dcc177579dfc2ea52d610a2ea}{%
@@ -443,6 +586,7 @@
       \field{isbn}{9780521897839}
       \field{title}{Quantum Mechanics for Scientists and Engineers}
       \field{year}{2008}
+      \true{nocite}
     \endentry
     \entry{Muga_2004}{article}{}{}
       \name{author}{4}{}{%
@@ -686,6 +830,40 @@
       \field{title}{Numerical Solution of Partial Differential Equations: Finite Difference Methods}
       \field{year}{1985}
     \endentry
+    \entry{thorlabs_fabry_perot_tutorial}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=95db84d81d70c6e336b029ce24ced8fe}{%
+           family={{Thorlabs, Inc.}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Thorlabs}%
+      }
+      \strng{namehash}{95db84d81d70c6e336b029ce24ced8fe}
+      \strng{fullhash}{95db84d81d70c6e336b029ce24ced8fe}
+      \strng{fullhashraw}{95db84d81d70c6e336b029ce24ced8fe}
+      \strng{bibnamehash}{95db84d81d70c6e336b029ce24ced8fe}
+      \strng{authorbibnamehash}{95db84d81d70c6e336b029ce24ced8fe}
+      \strng{authornamehash}{95db84d81d70c6e336b029ce24ced8fe}
+      \strng{authorfullhash}{95db84d81d70c6e336b029ce24ced8fe}
+      \strng{authorfullhashraw}{95db84d81d70c6e336b029ce24ced8fe}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Fabry-Perot Interferometer Tutorial}
+      \field{urlday}{3}
+      \field{urlmonth}{7}
+      \field{urlyear}{2026}
+      \field{year}{n.d.}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.thorlabs.com/fabry-perot-interferometer-tutorial?tabName=Fabry-Perot%20Tutorial
+      \endverb
+      \verb{url}
+      \verb https://www.thorlabs.com/fabry-perot-interferometer-tutorial?tabName=Fabry-Perot%20Tutorial
+      \endverb
+    \endentry
     \entry{trefethen1996finite}{book}{}{}
       \name{author}{1}{}{%
         {{hash=e3376455eaec77b00950a1dc9ce095f5}{%
@@ -798,6 +976,30 @@
       \verb{url}
       \verb https://pubs.acs.org/doi/10.1021/j100201a012
       \endverb
+    \endentry
+    \entry{article}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=42eabf5a6cf3865f030a23415afbdf55}{%
+           family={Wharton},
+           familyi={W\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{42eabf5a6cf3865f030a23415afbdf55}
+      \strng{fullhash}{42eabf5a6cf3865f030a23415afbdf55}
+      \strng{fullhashraw}{42eabf5a6cf3865f030a23415afbdf55}
+      \strng{bibnamehash}{42eabf5a6cf3865f030a23415afbdf55}
+      \strng{authorbibnamehash}{42eabf5a6cf3865f030a23415afbdf55}
+      \strng{authornamehash}{42eabf5a6cf3865f030a23415afbdf55}
+      \strng{authorfullhash}{42eabf5a6cf3865f030a23415afbdf55}
+      \strng{authorfullhashraw}{42eabf5a6cf3865f030a23415afbdf55}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{06}
+      \field{title}{Quantum Theory without Quantization}
+      \field{year}{2011}
     \endentry
   \enddatalist
 \endrefsection
